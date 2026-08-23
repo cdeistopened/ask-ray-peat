@@ -1,0 +1,12 @@
+name: "Transcript fix"
+description: "Speaker mislabel, garbled term, or missing header in a transcript"
+labels: ["transcript"]
+body:
+  - type: input
+    id: episode
+    attributes: { label: Episode file, description: "Path in knowledge-base/transcripts/, e.g. generative-energy/polished/2024-03-05-....md" }
+    validations: { required: true }
+  - type: textarea
+    id: fix
+    attributes: { label: The fix, description: "Current text -> corrected text, with timestamp/line if you have it" }
+    validations: { required: true }

@@ -1,0 +1,5265 @@
+{
+ "_description": "Machine-readable index of the encyclopedia. Point your agent here before grepping.",
+ "generated": "2026-08-23",
+ "pages": 387,
+ "entries": [
+  {
+   "path": "concepts/altitude.research.md",
+   "title": "altitude.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/bioenergetics.research.md",
+   "title": "bioenergetics.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/consciousness.research.md",
+   "title": "consciousness.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/genetic-determinism.research.md",
+   "title": "Ask the Herb Doctor: Genetics X Environment",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "research",
+    "genetics",
+    "politics-of-science",
+    "environment",
+    "heredity"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/inflammation.research.md",
+   "title": "Inflammation \u2014 Ray Peat Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "inflammation",
+    "prostaglandins",
+    "estrogen",
+    "endotoxin",
+    "serotonin",
+    "pufa",
+    "fibrosis",
+    "thyroid",
+    "progesterone",
+    "carbon-dioxide",
+    "regeneration"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/intermittent-fasting.research.md",
+   "title": "Intermittent Fasting \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/learned-helplessness.research.md",
+   "title": "Learned Helplessness \u2014 Ray Peat Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/sleep.research.md",
+   "title": "Sleep \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/stress.research.md",
+   "title": "Stress \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/tsh.research.md",
+   "title": "tsh.research",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "thyroid",
+    "diagnosis",
+    "hormones",
+    "inflammation",
+    "pituitary"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/xenoestrogens.research.md",
+   "title": "The Dire Effects of Estrogen Pollution",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "estrogen",
+    "toxins",
+    "environment",
+    "hormones",
+    "soy",
+    "plastics"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "conditions/anxiety-depression.research.md",
+   "title": "Anxiety / Depression \u2014 Ray Peat Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "anxiety",
+    "depression",
+    "serotonin",
+    "SSRI",
+    "thyroid",
+    "pufa",
+    "estrogen",
+    "progesterone",
+    "endotoxin",
+    "learned-helplessness"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "conditions/cancer.research.md",
+   "title": "Cancer \u2014 Ray Peat Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "cancer",
+    "metabolism",
+    "estrogen",
+    "progesterone",
+    "warburg",
+    "aspirin",
+    "vitamin-e",
+    "thyroid"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "conditions/dementia.research.md",
+   "title": "Dementia / Alzheimer's \u2014 Ray Peat Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "dementia",
+    "alzheimers",
+    "brain-aging",
+    "estrogen",
+    "iron",
+    "lipid-peroxidation",
+    "progesterone",
+    "thyroid",
+    "pufa"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "conditions/diabetes.research.md",
+   "title": "Diabetes \u2014 Ray Peat Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "diabetes",
+    "insulin-resistance",
+    "randle-cycle",
+    "blood-sugar",
+    "fructose",
+    "glucose",
+    "PUFA",
+    "fatty-acids"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "conditions/heart-disease.research.md",
+   "title": "Heart Disease \u2014 Ray Peat Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "heart-disease",
+    "cardiovascular",
+    "thyroid",
+    "estrogen",
+    "progesterone",
+    "pufa",
+    "cholesterol",
+    "lactic-acid",
+    "broda-barnes",
+    "atherosclerosis"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "conditions/hypothyroidism.research.md",
+   "title": "TSH, Temperature, Pulse Rate, and Other Indicators in Hypothyroidism",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "conditions/obesity.research.md",
+   "title": "Obesity \u2014 Ray Peat Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "obesity",
+    "weight-gain",
+    "PUFA",
+    "thyroid",
+    "coconut-oil",
+    "metabolic-rate",
+    "caloric-restriction",
+    "liver"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/aromatase.research.md",
+   "title": "aromatase.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/endotoxin.research.md",
+   "title": "Endotoxin (LPS) \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "mechanism",
+    "gut-liver-hormone",
+    "inflammation",
+    "serotonin",
+    "estrogen",
+    "thyroid"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/fibrosis.research.md",
+   "title": "Fibrosis \u2014 Ray Peat Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "fibrosis",
+    "collagen",
+    "estrogen",
+    "pufa",
+    "lactic-acid",
+    "thyroid",
+    "progesterone",
+    "calcification",
+    "aging",
+    "scleroderma",
+    "excitotoxicity"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/lipid-peroxidation.research.md",
+   "title": "lipid-peroxidation.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/mitochondria.research.md",
+   "title": "mitochondria.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/prostaglandins.research.md",
+   "title": "prostaglandins.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/warburg-effect.research.md",
+   "title": "Warburg Effect \u2014 Ray Peat Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "warburg",
+    "cancer-metabolism",
+    "lactic-acid",
+    "aerobic-glycolysis",
+    "CO2",
+    "mitochondria",
+    "glucose-oxidation"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "people/albert-szent-gyorgyi.research.md",
+   "title": "albert-szent-gyorgyi.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "people/broda-barnes.research.md",
+   "title": "broda-barnes.research",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "people",
+    "thyroid",
+    "hypothyroidism",
+    "temperature-diagnosis",
+    "heart-disease",
+    "researcher"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "people/gilbert-ling.research.md",
+   "title": "gilbert-ling.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "people/hans-selye.research.md",
+   "title": "hans-selye.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "people/otto-warburg.research.md",
+   "title": "otto-warburg.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/core-diet-protocol.research.md",
+   "title": "Core Diet Protocol \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/amino-acids/glycine.research.md",
+   "title": "glycine.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/beverages/alcohol.research.md",
+   "title": "Alcohol \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/beverages/coffee.research.md",
+   "title": "coffee.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/carbon-dioxide.research.md",
+   "title": "carbon-dioxide.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/cholesterol.research.md",
+   "title": "cholesterol.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/drugs/progest-e.research.md",
+   "title": "Progest-E \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/arachidonic-acid.research.md",
+   "title": "arachidonic-acid.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/fish-oil.research.md",
+   "title": "Fish Oil",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/mead-acid.research.md",
+   "title": "Mead Acid",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "fatty-acid",
+    "pufa",
+    "essential-fatty-acid",
+    "anti-inflammatory",
+    "omega-9"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/pufa.research.md",
+   "title": "pufa.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/seed-oils.research.md",
+   "title": "Seed Oils \u2014 Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/milk.research.md",
+   "title": "milk.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/histamine.research.md",
+   "title": "histamine.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/cortisol.research.md",
+   "title": "cortisol.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/dopamine.research.md",
+   "title": "dopamine.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/estrogen.research.md",
+   "title": "estrogen.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/melatonin.research.md",
+   "title": "melatonin.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/progesterone.research.md",
+   "title": "progesterone.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/prolactin.research.md",
+   "title": "Prolactin \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/serotonin.research.md",
+   "title": "serotonin.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/thyroid.research.md",
+   "title": "thyroid.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/calcium.research.md",
+   "title": "Calcium \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/copper.research.md",
+   "title": "Copper \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/iron.research.md",
+   "title": "iron.research",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/magnesium.research.md",
+   "title": "Ask the Herb Doctor: Acidity X Alkalinity",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/phosphate.research.md",
+   "title": "Phosphate \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "mineral",
+    "aging",
+    "calcification",
+    "parathyroid",
+    "klotho",
+    "diet"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/salt.research.md",
+   "title": "Salt (Sodium Chloride) \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/nitric-oxide.research.md",
+   "title": "Nitric Oxide \u2014 Ray Peat Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "nitric-oxide",
+    "NO",
+    "inflammation",
+    "stress",
+    "vasodilation",
+    "brain-damage",
+    "immunosuppression",
+    "endotoxin"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/vitamins/vitamin-a.research.md",
+   "title": "Vitamin A (Retinol) \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/vitamins/vitamin-c.research.md",
+   "title": "Vitamin C (Ascorbic Acid) \u2014 Verbatim Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/vitamins/vitamin-d.research.md",
+   "title": "Vitamin D \u2014 Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/vitamins/vitamin-e.research.md",
+   "title": "vitamin-e.research",
+   "category": "",
+   "tldr": "",
+   "tags": [
+    "- antioxidant"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/vitamins/vitamin-k.research.md",
+   "title": "Vitamin K \u2014 Research Brief",
+   "category": "",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/oxidative-metabolism.research.md",
+   "title": "oxidative-metabolism.research",
+   "category": "Core Concept",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/amino-acids/tryptophan.research.md",
+   "title": "Tryptophan \u2014 Ray Peat Research Brief",
+   "category": "amino-acid",
+   "tldr": "",
+   "tags": [
+    "tryptophan",
+    "serotonin",
+    "gelatin",
+    "amino-acids",
+    "inflammation",
+    "aging",
+    "carcinogenic"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "articles/where-peat-evolved.md",
+   "title": "Where Peat Evolved",
+   "category": "article",
+   "tldr": "Honest reportage of how Ray Peat's positions shifted across four decades of newsletters, articles, and interviews. Documenting the evolution is honesty; treating a 47-year thinker as monolithic is hagiography. Eleven verified shifts plus a list of bedrock positions that never moved.",
+   "tags": [
+    "editorial",
+    "peat-evolution",
+    "historiography"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "concepts/aging.md",
+   "title": "Aging",
+   "category": "concept",
+   "tldr": "In Ray Peat's framework, aging is not a programmed genetic clock and not the simple accumulation of telomere wear or somatic mutations. It is the cumulative damage to mitochondrial respiratory capacity inflicted by a stereotyped sequence of stresses \u2014 chiefly the lifelong accumulation of polyunsatur",
+   "tags": [
+    "aging",
+    "mitochondria",
+    "pufa",
+    "estrogen",
+    "cortisol",
+    "iron",
+    "lipofuscin",
+    "thyroid",
+    "progesterone",
+    "peat-central",
+    "generative-energy"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/altitude.md",
+   "title": "Altitude",
+   "category": "concept",
+   "tldr": "Living high \u2014 Andean, Caucasus, Kashmiri, Coloradan \u2014 correlates with longer life and lower rates of cancer, heart disease, and degenerative brain disease. Peat's explanation: lower atmospheric oxygen pressure forces the body to retain more [[carbon-dioxide]], and CO2 is the gas that protects every ",
+   "tags": [
+    "altitude",
+    "co2",
+    "longevity",
+    "bohr-effect",
+    "peat-recommended"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/bioenergetics.md",
+   "title": "Bioenergetics",
+   "category": "concept",
+   "tldr": "The umbrella name for Ray Peat's framework: the claim that biological energy \u2014 specifically the controlled flow of electrons from sugar to oxygen \u2014 is the organizing principle of life, structure, health, and disease. Peat's bioenergetics is not the molecular-accounting subfield of the same name foun",
+   "tags": [
+    "bioenergetics",
+    "energy",
+    "metabolism",
+    "framework",
+    "peat-central",
+    "szent-gyorgyi",
+    "warburg",
+    "ling",
+    "generative-energy",
+    "holism"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/blood-sugar.md",
+   "title": "Blood Sugar",
+   "category": "concept",
+   "tldr": "In Ray Peat's framework, stable blood sugar is the single most powerful determinant of whether the body runs on its protective oxidative metabolism or its catabolic stress system. Falling glucose is the most pro-inflammatory event the body can experience \u2014 Selye's 300 mg% rule showed that doubling b",
+   "tags": [
+    "blood-sugar",
+    "glucose",
+    "insulin",
+    "diabetes-precursor",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/conditional-reflex.md",
+   "title": "The Conditional Reflex",
+   "category": "concept",
+   "tldr": "The single mistranslation that built American behaviorism. Pavlov's *uslovny refleks* means *conditional* reflex \u2014 the organism's intelligent, temporary, context-sensitive recognition that two events are conjoined in the world. Watson and Skinner mistranslated it as *conditioned* reflex \u2014 a brainles",
+   "tags": [
+    "conditional-reflex",
+    "pavlov",
+    "behaviorism",
+    "watson",
+    "skinner",
+    "translation-error",
+    "soviet-psychology",
+    "mind-and-tissue",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/consciousness.md",
+   "title": "Consciousness",
+   "category": "concept",
+   "tldr": "In Ray Peat's framework, consciousness is not the output of the brain but a property of energetic, structured living tissue. Every state of consciousness is a state of being \u2014 a state of carbon-dioxide-producing oxidative metabolism, of structured cytoplasmic water, of electrons flowing through a pr",
+   "tags": [
+    "consciousness",
+    "brain",
+    "mind",
+    "philosophy-of-mind",
+    "bioenergetics",
+    "co2",
+    "structured-water",
+    "anesthesia",
+    "dreaming",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/developmental-gradient.md",
+   "title": "Developmental Gradient",
+   "category": "concept",
+   "tldr": "Peat's anti-genetic-determinist theory of development, drawn out at length in Chapter 8 of *Mind and Tissue*. The animal-pole-positive / vegetal-pole-negative electrical gradient that exists in the egg before any genetic transcription is what organizes the rest of the organism. Brain size, intellige",
+   "tags": [
+    "development",
+    "gradient",
+    "sonneborn",
+    "structured-water",
+    "anti-genetic-determinism"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "concepts/dominant.md",
+   "title": "The Dominant",
+   "category": "concept",
+   "tldr": "Ukhtomskii's central concept and Peat's missing link between molecular metabolism and behavior. A *dominant* is a stable functional system \u2014 spanning cortex, autonomic nervous system, hormones, and skeletal muscle \u2014 that has captured the organism's metabolic and attentional resources and is redirect",
+   "tags": [
+    "dominant",
+    "ukhtomskii",
+    "attention",
+    "motivation",
+    "soviet-physiology",
+    "functional-system",
+    "anokhin",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/dreaming.md",
+   "title": "Dreaming",
+   "category": "concept",
+   "tldr": "Mainstream sleep science treats dreaming as REM-stage curiosity \u2014 random brainstem firing the cortex assembles into a story. Ray Peat, following Pavlov and Ukhtomskii, treats dreaming as the daytime focus-of-excitation *reversing into* a focus-of-inhibition during the 90-minute sleep cycle, with the",
+   "tags": [
+    "dreaming",
+    "sleep",
+    "pavlov",
+    "ukhtomskii",
+    "dominant",
+    "image",
+    "mnt"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/effect-of-person.md",
+   "title": "Effect of Person",
+   "category": "concept",
+   "tldr": "When one person enters the room of another, the second person's heart slows, the breath deepens, the capillaries of the skin dilate. The change is autonomic, measurable, and not optional \u2014 it is the body recognizing another organism whether the conscious mind registers it or not. Ray Peat took this ",
+   "tags": [
+    "effect-of-person",
+    "lisina",
+    "social-physiology",
+    "parasympathetic",
+    "reich",
+    "screen-time",
+    "in-person",
+    "esoteric"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "concepts/exercise.md",
+   "title": "Exercise",
+   "category": "concept",
+   "tldr": "Peat inverts the mainstream 'exercise is medicine' position. The criterion is not minutes of movement but whether the activity produces CO2 or lactic acid, whether muscle contracts concentrically or is forced to lengthen under load, and whether recovery brings the protective hormones back faster tha",
+   "tags": [
+    "exercise",
+    "concentric",
+    "lactic-acid",
+    "peat-counter-mainstream"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/free-radicals.md",
+   "title": "Free Radicals",
+   "category": "concept",
+   "tldr": "Reactive molecules with unpaired electrons; in Peat's framework the damage attributed to them is downstream of PUFA and lipid peroxidation, not a free-standing cause.",
+   "tags": [
+    "oxidative-stress",
+    "pufa",
+    "lipid-peroxidation"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "concepts/genetic-determinism.md",
+   "title": "Genetic Determinism",
+   "category": "concept",
+   "tldr": "The doctrine that an organism's traits and diseases are read out from a fixed, environment-isolated genetic code. Ray Peat treated this as the most consequential ideology in modern biology and inverted it \u2014 genes are records of cellular history, not causes of it, and the central dogma (information f",
+   "tags": [
+    "genes",
+    "central-dogma",
+    "epigenetics",
+    "lysenko",
+    "weismann",
+    "philosophy-of-science",
+    "eugenics",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/group-energy.md",
+   "title": "Group Energy",
+   "category": "concept",
+   "tldr": "If two bodies in a room produce a measurable autonomic shift in each other (the *effect of person* response), a small coherent group with a shared focus produces something more \u2014 a collective metabolic state in which perception widens, learning accelerates, and discovery becomes possible at rates th",
+   "tags": [
+    "group",
+    "collective",
+    "social-physiology",
+    "bekhterev",
+    "soviet-psychology",
+    "community",
+    "ukhtomskii",
+    "peat-central"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "concepts/hormesis.md",
+   "title": "Hormesis",
+   "category": "concept",
+   "tldr": "Hormesis \u2014 the doctrine that small doses of a poison or stressor are beneficial \u2014 is, in Ray Peat's reading, a public-relations construct manufactured by the nuclear and chemical industries in the second half of the twentieth century to neutralize liability for low-level pollution. It is now the uns",
+   "tags": [
+    "hormesis",
+    "stress",
+    "peat-counter-mainstream",
+    "radiation",
+    "nuclear-industry",
+    "fasting",
+    "cold-exposure"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "concepts/image-and-perception.md",
+   "title": "Image and Perception",
+   "category": "concept",
+   "tldr": "In Ray Peat's framework, the central organizing unit of nervous activity is not a motor program but an *image* \u2014 the Soviet *obraz*, a whole-organism perceptual gestalt assembled from incoming sensory flow, memory, and metabolic state. Behavior is what follows from the image, not the other way aroun",
+   "tags": [
+    "image",
+    "perception",
+    "obraz",
+    "afferent-system",
+    "soviet-physiology",
+    "behaviorism-critique",
+    "mind-and-tissue",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/inflammation.md",
+   "title": "Inflammation",
+   "category": "concept",
+   "tldr": "In Ray Peat's framework inflammation is not the immune system attacking the body \u2014 it is the body's failure to finish healing. A self-amplifying loop of PUFA-derived prostaglandins, endotoxin, serotonin, estrogen, and cortisol that the fetal organism resolves cleanly and the aged organism cannot res",
+   "tags": [
+    "inflammation",
+    "pufa",
+    "prostaglandins",
+    "endotoxin",
+    "cortisol",
+    "estrogen",
+    "cytokines",
+    "fibrosis",
+    "aging",
+    "peat-central",
+    "autoimmunity"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/inhibition.md",
+   "title": "Inhibition",
+   "category": "concept",
+   "tldr": "Peat inherited from the Soviet physiological tradition (Sechenov \u2192 Vedensky \u2192 Pavlov) a frame in which inhibition is not the absence of activity but an active, restorative cellular state \u2014 a 'high-energy resting state' the brain enters to protect itself from over-stimulation and to rebuild its reser",
+   "tags": [
+    "inhibition",
+    "pavlov",
+    "protective-inhibition",
+    "sleep",
+    "attention",
+    "recuperation",
+    "soviet-physiology"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/learned-helplessness.md",
+   "title": "Learned Helplessness",
+   "category": "concept",
+   "tldr": "Martin Seligman labeled it a behavioral conditioning state in 1967, but in Ray Peat's framework learned helplessness is a measurable shift in cellular energy production \u2014 low [[thyroid]], high [[serotonin]], cortisol-driven cholinergic excess, oxidative metabolism collapsing into glycolysis. It is t",
+   "tags": [
+    "serotonin",
+    "cortisol",
+    "thyroid",
+    "depression",
+    "ssri-critique",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/memory.md",
+   "title": "Memory",
+   "category": "concept",
+   "tldr": "In Ray Peat's framework memory is not a record stored in synaptic weights or protein deposits but an *energy-dependent state of the whole organism* \u2014 maintained by ongoing cellular respiration, by CO2 production, by the structured protein-water lattice of the cytoplasm. The synaptic-engram model on ",
+   "tags": [
+    "memory",
+    "brain",
+    "cognition",
+    "engram",
+    "pribram",
+    "holographic",
+    "mind-and-tissue",
+    "peat-central",
+    "consciousness",
+    "dementia"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/metabolic-rate.md",
+   "title": "Metabolic Rate",
+   "category": "concept",
+   "tldr": "The rate at which cells produce ATP, CO2, and heat from the oxidation of glucose. In Ray Peat's clinic, this is the master clinical variable, and it is measured by pulse, oral and axillary temperature, the speed of Achilles-tendon reflex relaxation, and the rate of fluid turnover \u2014 not by TSH and no",
+   "tags": [
+    "clinical",
+    "diagnostic",
+    "thyroid",
+    "broda-barnes",
+    "pulse",
+    "temperature",
+    "achilles-reflex",
+    "tsh",
+    "bmr",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/metabolism.md",
+   "title": "Metabolism",
+   "category": "concept",
+   "tldr": "The umbrella term for the sum of chemical processes by which a cell builds itself (anabolism), tears itself down (catabolism), and produces the energy that runs both. In Ray Peat's framework, the bare word 'metabolism' resolves to a specific question: how efficiently is the organism oxidizing glucos",
+   "tags": [
+    "umbrella",
+    "energy",
+    "oxidative",
+    "glycolytic",
+    "metabolic-rate",
+    "thyroid",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/orienting-reflex.md",
+   "title": "The Orienting Reflex",
+   "category": "concept",
+   "tldr": "Pavlov's 'what-is-it?' reflex \u2014 the whole-organism mobilization of attention toward novelty \u2014 is the Soviet psychology concept Peat treated as the gateway to learning, the definition of an alert organism, and the bioenergetic precondition for cognition itself. Mediated by the reticular activating sy",
+   "tags": [
+    "orienting-reflex",
+    "attention",
+    "learning",
+    "soviet-physiology",
+    "pavlov",
+    "luria",
+    "curiosity",
+    "environmental-enrichment"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/oxidative-metabolism.md",
+   "title": "Oxidative Metabolism",
+   "category": "concept",
+   "tldr": "The central concept of Peat's worldview: health is the efficient oxidation of glucose to carbon dioxide inside mitochondria, and nearly every disease is a reversion to the primitive, lactate-producing glycolytic metabolism that preceded oxygen-using life.",
+   "tags": [
+    "bioenergetics",
+    "mitochondria",
+    "glucose",
+    "co2",
+    "thyroid",
+    "peat-central",
+    "warburg"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/oxygen.md",
+   "title": "Oxygen",
+   "category": "concept",
+   "tldr": "Oxygen is the electron-accepting end of the respiratory chain \u2014 the sink toward which sugar's energized electrons flow. Mainstream physiology treats it as the rate-limiting nutrient; Peat inverted the picture. It is [[carbon-dioxide|CO2]], not oxygen, that tissues actually need most, because CO2 is ",
+   "tags": [
+    "oxygen",
+    "co2",
+    "bohr-effect",
+    "hypoxia",
+    "oxygen-toxicity",
+    "hemoglobin",
+    "respiration",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/polyunsaturated-fats.md",
+   "title": "Polyunsaturated Fats",
+   "category": "concept",
+   "tldr": "Concept-side redirect to the canonical PUFA hub.",
+   "tags": [
+    "pufa",
+    "fats",
+    "lipid-peroxidation"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/promine.md",
+   "title": "Promine",
+   "category": "concept",
+   "tldr": "The proposed class of electron-donating growth-stimulator molecules in [[albert-szent-gyorgyi|Szent-Gy\u00f6rgyi]]'s late-career cancer framework \u2014 the counterpart to [[retine]]. Where retine-class dicarbonyls withdraw electrons from the cell's protein-water lattice and hold it in the differentiated non-",
+   "tags": [
+    "promine",
+    "retine",
+    "szent-gyorgyi",
+    "submolecular-biology",
+    "electron-donor",
+    "growth",
+    "cancer",
+    "dedifferentiation",
+    "estrogen",
+    "pufa",
+    "serotonin",
+    "methylglyoxal"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "concepts/red-light.md",
+   "title": "Red Light",
+   "category": "concept",
+   "tldr": "Red light is not wellness biohacking \u2014 it is the wavelength range that reactivates cytochrome c oxidase, the copper-iron enzyme that gates mitochondrial respiration. Sunlight, incandescent bulbs, and red LEDs in the 600\u2013700 nm band restore the same enzyme that darkness, blue light, PUFA, and stress ",
+   "tags": [
+    "light",
+    "red-light",
+    "mitochondria",
+    "cytochrome-c",
+    "peat-recommended"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/regeneration.md",
+   "title": "Regeneration",
+   "category": "concept",
+   "tldr": "In Ray Peat's framework, regeneration is not a specialized, stem-cell-dependent rescue operation reserved for a few privileged tissues. It is the *default state* of every tissue when energy is adequate and the structure-supporting nutrients are present \u2014 the same metabolic competence that built the ",
+   "tags": [
+    "regeneration",
+    "degeneration",
+    "healing",
+    "stem-cells",
+    "wound-healing",
+    "fibrosis",
+    "dedifferentiation",
+    "carbon-dioxide",
+    "pufa",
+    "thyroid",
+    "progesterone",
+    "niacinamide",
+    "phagocytosis",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/regulatory-capture.md",
+   "title": "Regulatory Capture",
+   "category": "concept",
+   "tldr": "Peat's standing explanation for why mainstream nutrition, endocrinology, and cardiology consistently get the basics backwards. It is not that researchers are stupid or that physicians are venal. It is that the institutions that produce, certify, and disseminate medical knowledge \u2014 the funding agenci",
+   "tags": [
+    "institutional",
+    "epistemology",
+    "politics",
+    "peat-frame",
+    "methodology"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/retine.md",
+   "title": "Retine",
+   "category": "concept",
+   "tldr": "Szent-Gy\u00f6rgyi's proposed class of small electron-withdrawing dicarbonyl molecules that hold the differentiated cell in its non-dividing, oxidized state \u2014 the 'brake' on cellular growth whose chronic depletion (or chronic excess of its electron-donor counterpart, promine) he believed underlay cancer ",
+   "tags": [
+    "retine",
+    "promine",
+    "szent-gyorgyi",
+    "dicarbonyl",
+    "methylglyoxal",
+    "electron-donor-acceptor",
+    "cancer",
+    "cell-division",
+    "submolecular-biology",
+    "peat-central"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "concepts/science-as-ideology.md",
+   "title": "Science as Ideology",
+   "category": "concept",
+   "tldr": "Peat's meta-frame for the encyclopedia: the mainstream biology, chemistry, and medicine produced during his lifetime were a captured ideological enterprise whose periodic announcements of its own completion served the financial and political interests of the dominant capital. Where *Regulatory Captu",
+   "tags": [
+    "science",
+    "ideology",
+    "epistemology",
+    "philosophy-of-science",
+    "peat-meta-frame"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/shock.md",
+   "title": "Shock",
+   "category": "concept",
+   "tldr": "Shock, in Ray Peat's framework, is the body's failure mode under acute energy depletion plus circulatory collapse \u2014 the terminal phase of Hans Selye's General Adaptation Syndrome, where adaptation has run out. Mechanistically it is the same cascade as chronic [[stress]] (adrenaline, cortisol, free f",
+   "tags": [
+    "shock",
+    "stress",
+    "gas",
+    "selye",
+    "adrenaline",
+    "cortisol",
+    "estrogen",
+    "progesterone",
+    "endotoxin",
+    "lactic-acid",
+    "capillary-leak",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/stress.md",
+   "title": "Stress",
+   "category": "concept",
+   "tldr": "In Ray Peat's framework, stress is not a feeling and not a thought \u2014 it is the condition in which the demands placed on a cell exceed its capacity to make energy, and the stereotyped hormonal cascade (adrenaline, then cortisol, then free fatty acids, then lactate, then estrogen, then serotonin, then",
+   "tags": [
+    "stress",
+    "gas",
+    "cortisol",
+    "adrenaline",
+    "ffa",
+    "lactic-acid",
+    "estrogen",
+    "serotonin",
+    "endotoxin",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/structured-water.md",
+   "title": "Structured Water",
+   "category": "concept",
+   "tldr": "The cytoplasmic water phase organized by adjacent protein surfaces \u2014 denser-near-the-surface, lower-entropy, ion-selective, and physically distinct from bulk water. The Szent-Gy\u00f6rgyi \u2192 Ling \u2192 Pollack line treats this organized water as the medium of cellular function rather than its passive solvent,",
+   "tags": [
+    "structured-water",
+    "cell-water",
+    "bound-water",
+    "vicinal-water",
+    "exclusion-zone",
+    "ling",
+    "szent-gyorgyi",
+    "pollack",
+    "drost-hansen",
+    "damadian",
+    "association-induction",
+    "bioenergetics",
+    "protein-water-gel"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/submolecular-biology.md",
+   "title": "Submolecular Biology",
+   "category": "concept",
+   "tldr": "The name Albert Szent-Gy\u00f6rgyi gave in his 1960 book *Introduction to a Submolecular Biology* to the research program that studies life at the level *below* the molecule \u2014 where electrons, not molecules, are the units of analysis. Where molecular biology builds upward from atoms to genes and macromol",
+   "tags": [
+    "submolecular-biology",
+    "szent-gyorgyi",
+    "electrons",
+    "semiconduction",
+    "bioenergetics",
+    "framework",
+    "molecular-biology",
+    "structured-water",
+    "philosophy-of-biology",
+    "peat-influence"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/sugar.md",
+   "title": "Sugar",
+   "category": "concept",
+   "tldr": "Ray Peat treated sugar \u2014 the natural class of fructose, sucrose, glucose, and lactose found in ripe fruit, honey, milk, and refined white sugar \u2014 as the most metabolically protective fuel in the human diet. This inverts the mainstream consensus that sugar is universally harmful. The page below is th",
+   "tags": [
+    "sugar",
+    "fructose",
+    "sucrose",
+    "glucose",
+    "lactose",
+    "peat-central",
+    "randle-cycle",
+    "oxidative-metabolism",
+    "inversion",
+    "carbohydrate"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/warburg-effect.md",
+   "title": "Warburg Effect",
+   "category": "concept",
+   "tldr": "Otto Warburg's 1924 observation that cancer cells ferment glucose to lactic acid even when oxygen is available \u2014 the empirical foundation of Ray Peat's mitochondrial-damage theory of cancer and, more broadly, of the bioenergetic view that disease is the loss of oxidative respiration. The same shift ",
+   "tags": [
+    "cancer",
+    "warburg",
+    "glycolysis",
+    "mitochondria",
+    "stress",
+    "aging",
+    "lactic-acid",
+    "respiratory-defect"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/blood-sugar.research.md",
+   "title": "Blood Sugar \u2014 Research Brief",
+   "category": "concepts",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/exercise.research.md",
+   "title": "Exercise \u2014 Research Brief",
+   "category": "concepts",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/free-fatty-acids.md",
+   "title": "Free Fatty Acids",
+   "category": "concepts",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/free-fatty-acids.research.md",
+   "title": "Free Fatty Acids \u2014 Research Brief",
+   "category": "concepts",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/glucose.md",
+   "title": "Glucose",
+   "category": "concepts",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/hormesis.research.md",
+   "title": "Hormesis \u2014 Research Brief",
+   "category": "concepts",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/intermittent-fasting.md",
+   "title": "Intermittent Fasting",
+   "category": "concepts",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/red-light.research.md",
+   "title": "Red Light \u2014 Research Brief",
+   "category": "concepts",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/sleep.md",
+   "title": "Sleep",
+   "category": "concepts",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "concepts/tsh.md",
+   "title": "TSH",
+   "category": "concepts",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "concepts/xenoestrogens.md",
+   "title": "Xenoestrogens",
+   "category": "concepts",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "conditions/adhd.md",
+   "title": "ADHD (Attention-Deficit/Hyperactivity)",
+   "category": "condition",
+   "tldr": "Peat reframes ADHD as an energy-deficit in the prefrontal cortex \u2014 the highest-metabolic-demand part of the brain \u2014 and explains the 'paradoxical' calming effect of stimulants in physiological terms: stimulants restore frontal-lobe energy supply, which restores executive function, which suppresses t",
+   "tags": [
+    "adhd",
+    "hyperactivity",
+    "attention",
+    "ritalin",
+    "methylphenidate",
+    "prefrontal-cortex",
+    "brain-stress-syndrome"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "conditions/allergies-asthma.md",
+   "title": "Allergies and Asthma",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, allergies and asthma are not primarily IgE-driven immune diseases. They are expressions of a metabolic-inflammatory field \u2014 chronic histamine and serotonin elevation, gut dysbiosis with endotoxin leak, PUFA-driven prostaglandin excess, hypothyroidism, and a CO2 deficit that ",
+   "tags": [
+    "allergy",
+    "asthma",
+    "atopic",
+    "histamine",
+    "serotonin",
+    "cyproheptadine",
+    "bag-breathing",
+    "hypothyroid",
+    "peat-contrarian"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/alzheimers.md",
+   "title": "Alzheimer's Disease",
+   "category": "condition",
+   "tldr": "Alzheimer's disease is the most-diagnosed subset of the [[dementia|dementia]] syndrome and the single condition for which mainstream neurology has built the longest pharmacological track record \u2014 and the longest record of failure. In Ray Peat's framework AD is not a primary amyloid disease but a bra",
+   "tags": [
+    "alzheimers",
+    "dementia",
+    "amyloid",
+    "tau",
+    "type-3-diabetes",
+    "methylene-blue",
+    "apoe4",
+    "peat-contrarian",
+    "brain-energy",
+    "lecanemab",
+    "aducanumab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/anxiety-depression.md",
+   "title": "Anxiety and Depression",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, anxiety and depression are not chemical imbalances of a happiness neurotransmitter but the visible behavior of a cell that cannot respire \u2014 a metabolic shutdown with elevated serotonin, cortisol, and estrogen and depleted thyroid, progesterone, and CO\u2082. The SSRIs the field i",
+   "tags": [
+    "anxiety",
+    "depression",
+    "serotonin",
+    "ssri-critique",
+    "thyroid",
+    "progesterone",
+    "cortisol",
+    "endotoxin",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/arthritis.md",
+   "title": "Arthritis",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, arthritis is not a wear-and-tear problem (osteoarthritis) or an immune-system error (rheumatoid arthritis) but a single bioenergetic failure expressed in joint tissue \u2014 chronic [[inflammation]] driven by [[estrogen]] excess, [[serotonin]] and prostaglandin amplification, [[p",
+   "tags": [
+    "arthritis",
+    "rheumatoid",
+    "osteoarthritis",
+    "joints",
+    "autoimmunity",
+    "dhea",
+    "progesterone",
+    "thyroid",
+    "estrogen",
+    "serotonin",
+    "pufa",
+    "aspirin",
+    "peat-patent"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/autism.md",
+   "title": "Autism (Autism Spectrum Disorder)",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, autism is not a primarily genetic disorder but a developmental metabolic condition shaped by a stack of converging contributors during gestation and early infancy \u2014 maternal PUFA load and environmental estrogen, maternal hypothyroidism, in-utero stress, vitamin K and nutrien",
+   "tags": [
+    "autism",
+    "asd",
+    "neurodevelopmental",
+    "maternal-pufa",
+    "serotonin",
+    "gut-brain",
+    "controversial",
+    "peat-frame"
+   ],
+   "confidence": "low"
+  },
+  {
+   "path": "conditions/bipolar.md",
+   "title": "Bipolar Disorder (Manic-Depressive Cycle)",
+   "category": "condition",
+   "tldr": "Peat treats bipolar as one phase-pair of his 'brain stress syndrome' \u2014 both manic and depressive phases run on elevated adrenalin + cortisol. Diagnostic tell: morning temperature is HIGH in both phases (opposite of simple hypothyroidism), and falls after breakfast as blood sugar lets the stress horm",
+   "tags": [
+    "bipolar",
+    "mania",
+    "depression",
+    "manic-depression",
+    "lithium",
+    "adrenalin",
+    "cortisol",
+    "thyroid",
+    "brain-stress-syndrome"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "conditions/cancer.md",
+   "title": "Cancer",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, cancer is not the cell, the tumor, or the tissue \u2014 it is the organism-wide collagen-and-fibrosis-and-stress-hormone field that selects for tumors, reconstitutes them when locally removed, and stiffens every tissue in parallel as the body ages. The somatic-mutation orthodoxy ",
+   "tags": [
+    "cancer",
+    "oncology",
+    "peat-central",
+    "hub",
+    "mitochondrial-disease",
+    "warburg",
+    "cancer-field",
+    "fibrosis",
+    "estrogen",
+    "pufa",
+    "aging",
+    "regulatory-capture"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/cancer/cancer-treatment-iatrogenesis.md",
+   "title": "Cancer Treatment Iatrogenesis",
+   "category": "condition",
+   "tldr": "",
+   "tags": [
+    "cancer",
+    "treatment",
+    "iatrogenesis",
+    "radiation",
+    "chemotherapy",
+    "surgery",
+    "aspirin",
+    "dca",
+    "methylene-blue",
+    "peat-contrarian"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "conditions/cancer/estrogen-and-cancer.md",
+   "title": "Estrogen and Cancer",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, the female cancer triad (breast, ovarian, uterine, endometrial) is one hormonal phenotype rather than four diseases \u2014 the local expression in different tissues of a single estrogen-PUFA-respiratory-failure axis. Progesterone is anti-cancer at the mitochondrial level (synthes",
+   "tags": [
+    "cancer",
+    "estrogen",
+    "progesterone",
+    "hormonal-cancer",
+    "breast-cancer",
+    "ovarian-cancer",
+    "WHI",
+    "HRT",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/cold-flu.md",
+   "title": "Cold and Flu",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, the cold is the cellular state and the virus is the opportunist. Treatment targets the inflammatory cascade \u2014 not the virus \u2014 through aspirin, vitamin D, gut protection, and the metabolic substrate that keeps cells stable enough to refuse viral assembly.",
+   "tags": [
+    "cold",
+    "flu",
+    "virus",
+    "immune",
+    "inflammation",
+    "endotoxin",
+    "aspirin",
+    "vitamin-d",
+    "thyroid"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/dementia.md",
+   "title": "Dementia",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, Alzheimer's disease and the related dementias are not amyloid-protein diseases but late-stage expressions of a brain-energy failure decades in the making \u2014 an oxidative-respiratory defect driven by accumulated PUFA, the estrogen rise that comes with aging, iron and aluminum ",
+   "tags": [
+    "dementia",
+    "alzheimers",
+    "brain-aging",
+    "brain-energy",
+    "estrogen",
+    "iron",
+    "pufa",
+    "progesterone",
+    "thyroid",
+    "lipid-peroxidation",
+    "methylene-blue",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/diabetes.md",
+   "title": "Diabetes",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, diabetes is not a disease of too much sugar but a metabolic-respiratory failure in which cells starve for glucose in the presence of high blood glucose, driven by free fatty acids \u2014 overwhelmingly from accumulated polyunsaturated fat \u2014 blocking glucose oxidation. The convent",
+   "tags": [
+    "diabetes",
+    "type-1",
+    "type-2",
+    "gestational",
+    "hub",
+    "peat-central",
+    "insulin-resistance",
+    "iatrogenesis",
+    "mortality-inversion",
+    "randle-cycle",
+    "pufa",
+    "broda-barnes",
+    "regulatory-capture"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/diabetes/diabetes-complications.md",
+   "title": "Diabetes Complications",
+   "category": "condition",
+   "tldr": "Most of what mainstream endocrinology calls 'diabetic complications' \u2014 retinopathy, neuropathy, nephropathy, diabetic foot, the diabetic cardiomyopathy that mirrors Meerson's stress-injured heart, osteopenia, soft-tissue calcification, the wider capillary spacing and chronic tissue hypoxia \u2014 were, i",
+   "tags": [
+    "diabetes",
+    "complications",
+    "neuropathy",
+    "retinopathy",
+    "nephropathy",
+    "cardiovascular",
+    "iatrogenesis",
+    "hammes",
+    "broda-barnes"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/diabetes/insulin-resistance-and-metabolic-syndrome.md",
+   "title": "Insulin Resistance and Metabolic Syndrome",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, the chronic clinical entity that mainstream endocrinology calls 'insulin resistance' or 'metabolic syndrome' is not a primary defect of insulin receptors and not a freestanding 'syndrome.' It is the long-running clinical phenotype of a body chronically running on free fatty ",
+   "tags": [
+    "diabetes",
+    "insulin-resistance",
+    "metabolic-syndrome",
+    "fatty-liver",
+    "nafld",
+    "pcos",
+    "peat-central",
+    "hyperinsulinemia",
+    "visceral-obesity",
+    "pai-1",
+    "dyslipidemia"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/eczema.md",
+   "title": "Eczema",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, eczema is not a primarily immune-mediated skin disease but the cutaneous expression of an atopic-march field \u2014 gut dysbiosis with endotoxin leak, chronic histamine and serotonin elevation, PUFA-loaded skin lipids, a cold hypothyroid mucosal barrier, and (in women) estrogen e",
+   "tags": [
+    "eczema",
+    "atopic-dermatitis",
+    "skin",
+    "allergy",
+    "histamine",
+    "cyproheptadine",
+    "gut",
+    "atopic-march"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/endometriosis.md",
+   "title": "Endometriosis",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, endometriosis is not an autoimmune disorder or a surgical disease \u2014 it is the predictable end-state of chronic unopposed estrogen, hypothyroidism, and a self-amplifying aromatase-prostaglandin loop. The endometriotic lesion makes its own estrogen, locally and tonically; prog",
+   "tags": [
+    "endometriosis",
+    "estrogen",
+    "progesterone",
+    "thyroid",
+    "aromatase",
+    "prostaglandins",
+    "womens-health",
+    "xenoestrogens",
+    "pufa",
+    "inflammation",
+    "fibrosis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/fatty-liver.md",
+   "title": "Fatty Liver Disease (NAFLD)",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, non-alcoholic fatty liver disease is not a sugar disease, not a calorie disease, and not a genetic accident. It is the predictable hepatic consequence of decades of polyunsaturated fat intake on a background of low protein quality, estrogen excess, leaky-gut endotoxin, chron",
+   "tags": [
+    "fatty-liver",
+    "nafld",
+    "hepatic-steatosis",
+    "pufa",
+    "insulin-resistance",
+    "peat-frame"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/fibroids.md",
+   "title": "Uterine Fibroids",
+   "category": "condition",
+   "tldr": "Uterine fibroids (leiomyomata) are, in Ray Peat's framework, fibrosis of the uterine smooth muscle \u2014 the myometrial expression of the same chronic estrogen/aromatase loop that drives endometriosis, adenomyosis, and breast fibrocystic disease. The lesion is locally estrogen-synthesizing; the protecti",
+   "tags": [
+    "fibroids",
+    "leiomyoma",
+    "estrogen",
+    "progesterone",
+    "thyroid",
+    "aromatase",
+    "fibrosis",
+    "womens-health",
+    "hysterectomy",
+    "xenoestrogens",
+    "vitamin-k",
+    "pufa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/gallstones.md",
+   "title": "Gallstones",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, gallstones are not primarily a cholesterol disease but a bile-stagnation phenotype \u2014 the end-product of estrogen excess, hypothyroidism, low-fat dieting, PUFA-induced cholestasis, and prolonged fasting. The gallbladder of a hypothyroid, estrogen-dominant woman on a chronic l",
+   "tags": [
+    "gallstones",
+    "gallbladder",
+    "bile",
+    "cholestasis",
+    "estrogen",
+    "women-dominant",
+    "low-fat-iatrogenic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/hair-loss.md",
+   "title": "Hair Loss",
+   "category": "condition",
+   "tldr": "Ray Peat treated androgenetic alopecia as a metabolic-stress signature, not a DHT problem. Falling hair is a downstream marker of low [[thyroid]] function, [[prolactin]] and [[cortisol]] elevation, [[estrogen]]-driven prostaglandin damage to the follicle, and starvation of scalp tissue for oxidative",
+   "tags": [
+    "hair",
+    "alopecia",
+    "dht",
+    "thyroid",
+    "prolactin",
+    "finasteride",
+    "progesterone",
+    "copper",
+    "scalp",
+    "androgenetic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/hashimotos.md",
+   "title": "Hashimoto's Thyroiditis",
+   "category": "condition",
+   "tldr": "Hashimoto's, in Ray Peat's framework, is not a primary autoimmune attack. It is the downstream signature of a gland injured by chronic TSH elevation, iodine excess, estrogen dominance, gut endotoxin, and selenium deficiency. TPO and thyroglobulin antibodies are cleanup signals for damaged tissue, no",
+   "tags": [
+    "hashimotos",
+    "thyroid",
+    "autoimmune",
+    "antibodies",
+    "iodine",
+    "selenium",
+    "gut",
+    "peat-contrarian"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/heart-disease.md",
+   "title": "Heart Disease",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, atherosclerotic and ischemic heart disease are not lipid disorders but the cardiovascular expression of hypothyroidism \u2014 a thyroid problem solved, in principle, before the second world war and then buried by the cholesterol hypothesis, the seed oil industry, and the diagnost",
+   "tags": [
+    "thyroid",
+    "cholesterol",
+    "cardiovascular",
+    "atherosclerosis",
+    "statins",
+    "pufa",
+    "progesterone",
+    "estrogen",
+    "broda-barnes",
+    "heart-failure"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/kidney-disease.md",
+   "title": "Kidney Disease",
+   "category": "condition",
+   "tldr": "In Peat's framework, chronic kidney disease (CKD) is not primarily a filtration-failure disease but a chronic metabolic-and-hormonal phenotype \u2014 accumulated PUFA in renal tissue, chronic estrogen excess, hypothyroidism reducing renal blood flow, chronic inflammation, and hepatic glucose-deprivation ",
+   "tags": [
+    "kidney",
+    "ckd",
+    "renal",
+    "nephritis",
+    "dialysis",
+    "peat-contrarian"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/lyme.md",
+   "title": "Lyme Disease",
+   "category": "condition",
+   "tldr": "Lyme disease in Ray Peat's framework is a *Borrelia burgdorferi* spirochetal infection \u2014 often accompanied by tick-borne co-infections (Bartonella, Babesia, Ehrlichia, Anaplasma) \u2014 whose acute form responds reliably to a short course of the right tetracycline-class antibiotic and whose chronic form ",
+   "tags": [
+    "- lyme"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "conditions/mania.md",
+   "title": "Mania (Manic Phase)",
+   "category": "condition",
+   "tldr": "The manic phase looks like high-energy euphoria but is actually a hyper-adrenergic, hyper-cortisol stress state \u2014 the same axis as the depressive phase, just with a different surface. Peat's intervention focus: lower adrenalin and serotonin via thyroid, sodium, sugar, sleep, and (where indicated) li",
+   "tags": [
+    "mania",
+    "hypomania",
+    "bipolar",
+    "adrenalin",
+    "serotonin",
+    "lithium",
+    "brain-stress-syndrome"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "conditions/menopause.md",
+   "title": "Menopause",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework menopause is not estrogen deficiency but the collapse of progesterone in the presence of continuing estrogen production \u2014 a relative estrogen excess that takes roughly four years to grind down, accompanied by lowered thyroid, raised cortisol and adrenaline, rising free fatty ",
+   "tags": [
+    "menopause",
+    "perimenopause",
+    "hot-flashes",
+    "hormones",
+    "estrogen",
+    "progesterone",
+    "womens-health",
+    "thyroid",
+    "hrt",
+    "whi",
+    "premarin",
+    "osteoporosis",
+    "climacteric",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/mental-health-cluster.md",
+   "title": "Mental Health Cluster \u2014 Peat's Framework",
+   "category": "condition",
+   "tldr": "Peat treats mood disorders (depression, anxiety, mania, schizophrenia, ADHD, autism) as one 'brain stress syndrome' \u2014 an energy/respiration failure mediated by serotonin, estrogen, hypothyroidism, endotoxin, and PUFA. Alternatives to psychotropics target metabolic root causes.",
+   "tags": [
+    "mental-health",
+    "mania",
+    "bipolar",
+    "depression",
+    "anxiety",
+    "schizophrenia",
+    "psychotropics",
+    "ssri",
+    "lithium",
+    "brain-stress-syndrome"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/methemoglobinemia.md",
+   "title": "Methemoglobinemia",
+   "category": "condition",
+   "tldr": "The condition in which hemoglobin's iron is oxidized from Fe\u00b2\u207a (which carries oxygen) to Fe\u00b3\u207a (which does not), so the patient is cyanotic despite high arterial pO\u2082. The FDA-approved indication for methylene blue. Peat treated the acute syndrome as the visible tip of a much larger chronic problem \u2014 ",
+   "tags": [
+    "hemoglobin",
+    "iron",
+    "oxygen",
+    "nitrite",
+    "nitric-oxide",
+    "methylene-blue",
+    "hypoxia",
+    "blue-baby",
+    "cytochrome-b5-reductase"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "conditions/multiple-sclerosis.md",
+   "title": "Multiple Sclerosis",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, multiple sclerosis is not an immune system that has decided to chew through its own myelin but a chronic neuroinflammatory state \u2014 driven by estrogen excess, polyunsaturated fat in the myelin sheath, hypothyroidism, endotoxin, serotonin elevation, and the failure of the olig",
+   "tags": [
+    "multiple-sclerosis",
+    "ms",
+    "autoimmune",
+    "neuroinflammation",
+    "demyelination",
+    "estrogen",
+    "progesterone",
+    "pufa",
+    "thyroid",
+    "pregnenolone",
+    "oligodendrocytes",
+    "serotonin"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/obesity.md",
+   "title": "Obesity",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, obesity is not an eating-discipline failure or a regulated set-point disorder; it is the visible surface of a metabolic-respiratory failure \u2014 accumulated polyunsaturated fat suppressing thyroid, chronic stress hormones mobilizing free fatty acids, the Randle block forcing fa",
+   "tags": [
+    "obesity",
+    "weight",
+    "metabolism",
+    "peat-central",
+    "hub",
+    "iatrogenic",
+    "livestock-history",
+    "coconut-oil"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/obesity/iatrogenic-obesity.md",
+   "title": "Iatrogenic Obesity",
+   "category": "condition",
+   "tldr": "The obesity that arrives as a side effect of medical management \u2014 psychiatric medications (antipsychotics, SSRIs, lithium), corticosteroids, hormonal contraceptives, exogenous insulin, beta-blockers, anticonvulsants, sulfonylureas \u2014 and the obesity that arrives as a side effect of medical dietary or",
+   "tags": [
+    "iatrogenic-obesity",
+    "drug-induced",
+    "ssri-weight",
+    "antipsychotic-weight",
+    "low-fat-iatrogenesis",
+    "eat-less-move-more"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/obesity/leptin-resistance-and-set-point.md",
+   "title": "Leptin Resistance and Set-Point Theory",
+   "category": "condition",
+   "tldr": "Mainstream endocrinology now explains obesity through two intertwined constructs \u2014 leptin resistance (the brain stops 'hearing' the adipose-derived satiety hormone) and a defended body-weight set-point (the hypothalamus 'fights' weight loss back to baseline via adaptive thermogenesis). In Ray Peat's",
+   "tags": [
+    "obesity",
+    "leptin",
+    "leptin-resistance",
+    "set-point",
+    "metabolism",
+    "peat-contrarian",
+    "hypothalamus"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/osteoporosis.md",
+   "title": "Osteoporosis",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework osteoporosis is not a calcium-deficiency disease and not the consequence of estrogen withdrawal. It is a failure of tissue renewal \u2014 bone, like skin and muscle, atrophying under prolonged exposure to estrogen, prolactin, parathyroid hormone, cortisol, and serotonin in a metab",
+   "tags": [
+    "osteoporosis",
+    "bone-density",
+    "calcium",
+    "parathyroid-hormone",
+    "estrogen",
+    "progesterone",
+    "thyroid",
+    "vitamin-k",
+    "vitamin-d",
+    "magnesium",
+    "prolactin",
+    "serotonin",
+    "bisphosphonates",
+    "dexa",
+    "hrt",
+    "whi",
+    "carbon-dioxide",
+    "aging",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/parkinsons.md",
+   "title": "Parkinson's Disease",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework Parkinson's disease is not primarily a neurotoxic-protein-misfolding disease but the late-stage expression of a metabolic failure in the dopaminergic neurons of the substantia nigra \u2014 a respiratory defect produced by lifelong PUFA accumulation, iron loading, gut-derived endot",
+   "tags": [
+    "parkinsons",
+    "neurodegenerative",
+    "dopamine",
+    "l-dopa",
+    "alpha-synuclein",
+    "gut-brain-axis",
+    "iron",
+    "endotoxin",
+    "peat-frame"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/pcos.md",
+   "title": "PCOS",
+   "category": "condition",
+   "tldr": "Polycystic ovary syndrome is not an ovarian disease but a downstream picture of hypothyroidism, gut endotoxin, and estrogen excess starving the corpus luteum of progesterone; metformin, spironolactone, and oral contraceptives medicate the surface while the upstream stress physiology compounds.",
+   "tags": [
+    "pcos",
+    "ovary",
+    "insulin",
+    "estrogen",
+    "womens-health",
+    "hypothyroidism",
+    "endotoxin",
+    "prolactin",
+    "fertility",
+    "hyperandrogenism"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/pms.md",
+   "title": "PMS",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, premenstrual syndrome is not a psychological disorder, a serotonin deficiency, or a mysterious 'sensitivity to one's own hormones,' but a predictable endocrine state \u2014 the luteal-phase collapse of the estrogen-to-progesterone ratio, amplified by hypothyroidism, aldosterone-d",
+   "tags": [
+    "pms",
+    "hormones",
+    "progesterone",
+    "estrogen",
+    "womens-health",
+    "aldosterone",
+    "dalton",
+    "allopregnanolone",
+    "luteal-phase",
+    "menstrual-cycle"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/post-finasteride-syndrome.md",
+   "title": "Post-Finasteride Syndrome (PFS)",
+   "category": "condition",
+   "tldr": "The cluster of persistent sexual, neurological, mood, cognitive, and metabolic dysfunction that follows discontinuation of finasteride or dutasteride. In Ray Peat's framework, PFS is the broad and predictable consequence of chronic blockade of 5\u03b1-reductase \u2014 the same enzyme that produces [[dht|DHT]]",
+   "tags": [
+    "pfs",
+    "finasteride",
+    "dutasteride",
+    "propecia",
+    "5-alpha-reductase",
+    "dht",
+    "allopregnanolone",
+    "neurosteroid",
+    "bile-acids",
+    "post-finasteride-syndrome",
+    "iatrogenic",
+    "androgenic-alopecia",
+    "sexual-dysfunction"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "conditions/psoriasis.md",
+   "title": "Psoriasis",
+   "category": "condition",
+   "tldr": "In Ray Peat's framework, psoriasis is not an autoimmune skin disease but a hyperproliferative one \u2014 keratinocytes that normally take twenty-eight days to mature and shed are forced through the cycle in three or four because the tissue is sitting in a soup of [[serotonin]], [[cortisol]], [[estrogen]]",
+   "tags": [
+    "psoriasis",
+    "psoriatic",
+    "skin",
+    "vitamin-a",
+    "serotonin",
+    "sun",
+    "hla-cw6",
+    "atopic-march-overlap"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/schizophrenia.md",
+   "title": "Schizophrenia",
+   "category": "condition",
+   "tldr": "Peat treats schizophrenia not as a discrete brain disease but as an extreme of the brain-stress-syndrome continuum. PET evidence shows reduced prefrontal glucose metabolism \u2014 an energy-deficit pattern. The therapies Peat lists as having actually worked are physiological, not neurochemical: penicilli",
+   "tags": [
+    "schizophrenia",
+    "psychosis",
+    "hallucination",
+    "dopamine",
+    "antipsychotic",
+    "brain-stress-syndrome",
+    "hypoxia"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "conditions/serotonin-syndrome.md",
+   "title": "Serotonin Syndrome",
+   "category": "condition",
+   "tldr": "The acute toxidrome \u2014 hyperthermia, autonomic instability, neuromuscular hyperactivity, altered mental status \u2014 produced by drug combinations that flood the synapse with serotonin. In Peat's reading, it is not a rare ICU event but the unmasked, full-amplitude version of what SSRIs are doing to tens ",
+   "tags": [
+    "serotonin",
+    "ssri",
+    "maoi",
+    "methylene-blue",
+    "cyproheptadine",
+    "tramadol",
+    "iatrogenesis",
+    "hyperthermia",
+    "autonomic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "conditions/hypothyroidism.md",
+   "title": "Hypothyroidism",
+   "category": "conditions",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/fats/butter.research.md",
+   "title": "Unsaturated Vegetable Oils: Toxic",
+   "category": "fats",
+   "tldr": "",
+   "tags": [
+    "butter",
+    "saturated-fat",
+    "butyric-acid",
+    "margarine",
+    "coconut-oil"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/cheese.research.md",
+   "title": "Cheese",
+   "category": "foods",
+   "tldr": "",
+   "tags": [
+    "cheese",
+    "calcium",
+    "casein",
+    "lactose",
+    "calcium-phosphorus",
+    "cottage-cheese",
+    "parmesan"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/dhea.research.md",
+   "title": "DHEA Research Brief",
+   "category": "hormones",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/insulin.research.md",
+   "title": "Diabetes",
+   "category": "hormones",
+   "tldr": "",
+   "tags": [
+    "insulin",
+    "insulin-resistance",
+    "PUFA",
+    "glucose",
+    "Randle-cycle",
+    "free-fatty-acids",
+    "diabetes",
+    "glucose-oxidation",
+    "lipolysis"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/testosterone.research.md",
+   "title": "Testosterone",
+   "category": "hormones",
+   "tldr": "",
+   "tags": [
+    "testosterone",
+    "PUFA",
+    "estrogen",
+    "prolactin",
+    "DHT",
+    "DHEA",
+    "pregnenolone",
+    "aromatization",
+    "prostate",
+    "heart"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/cellular-electron-flow.md",
+   "title": "Cellular Electron Flow",
+   "category": "mechanism",
+   "tldr": "Electrons, not molecules, are the actual currency of biology in Peat's framework \u2014 patterned flows of electrons through a finely structured protein-polysaccharide-lipid-water gel constitute respiration, contraction, mitosis, and consciousness itself. The Gurwitsch \u2192 Szent-Gy\u00f6rgyi \u2192 Ling \u2192 Peat linea",
+   "tags": [
+    "electron-flow",
+    "gurwitsch",
+    "szent-gyorgyi",
+    "ling",
+    "structured-water",
+    "mitogenetic-rays",
+    "soviet-biology"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "mechanisms/cytochrome-c-oxidase.md",
+   "title": "Cytochrome c Oxidase",
+   "category": "mechanism",
+   "tldr": "Complex IV of the mitochondrial electron transport chain \u2014 the copper-and-iron enzyme that hands four electrons to molecular oxygen and produces water, the terminal step of cellular respiration. In Ray Peat's framework the activity of this one enzyme is the convergence point at which the entire bioe",
+   "tags": [
+    "cytochrome-c-oxidase",
+    "complex-iv",
+    "mitochondria",
+    "electron-transport-chain",
+    "cardiolipin",
+    "copper",
+    "heme",
+    "oxygen",
+    "red-light",
+    "methylene-blue",
+    "nitric-oxide",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/dedifferentiation.md",
+   "title": "Dedifferentiation",
+   "category": "mechanism",
+   "tldr": "Dedifferentiation is the metabolic-driven reversion of a mature, specialized cell to a less-specialized, more proliferative, embryonic-like state. In Ray Peat's framework, it is the single cellular signature shared by cancer, regeneration, and injury repair \u2014 the loss of differentiated phenotype the",
+   "tags": [
+    "dedifferentiation",
+    "cell-identity",
+    "regeneration",
+    "cancer",
+    "stem-cells",
+    "harry-rubin",
+    "peat-frame",
+    "peat-central",
+    "mitochondria",
+    "warburg",
+    "lactic-acid"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/detoxification.md",
+   "title": "Detoxification",
+   "category": "mechanism",
+   "tldr": "In Ray Peat's framework, detoxification is not a cleanse, a fast, or a sweat \u2014 it is the moment-to-moment work an energy-saturated liver does to conjugate hormones, drugs, and bacterial metabolites and dump them into bile while a healthy small intestine carries them out. High oxidative metabolism is",
+   "tags": [
+    "detoxification",
+    "liver",
+    "gut",
+    "endotoxin",
+    "estrogen",
+    "pufa",
+    "phase-I",
+    "phase-II",
+    "glucuronidation",
+    "carrot-salad",
+    "thyroid",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/energy-production.md",
+   "title": "Energy Production",
+   "category": "mechanism",
+   "tldr": "The synthesis hub where multiple substrate pathways converge on a single output \u2014 ATP, carbon dioxide, water, and heat. In Ray Peat's framework, 'energy production' is not a generic accounting category but a question about which path the cell is using to produce ATP and what waste products that path",
+   "tags": [
+    "atp",
+    "energy",
+    "mitochondria",
+    "oxidative-phosphorylation",
+    "glycolysis",
+    "krebs-cycle",
+    "beta-oxidation",
+    "ketogenesis",
+    "energy-charge",
+    "thyroid",
+    "co2",
+    "peat-central",
+    "umbrella"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/fibrosis.md",
+   "title": "Fibrosis",
+   "category": "mechanism",
+   "tldr": "Fibrosis is the body's failure to finish healing \u2014 scar tissue laid down because the resolution machinery that would have regenerated the organ has lost the energetic conditions it requires. In Peat's framework, it is the connective-tissue terminus of chronic inflammation, driven principally by TGF-",
+   "tags": [
+    "fibrosis",
+    "scar-tissue",
+    "tgf-beta",
+    "estrogen",
+    "collagen",
+    "myofibroblast",
+    "aldosterone",
+    "aging",
+    "regeneration",
+    "lisinopril"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/foreign-body-carcinogenesis.md",
+   "title": "Foreign-Body Carcinogenesis",
+   "category": "mechanism",
+   "tldr": "Hans Selye and his successors showed that an inert object \u2014 a glass tube, a plastic disc, a slip of cellophane \u2014 implanted under the skin of a rat will, after months of encapsulation in fibrous tissue, induce a sarcoma at the implant site with no chemical carcinogen present. The reaction depends on ",
+   "tags": [
+    "foreign-body-carcinogenesis",
+    "selye",
+    "fibrosis",
+    "cancer-field",
+    "irritation",
+    "mechanical-stress",
+    "peat-frame"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/glycolysis.md",
+   "title": "Glycolysis",
+   "category": "mechanism",
+   "tldr": "The ten-enzyme cytoplasmic pathway that breaks one molecule of glucose into two molecules of pyruvate. Glycolysis itself is neutral \u2014 every cell runs it. The Peat-relevant question is what happens to the pyruvate at the end. Healthy cells push pyruvate into the mitochondrion via [[pyruvate-dehydroge",
+   "tags": [
+    "glycolysis",
+    "pyruvate",
+    "lactate",
+    "warburg",
+    "pasteur-effect",
+    "crabtree-effect",
+    "hif",
+    "hypoxia",
+    "thyroid",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/heme-oxygenase.md",
+   "title": "Heme Oxygenase",
+   "category": "mechanism",
+   "tldr": "Heme oxygenase is the enzyme that destroys heme, generating equimolar biliverdin, free iron, and carbon monoxide. Its inducible form (HO-1) is one of the most stress-responsive genes in mammalian biology \u2014 turned on by oxidative damage, hypoxia, heavy metals, estrogen, inflammation, and hemin itself",
+   "tags": [
+    "heme-oxygenase",
+    "ho-1",
+    "carbon-monoxide",
+    "biliverdin",
+    "iron",
+    "stress-signal",
+    "cancer-field",
+    "peat-frame"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "mechanisms/lipid-peroxidation.md",
+   "title": "Lipid Peroxidation",
+   "category": "mechanism",
+   "tldr": "The chain reaction by which polyunsaturated fats are oxidized into reactive aldehydes \u2014 4-HNE, malondialdehyde, acrolein \u2014 that poison the respiratory enzymes, cross-link proteins, damage DNA, and converge in lipofuscin. Vitamin E interrupts the chain; saturated-fat substitution removes the substrat",
+   "tags": [
+    "pufa",
+    "oxidation",
+    "aging",
+    "free-radicals"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/mitochondria.md",
+   "title": "Mitochondria",
+   "category": "mechanism",
+   "tldr": "The organelle where electrons from sugar meet oxygen and produce water, carbon dioxide, and the ATP that maintains cellular structure. In Ray Peat's framework the mitochondrion is not a 'powerhouse' module bolted into the cytoplasm but the physical substrate of [[oxidative-metabolism]] itself \u2014 the ",
+   "tags": [
+    "mitochondria",
+    "atp",
+    "electron-transport",
+    "cardiolipin",
+    "cytochrome-oxidase",
+    "thyroid",
+    "pufa",
+    "warburg",
+    "methylene-blue",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/prostaglandins.md",
+   "title": "Prostaglandins",
+   "category": "mechanism",
+   "tldr": "Prostaglandins are stress hormones, not regulatory signals \u2014 short-lived eicosanoids manufactured on demand from polyunsaturated fats by the COX enzymes, with PGE2 from arachidonic acid functioning as the universal amplifier of inflammation, estrogen production, pain, fever, labor, and tumor growth.",
+   "tags": [
+    "prostaglandins",
+    "pufa",
+    "aspirin",
+    "cox",
+    "inflammation",
+    "pge2",
+    "arachidonic-acid",
+    "estrogen",
+    "cancer",
+    "eicosanoids"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/pyruvate-dehydrogenase.md",
+   "title": "Pyruvate Dehydrogenase",
+   "category": "mechanism",
+   "tldr": "The mitochondrial gatekeeper enzyme that converts pyruvate (the three-carbon end-product of glycolysis) into acetyl-CoA, the fuel the Krebs cycle actually burns. In Ray Peat's framework PDH is the molecular hinge at which the cell either completes the oxidation of glucose to carbon dioxide or slides",
+   "tags": [
+    "pdh",
+    "pyruvate-dehydrogenase",
+    "glycolysis",
+    "krebs-cycle",
+    "mitochondria",
+    "thiamine",
+    "thyroid",
+    "randle",
+    "warburg",
+    "dca",
+    "pdk",
+    "cancer-metabolism",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/respiration.md",
+   "title": "Respiration",
+   "category": "mechanism",
+   "tldr": "Cellular respiration \u2014 the mitochondrial electron transport chain plus ATP synthase that strips electrons from sugar, delivers them to oxygen, and captures the released energy as ATP, CO2, water, and heat. In Peat's writing the word 'respiration' almost always means this internal chemistry, not the ",
+   "tags": [
+    "respiration",
+    "electron-transport-chain",
+    "atp-synthase",
+    "cytochrome-c-oxidase",
+    "complex-i",
+    "complex-iv",
+    "mitochondria",
+    "oxidative-phosphorylation",
+    "co2",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/semiconduction.md",
+   "title": "Semiconduction in Biology",
+   "category": "mechanism",
+   "tldr": "Szent-Gy\u00f6rgyi's 1941 proposal that the proteins of living tissue conduct electrons through delocalized energy bands \u2014 the way doped solid-state semiconductors do \u2014 rather than only through enzyme-mediated point-to-point transfers. The claim was rejected by mainstream biochemistry of its era and part",
+   "tags": [
+    "semiconduction",
+    "szent-gyorgyi",
+    "electrons",
+    "band-theory",
+    "charge-transfer",
+    "methylene-blue",
+    "mitochondria",
+    "cellular-electron-flow",
+    "submolecular-biology",
+    "peat-central"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "mechanisms/tissue-leakiness.md",
+   "title": "Tissue Leakiness",
+   "category": "mechanism",
+   "tldr": "Tissue leakiness \u2014 the inappropriate movement of fluid, proteins, fibrin, and even whole cells across endothelial and cellular barriers \u2014 is, in Ray Peat's framework, the single mechanism that ties together inflammation, edema, metastasis, vascular aging, fibrosis, and chronic disease. The barrier t",
+   "tags": [
+    "tissue-leakiness",
+    "vascular-permeability",
+    "endothelial-barrier",
+    "edema",
+    "metastasis",
+    "aging",
+    "cancer-field",
+    "peat-frame"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/age-pigment.md",
+   "title": "Age Pigment",
+   "category": "mechanisms",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/age-pigment.research.md",
+   "title": "Age Pigment (Lipofuscin) \u2014 Research Brief",
+   "category": "mechanisms",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/aromatase.md",
+   "title": "Aromatase",
+   "category": "mechanisms",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/endotoxin.md",
+   "title": "Endotoxin",
+   "category": "mechanisms",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/lactic-acid.md",
+   "title": "Lactic Acid",
+   "category": "mechanisms",
+   "tldr": "Lactate is the energy-currency of stress \u2014 the chemical exhaust of a cell that has lost the ability to oxidize glucose to carbon dioxide. Peat treated it not as a benign exercise byproduct but as a central driver of cancer, fibrosis, dedifferentiation, and aging, with practical implications spanning",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "mechanisms/pyruvate-dehydrogenase.research.md",
+   "title": "Pyruvate Dehydrogenase \u2014 Research Brief",
+   "category": "mechanisms",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/randle-cycle.md",
+   "title": "Randle Cycle",
+   "category": "mechanisms",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "mechanisms/randle-cycle.research.md",
+   "title": "Randle Cycle \u2014 Research Brief",
+   "category": "mechanisms",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/iodine.research.md",
+   "title": "Iodine",
+   "category": "minerals",
+   "tldr": "",
+   "tags": [
+    "iodine",
+    "iodide",
+    "thyroid",
+    "goiter",
+    "seaweed",
+    "kelp",
+    "supplementation",
+    "hypothyroidism",
+    "Lugols"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "people/broda-barnes.md",
+   "title": "Broda Barnes",
+   "category": "people",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "people/adelle-davis.md",
+   "title": "Adelle Davis",
+   "category": "person",
+   "tldr": "America's most-read popular nutrition writer 1947-1965 \u2014 four bestselling books and an estimated ten million copies sold \u2014 and the only clearly-named precursor Peat positioned himself within. Peat called her reading 'what really influenced me' in the 1950s, defended her in print in 1975 against acad",
+   "tags": [
+    "adelle-davis",
+    "predecessor",
+    "popular-nutrition",
+    "american",
+    "mid-20th-century",
+    "peat-influence",
+    "calcium",
+    "vitamin-b6"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "people/albert-szent-gyorgyi.md",
+   "title": "Albert Szent-Gy\u00f6rgyi",
+   "category": "person",
+   "tldr": "Hungarian biochemist and 1937 Nobel laureate whose vitamin C isolation, electron-donor-acceptor framing of life, and proposed semiconduction in living protein-water systems are the deepest intellectual ancestor of Peat's framework. Where Warburg gave Peat the respiratory defect and Ling gave him the",
+   "tags": [
+    "bioenergetics",
+    "vitamin-c",
+    "electrons",
+    "semiconduction",
+    "structured-water",
+    "methylglyoxal",
+    "retine",
+    "promine",
+    "cancer",
+    "muscle",
+    "peat-influence"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "people/anokhin.md",
+   "title": "Pyotr Anokhin",
+   "category": "person",
+   "tldr": "Soviet physiologist (1898\u20131974), Pavlov's last major student, whose *theory of functional systems* extended [[ukhtomskii|Ukhtomskii's]] dominant into a complete model of goal-directed behavior. The central move was an *acceptor of action results* \u2014 a neural apparatus that holds an anticipated outcom",
+   "tags": [
+    "soviet-physiology",
+    "functional-systems-theory",
+    "anokhin",
+    "anticipation",
+    "acceptor-of-results",
+    "predecessor"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "people/bekhterev.md",
+   "title": "Vladimir Bekhterev",
+   "category": "person",
+   "tldr": "Russian neurologist and psychiatrist (1857\u20131927) whose *Collective Reflexology* (1921) was the first systematic attempt to treat the social group as a biological unit with measurable reflexes, fatigue cycles, and developmental laws \u2014 the school that supplied the broader frame within which Ukhtomskii",
+   "tags": [
+    "soviet-neurology",
+    "bekhterev",
+    "collective-reflexology",
+    "social-physiology",
+    "group-energy",
+    "predecessor"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "people/gilbert-ling.md",
+   "title": "Gilbert Ling",
+   "category": "person",
+   "tldr": "Cell physiologist whose Association-Induction Hypothesis reframed the cell as a structured protein-water gel \u2014 a rechargeable battery, not a leaky membrane with pumps. Peat wrote to him in 1968 and built the entire bioenergetic framework on his physics: energy creates structure, and structure binds ",
+   "tags": [
+    "gilbert-ling",
+    "cell-physiology",
+    "association-induction-hypothesis",
+    "peat-influence"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "people/hans-selye.md",
+   "title": "Hans Selye",
+   "category": "person",
+   "tldr": "Hungarian-Canadian endocrinologist (1907\u20131982) who coined the modern scientific meaning of 'stress' and described the General Adaptation Syndrome \u2014 alarm, resistance, exhaustion \u2014 across four decades at the Universit\u00e9 de Montr\u00e9al. Peat built his entire physiology of disease on Selye's framework whil",
+   "tags": [
+    "stress",
+    "gas",
+    "endocrinology",
+    "cortisol",
+    "progesterone",
+    "adrenal",
+    "peat-influence",
+    "montreal"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "people/hardin-jones.md",
+   "title": "Hardin Jones",
+   "category": "person",
+   "tldr": "UC Berkeley biophysicist and medical statistician (1914\u20131978) whose 1956 ACS-meeting paper and 1969 *Transactions of the New York Academy of Sciences* analysis argued that untreated cancer patients in his cohorts lived as long or longer than treated patients \u2014 and that the cancer establishment's 'cu",
+   "tags": [
+    "hardin-jones",
+    "cancer-critic",
+    "biophysics",
+    "medical-statistics",
+    "ucb",
+    "peat-cited",
+    "regulatory-capture"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "people/otto-warburg.md",
+   "title": "Otto Warburg",
+   "category": "person",
+   "tldr": "Nobel laureate (1931) whose discovery that cancer cells ferment glucose to lactic acid even in the presence of oxygen \u2014 the 'Warburg effect' \u2014 sits at the foundation of Ray Peat's entire framework. Peat treated Warburg's respiratory-defect theory of cancer as the great twentieth-century insight that",
+   "tags": [
+    "otto-warburg",
+    "nobel-laureate",
+    "mitochondria",
+    "cancer",
+    "peat-influence"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "people/paul-ehrlich.md",
+   "title": "Paul Ehrlich",
+   "category": "person",
+   "tldr": "German chemist (1854\u20131915) who synthesized methylene blue as a textile dye, coined the words 'chemotherapy' and 'magic bullet,' founded receptor pharmacology with his side-chain theory of immunity, and shared the 1908 Nobel Prize with \u00c9lie Metchnikoff. Peat treated Ehrlich as both the source of a ge",
+   "tags": [
+    "chemotherapy",
+    "methylene-blue",
+    "history",
+    "magic-bullet",
+    "receptor-theory",
+    "dye-industry",
+    "immunology",
+    "peat-counterpoint"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "people/ray-peat.md",
+   "title": "Ray Peat",
+   "category": "person",
+   "tldr": "Ray Peat (1936\u20132022), California-born American biologist and endocrinologist whose forty-year newsletter, three books, and four-decade body of public radio and podcast interviews founded what readers now call the bioenergetic framework. Trained in humanities before turning to reproductive physiology",
+   "tags": [
+    "ray-peat",
+    "bioenergetics",
+    "biography",
+    "oregon",
+    "endocrinology",
+    "generative-energy",
+    "newsletter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "people/ukhtomskii.md",
+   "title": "Aleksei Ukhtomskii",
+   "category": "person",
+   "tldr": "Russian psychophysiologist (1875\u20131942) whose concept of the *dominant* \u2014 a stable, self-organizing functional system that captures and redirects all incoming stimuli toward its own ends \u2014 gave Peat the missing organism-level link between molecular metabolic state and the behavior, attention, and sel",
+   "tags": [
+    "soviet-physiology",
+    "dominant",
+    "attention",
+    "ukhtomskii",
+    "religious-orthodox-philosopher",
+    "predecessor"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "practices/bag-breathing.md",
+   "title": "Bag Breathing",
+   "category": "practice",
+   "tldr": "Rebreathing exhaled air from a small paper bag for one to five minutes elevates inspired CO2, restores the Bohr effect, and reverses the alkalosis that drives panic, headache, and cold extremities. The simplest demonstration that CO2 is a metabolite, not a waste gas.",
+   "tags": [
+    "co2",
+    "breathing",
+    "buteyko",
+    "anxiety",
+    "altitude"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "practices/cold-plunge-dont-do-it.md",
+   "title": "Cold Plunge \u2014 Don't Do It",
+   "category": "practice",
+   "tldr": "Deliberate cold exposure \u2014 the ice bath, the 60-second cold shower, the 2-minute plunge \u2014 is the highest-profile wellness practice that Ray Peat's framework directly opposes. Cold is the input the hypothyroid body is already drowning in; the dopamine and norepinephrine spike that proponents celebrat",
+   "tags": [
+    "stress",
+    "cold",
+    "hormesis",
+    "counter-practice",
+    "peat-counter-mainstream"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "practices/eat-before-bed.md",
+   "title": "Eat Before Bed",
+   "category": "practice",
+   "tldr": "A small carbohydrate-and-salt snack 30\u201360 minutes before sleep \u2014 orange juice with a pinch of salt, warm milk with honey, a small bowl of ice cream, or salty broth \u2014 pre-loads liver glycogen and blunts the nocturnal adrenaline/cortisol surge that wakes most people between 1 and 4 a.m. The most repea",
+   "tags": [
+    "sleep",
+    "blood-sugar",
+    "stress",
+    "cortisol",
+    "adrenaline",
+    "salt",
+    "sugar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "practices/mechanical-scalp-stimulation.md",
+   "title": "Mechanical Scalp Stimulation",
+   "category": "practice",
+   "tldr": "A daily five-to-ten-minute gentle scalp massage in oil \u2014 fingertips, not nails; pressure to move the galea over the skull, never enough to redden the skin. The signal Peat endorsed is pleasure, not irritation. The lever is local circulation and lymphatic clearance into a scalp the rest of the protoc",
+   "tags": [
+    "hair-loss",
+    "scalp",
+    "circulation",
+    "fibrosis"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "practices/morning-sunlight.md",
+   "title": "Morning Sunlight",
+   "category": "practice",
+   "tldr": "Brief direct exposure to early sun \u2014 eyes unfiltered by sunglasses, as much bare skin as the season allows \u2014 operationalizes Peat's framework of light as the primary regulator of mitochondrial energy production and circadian hormone tone. The practice belongs to the eat-first-then-light sequence, no",
+   "tags": [
+    "light",
+    "circadian",
+    "mitochondria",
+    "mood",
+    "vitamin-d"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "practices/temperature-pulse-tracking.md",
+   "title": "Temperature & Pulse Tracking",
+   "category": "practice",
+   "tldr": "Redirect \u2014 canonical article is [[temperature-tracking]].",
+   "tags": [
+    "redirect",
+    "temperature",
+    "pulse",
+    "metabolic-rate"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "practices/walking.md",
+   "title": "Walking",
+   "category": "practice",
+   "tldr": "Walking is the one form of movement Ray Peat unambiguously endorsed \u2014 leisurely, conversational, embedded in errand or scenery, ideally combined with morning sun. The criterion is not minutes logged but whether the pace keeps the pulse and temperature stable and the breath unforced; once the breath ",
+   "tags": [
+    "exercise",
+    "metabolism",
+    "stress",
+    "walking"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/acne-protocol.md",
+   "title": "Acne Protocol",
+   "category": "protocol",
+   "tldr": "Acne is a multi-factor metabolic-inflammatory-microbiome problem, not a teenage hormone issue. The lever set is large: vitamin A and zinc to differentiate skin cells and balance steroid production, [[thyroid]] to keep both functional, [[estrogen]] suppression in women, [[pufa-depletion]] to drop inf",
+   "tags": [
+    "acne",
+    "skin",
+    "vitamin-a",
+    "zinc",
+    "thyroid",
+    "estrogen",
+    "pufa",
+    "aspirin",
+    "tetracycline",
+    "progesterone",
+    "sebum",
+    "prostaglandins"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/anxiety-depression-protocol.md",
+   "title": "Anxiety-Depression Protocol",
+   "category": "protocol",
+   "tldr": "Action layer on top of [[anxiety-depression]]. Four phases \u2014 substrate (sugar/salt/light/sleep), hormonal (T3, progesterone, pregnenolone), inflammation (aspirin, gelatin, low-PUFA), and serotonin-load (cyproheptadine, antihistamines) \u2014 plus a slow SSRI taper protocol and explicit psychiatric-emerge",
+   "tags": [
+    "anxiety",
+    "depression",
+    "ssri-taper",
+    "progesterone",
+    "t3",
+    "cyproheptadine",
+    "aspirin",
+    "pregnenolone",
+    "protocol"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "protocols/arthritis-protocol.md",
+   "title": "Arthritis Protocol",
+   "category": "protocol",
+   "tldr": "The Peat action layer paired with [[arthritis]]. Phase the work: a daily core (aspirin + K1, gelatin, magnesium, D+K2, mixed tocopherols, saturated-fat cooking) that runs for every arthritis variant; emphasis layers that diverge by diagnosis (RA/lupus \u2192 estrogen reduction + progesterone + cyprohepta",
+   "tags": [
+    "arthritis",
+    "rheumatoid",
+    "osteoarthritis",
+    "lupus",
+    "ankylosing-spondylitis",
+    "psoriatic-arthritis",
+    "aspirin",
+    "progesterone",
+    "dhea",
+    "cyproheptadine",
+    "gelatin",
+    "dmso",
+    "peat-patent",
+    "protocol"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/brain-orthomolecular-protocol.md",
+   "title": "Brain Orthomolecular Protocol",
+   "category": "protocol",
+   "tldr": "Peat's literal 1976 orthomolecular brain-energy list \u2014 ATP, creatine phosphate, niacinamide, potassium, vitamin E, inositol, B vitamins, vitamin C, androgens, progesterone, ginseng, eleutherococcus, cysteine, reduced glutathione, dietary lithium \u2014 assembled in *Mind and Tissue* as the implied therap",
+   "tags": [
+    "brain",
+    "orthomolecular",
+    "neurology",
+    "dementia",
+    "depression",
+    "post-concussion",
+    "niacinamide",
+    "methylene-blue",
+    "progesterone",
+    "thyroid"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "protocols/cancer-protocol.md",
+   "title": "Cancer Protocol",
+   "category": "protocol",
+   "tldr": "The action layer for the Peat-frame cancer page. Three phases \u2014 pre-cancer prevention, active-cancer adjunct, post-treatment recurrence reduction \u2014 built around restored respiration (thyroid, niacinamide, methylene blue, CO\u2082), aggressive estrogen suppression (progesterone 100\u2013300 mg/day in active di",
+   "tags": [
+    "cancer",
+    "protocol",
+    "peat-frame",
+    "progesterone",
+    "aspirin",
+    "niacinamide",
+    "methylene-blue",
+    "dca",
+    "cascara",
+    "thyroid"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/child-feeding.md",
+   "title": "Child Feeding",
+   "category": "protocol",
+   "tldr": "Peat's framework for feeding kids from birth through twelve: breastfeeding ideal, then whole milk and animal foods; egg yolks early, liver at 8-9 months, ripe fruit and orange juice from infancy; no soy formula ever; no early grains, no PUFA-cooked anything, no sweetened drinks; salt and sugar gener",
+   "tags": [
+    "child-feeding",
+    "infant",
+    "weaning",
+    "toddler",
+    "breastfeeding",
+    "formula",
+    "soy-formula",
+    "pediatric",
+    "action-protocol"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/constipation-protocol.md",
+   "title": "Constipation Protocol",
+   "category": "protocol",
+   "tldr": "Chronic constipation in Peat's framework is rarely a fiber-deficit problem. It is a multi-factor pattern \u2014 inadequate bile flow, low thyroid, insufficient mechanical-clearance fiber, dehydration, magnesium deficiency, low gastric acid, and stress-mediated motility loss \u2014 that the standard fiber-and-",
+   "tags": [
+    "constipation",
+    "gut",
+    "transit",
+    "magnesium",
+    "thyroid",
+    "bile",
+    "fiber",
+    "motility",
+    "protocol"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/core-diet-protocol.md",
+   "title": "Core Diet Protocol",
+   "category": "protocol",
+   "tldr": "The action-first daily eating template \u2014 the four staples (sugar, salt, dairy, OJ), the two-meal architecture, optimization layers (gelatin, liver, oysters, eggs), and the hard exclusions \u2014 distilled from Peat's correspondence into a plate you can build today.",
+   "tags": [
+    "diet",
+    "food",
+    "sugar",
+    "dairy",
+    "milk",
+    "orange-juice",
+    "salt",
+    "gelatin",
+    "eggs",
+    "liver",
+    "coconut-oil",
+    "action-protocol"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/cycle-phase-eating.md",
+   "title": "Cycle-Phase Eating",
+   "category": "protocol",
+   "tldr": "How a woman eats across the four phases of the menstrual cycle in Ray Peat's framework \u2014 the same anti-stress diet at every phase, with phase-specific adjustments to salt, sugar, gelatin, protein, and progesterone driven by the rising-and-falling estrogen-to-progesterone ratio. The cycle is not a pr",
+   "tags": [
+    "menstrual-cycle",
+    "follicular",
+    "luteal",
+    "ovulation",
+    "menstruation",
+    "progesterone",
+    "estrogen",
+    "womens-health",
+    "pms",
+    "fertility",
+    "salt",
+    "sugar",
+    "gelatin",
+    "vitamin-e",
+    "action-protocol"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "protocols/dementia-protocol.md",
+   "title": "Dementia Protocol",
+   "category": "protocol",
+   "tldr": "Stage-graded application of the bioenergetic framework \u2014 preventive at midlife (anti-PUFA, T3 for subclinical hypothyroidism, blood donation, evening incandescent light), aggressive at MCI (low-dose methylene blue, daily aspirin, progesterone for women), full-stack at mid-stage (round-the-clock T3 m",
+   "tags": [
+    "dementia",
+    "alzheimer",
+    "methylene-blue",
+    "thyroid",
+    "t3",
+    "iron-lowering",
+    "progesterone",
+    "aspirin",
+    "red-light",
+    "caregiver",
+    "mci",
+    "prevention"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "protocols/diabetes-protocol.md",
+   "title": "Diabetes Protocol",
+   "category": "protocol",
+   "tldr": "The action layer for the [[diabetes]] hub. Three distinct phases for three different patients \u2014 Type 2 substrate restoration (sugar / OJ / milk + PUFA depletion + thyroid + niacinamide + aspirin), Type 1 beta-cell regeneration (Peat's father case as the lineage anchor: brewer's yeast + sugar + pregn",
+   "tags": [
+    "diabetes",
+    "type-1",
+    "type-2",
+    "gestational",
+    "thyroid",
+    "beta-cell-regeneration",
+    "niacinamide",
+    "brewer-yeast",
+    "broda-barnes",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/endotoxin-reduction.md",
+   "title": "Endotoxin Reduction Protocol",
+   "category": "protocol",
+   "tldr": "Daily-practice protocol for lowering the background bacterial-endotoxin load Peat treated as the constant metabolic opponent. The core is a daily raw carrot salad plus rotated antiseptic-fiber sources (bamboo shoots, well-cooked mushrooms), bowel-transit management, and food choices that don't feed ",
+   "tags": [
+    "endotoxin",
+    "gut",
+    "carrot-salad",
+    "bamboo-shoots",
+    "activated-charcoal",
+    "antibiotic",
+    "bowel-transit",
+    "dysbiosis",
+    "protocol"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "protocols/fertility.md",
+   "title": "Fertility",
+   "category": "protocol",
+   "tldr": "The both-partners protocol \u2014 six months of metabolic preparation for sperm and egg, cycle tracking by basal temperature, progesterone for the luteal phase, anti-PUFA for sperm quality, and the case against treating fertility as a women's problem solved by IVF.",
+   "tags": [
+    "fertility",
+    "conception",
+    "thyroid",
+    "progesterone",
+    "sperm",
+    "ovulation",
+    "pufa",
+    "vitamin-e",
+    "both-partners",
+    "action-protocol"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/hair-loss-protocol.md",
+   "title": "Hair Loss Protocol",
+   "category": "protocol",
+   "tldr": "The action layer for the [[hair-loss]] mechanism: T3 and the anti-stress diet first, mechanical-gentle topical work second, hormonal layering (progesterone, DHEA, aspirin, niacinamide) third \u2014 paced over a 12-month minimum horizon. Finasteride, minoxidil, and saw palmetto are explicitly excluded as ",
+   "tags": [
+    "hair-loss",
+    "scalp",
+    "thyroid",
+    "mechanical-stimulation",
+    "progesterone",
+    "dhea",
+    "aspirin",
+    "caffeine",
+    "niacinamide",
+    "copper",
+    "finasteride",
+    "minoxidil"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/heart-disease-protocol.md",
+   "title": "Heart Disease Protocol",
+   "category": "protocol",
+   "tldr": "The Peat-Barnes action layer for coronary disease: stratify by risk (primary prevention, established disease, post-event, on-statin), correct hypothyroidism with desiccated thyroid or low-dose T3, strip PUFA, add magnesium and aspirin, support women with progesterone, and reread the lipid panel as a",
+   "tags": [
+    "heart-disease",
+    "cardiovascular",
+    "broda-barnes",
+    "thyroid",
+    "t3",
+    "magnesium",
+    "aspirin",
+    "progesterone",
+    "statins",
+    "pufa",
+    "niacinamide",
+    "coq10"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/hypothyroid-recovery.md",
+   "title": "Hypothyroid Recovery",
+   "category": "protocol",
+   "tldr": "The five-pillar lifestyle and nutrition layer that makes thyroid recovery actually work \u2014 pro-metabolic diet, micronutrient stack, warmth and circadian rhythm, stress reduction, and the medication context. Thyroid medication is necessary but not sufficient; everything else on this page is what allow",
+   "tags": [
+    "thyroid",
+    "hypothyroidism",
+    "recovery",
+    "diet",
+    "lifestyle",
+    "micronutrients",
+    "tracking",
+    "ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/immune-protocol.md",
+   "title": "Immune Protocol \u2014 Cold and Flu",
+   "category": "protocol",
+   "tldr": "Actionable Peat-aligned protocol for cold, flu, and respiratory illness across four phases: year-round prophylaxis, winter intensification, first-symptoms intervention, and active-illness management. The frame is calming inflammation, not killing viruses; aspirin (with vitamin K), vitamin D, raw car",
+   "tags": [
+    "immune",
+    "protocol",
+    "cold",
+    "flu",
+    "prophylaxis",
+    "aspirin",
+    "vitamin-d",
+    "vitamin-a"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "protocols/liver-restoration.md",
+   "title": "Liver Restoration",
+   "category": "protocol",
+   "tldr": "The liver is the master metabolic, detoxification, glucose-regulating, and thyroid-converting organ. Restoration is not a 'cleanse' \u2014 it is a sequenced rebuild: cut the inputs that overload it (PUFA, alcohol, acetaminophen, megadose vitamin A, fasting), refill its glycogen capacity through small fre",
+   "tags": [
+    "liver",
+    "restoration",
+    "fatty-liver",
+    "nafld",
+    "glycogen",
+    "t4-t3-conversion",
+    "detoxification",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/menopause-protocol.md",
+   "title": "Menopause Protocol",
+   "category": "protocol",
+   "tldr": "The Peat protocol for the menopausal transition: progesterone-first (not estrogen replacement), T3 for thyroid restoration, anti-PUFA across the decade, phase-specific dosing through perimenopause, early post, and 5+ years out, with hot-flash, bone-density, and cognition tactics layered as the metab",
+   "tags": [
+    "menopause",
+    "perimenopause",
+    "postmenopause",
+    "progesterone",
+    "progest-e",
+    "hot-flashes",
+    "bone-density",
+    "hrt-alternative",
+    "t3",
+    "thyroid",
+    "anti-pufa",
+    "vitamin-k2",
+    "magnesium",
+    "cognition",
+    "womens-health",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/methylene-blue-protocol.md",
+   "title": "Methylene Blue Protocol",
+   "category": "protocol",
+   "tldr": "Phased application of low-dose pharmaceutical-grade methylene blue as an electron-donor that bypasses damaged mitochondrial respiratory complexes \u2014 Phase 1 conservative microdose (1\u20135 mg) for tolerance, Phase 2 therapeutic (5\u201350 mg) for chronic fatigue and mild cognitive issues, Phase 3 high-dose (5",
+   "tags": [
+    "methylene-blue",
+    "mitochondria",
+    "electron-donor",
+    "ssri-contraindication",
+    "cognitive-decline",
+    "chronic-fatigue",
+    "cancer-adjunct",
+    "late-corpus",
+    "peat-2014",
+    "antibacterial"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/migraine-prevention.md",
+   "title": "Migraine Prevention Protocol",
+   "category": "protocol",
+   "tldr": "The preventive arm paired with [[migraine]] (which carries acute-rescue dosing separately). Identify your dominant trigger pattern \u2014 hypoglycemic, menstrual, sleep-debt, dietary-serotonin/histamine, stress-letdown, or weather/dehydration \u2014 then run the daily core stack (bedtime snack, evening magnes",
+   "tags": [
+    "migraine",
+    "headache",
+    "prevention",
+    "blood-sugar",
+    "progesterone",
+    "magnesium",
+    "cyproheptadine",
+    "aspirin",
+    "serotonin",
+    "estrogen",
+    "hypothyroidism",
+    "sleep",
+    "menstrual"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/osteoporosis-protocol.md",
+   "title": "Osteoporosis Protocol",
+   "category": "protocol",
+   "tldr": "The action layer for the [[osteoporosis]] mechanism: per-phase dosing for early-postmenopausal vs established osteoporosis vs male osteoporosis, the K2 MK-4 vs MK-7 sub-decision, calcium-from-food ladder (dairy \u2192 eggshell \u2192 sardines), bag-breathing schedule, 12-month tracking template, and the failu",
+   "tags": [
+    "osteoporosis",
+    "protocol",
+    "progesterone",
+    "progest-e",
+    "thyroid",
+    "t3",
+    "vitamin-k",
+    "mk-4",
+    "mk-7",
+    "calcium",
+    "magnesium",
+    "vitamin-d",
+    "eggshell",
+    "bag-breathing",
+    "dexa",
+    "postmenopausal",
+    "male-osteoporosis",
+    "dhea",
+    "pregnenolone",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/pcos-protocol.md",
+   "title": "PCOS Protocol",
+   "category": "protocol",
+   "tldr": "A staged Peat-aligned PCOS protocol: thyroid plus substrate first, gut and endotoxin second, cyclic progesterone third \u2014 with concrete dose ranges, a three-to-six-month ovulation timeline, and explicit rules for transitioning off metformin, spironolactone, and oral contraceptives.",
+   "tags": [
+    "pcos",
+    "ovary",
+    "fertility",
+    "progesterone",
+    "thyroid",
+    "gut-healing",
+    "endotoxin",
+    "carrot-salad",
+    "activated-charcoal",
+    "glycine",
+    "action-protocol"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/photodynamic-therapy.md",
+   "title": "Photodynamic Therapy (PDT)",
+   "category": "protocol",
+   "tldr": "Photodynamic therapy is a cancer treatment that pairs a photosensitizer drug \u2014 methylene blue, hematoporphyrin, indocyanine green, or 5-aminolevulinic acid \u2014 with a targeted wavelength of light (typically 600\u2013810 nm red and near-infrared). The drug accumulates preferentially in tumor tissue because ",
+   "tags": [
+    "photodynamic-therapy",
+    "pdt",
+    "methylene-blue",
+    "red-light",
+    "cancer",
+    "paul-ehrlich",
+    "selective-targeting",
+    "photosensitizer",
+    "singlet-oxygen",
+    "pfizer",
+    "cancer-adjunct",
+    "5-ala",
+    "hematoporphyrin"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "protocols/post-finasteride-syndrome-protocol.md",
+   "title": "Post-Finasteride Syndrome (PFS) Protocol",
+   "category": "protocol",
+   "tldr": "The action layer for [[post-finasteride-syndrome|PFS]]: a five-phase, twelve-to-twenty-four-month restoration sequence built around upstream substrate ([[pregnenolone]], [[progesterone]], thyroid) rather than receptor-level drug fixes. Phase 1 stabilizes diet, thyroid, and confounders. Phase 2 rebui",
+   "tags": [
+    "pfs",
+    "finasteride",
+    "dutasteride",
+    "propecia",
+    "neurosteroid",
+    "allopregnanolone",
+    "progesterone",
+    "pregnenolone",
+    "dhea",
+    "thyroid",
+    "post-finasteride-syndrome",
+    "iatrogenic",
+    "action-protocol"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/pregnancy-nutrition.md",
+   "title": "Pregnancy Nutrition",
+   "category": "protocol",
+   "tldr": "Trimester-by-trimester eating in the Brewer-Peat lineage \u2014 high salt against the ACOG orthodoxy, abundant high-quality protein, calcium-rich milk, the vitamin K \u2192 vitamin D \u2192 magnesium \u2192 B-complex supplement hierarchy, and morning sickness solved with salt and sugar rather than ginger and crackers a",
+   "tags": [
+    "pregnancy",
+    "prenatal",
+    "brewer",
+    "preeclampsia",
+    "toxemia",
+    "morning-sickness",
+    "gestational-diabetes",
+    "salt",
+    "protein",
+    "progesterone",
+    "thyroid",
+    "action-protocol"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/thyroid-dosing.md",
+   "title": "Thyroid Dosing",
+   "category": "protocol",
+   "tldr": "How Ray Peat actually prescribed thyroid: Armour vs. Cytomel vs. Synthroid, divided microgram doses with food, pulse-and-temperature titration, cortisol pre-conditioning, and why TSH is the wrong target. Documentation of what he wrote in correspondence, newsletters, and interviews \u2014 not individual m",
+   "tags": [
+    "thyroid",
+    "dosing",
+    "armour",
+    "cytomel",
+    "T3",
+    "T4",
+    "hypothyroidism"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/weight-loss-protocol.md",
+   "title": "Weight Loss Protocol",
+   "category": "protocol",
+   "tldr": "Peat-frame weight loss is a five-pillar metabolic-restoration protocol \u2014 thyroid optimization, multi-year PUFA depletion, substrate adequacy, walking-only exercise, and stress-and-sleep restoration \u2014 built around the inversion that you lose excess fat by raising the metabolic rate, not by lowering c",
+   "tags": [
+    "weight-loss",
+    "obesity",
+    "thyroid",
+    "pufa-depletion",
+    "anti-stress-diet",
+    "walking",
+    "no-calorie-restriction",
+    "peat-frame"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/anti-stress-diet.md",
+   "title": "The Anti-Stress Diet",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/beverages-ranked.md",
+   "title": "Beverages Ranked",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/carbs-ranked.md",
+   "title": "Carbohydrate Sources Ranked",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/energy-restoration.md",
+   "title": "Energy Restoration",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/estrogen-detox.md",
+   "title": "Estrogen Detox",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/fats-ranked.md",
+   "title": "Dietary Fats Ranked",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/gut-restoration.md",
+   "title": "Gut Restoration",
+   "category": "protocols",
+   "tldr": "Restore digestion in Peat's framework by sterilizing the small intestine, speeding transit, and replenishing structural protein \u2014 not by flooding the bowel with probiotics. Daily carrot salad, well-cooked low-fiber foods, gelatin and broth, judicious antibiotics or charcoal for acute insults, and th",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "protocols/morning-routine.md",
+   "title": "The Peatmaxxing Morning Routine",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/peatmaxxing-cut.md",
+   "title": "The Peatmaxxing Cut",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/proteins-ranked.md",
+   "title": "Protein Sources Ranked",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/pufa-depletion.md",
+   "title": "PUFA Depletion",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/sleep-restoration.md",
+   "title": "Sleep Restoration",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/temperature-tracking.md",
+   "title": "Temperature and Pulse Tracking",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "protocols/vegetables-ranked.md",
+   "title": "Vegetables Ranked",
+   "category": "protocols",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/pregnenolone.research.md",
+   "title": "Pregnenolone \u2014 Research Brief",
+   "category": "research-brief",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/amino-acids/protein.md",
+   "title": "Protein",
+   "category": "substance",
+   "tldr": "Protein is required, but the amino acid composition decides whether it heals or stresses. The defining Peat framing is that muscle meat alone reproduces the amino acid signature of cortisol-driven tissue breakdown; gelatin, dairy, eggs, and shellfish carry the balancing glycine and proline that trad",
+   "tags": [
+    "- amino-acid"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/beverages/orange-juice.md",
+   "title": "Orange Juice",
+   "category": "substance",
+   "tldr": "Peat's single most-recommended consumable \u2014 a pint to a quart daily as the operational center of the anti-stress diet. Where the [[oranges|oranges article]] covers the bioflavonoid chemistry (naringenin, aromatase inhibition, vitamin C in context, heavy-metal protection), this page is the applied-to",
+   "tags": [
+    "orange-juice",
+    "fructose",
+    "glucose",
+    "liver-glycogen",
+    "blood-sugar",
+    "salt",
+    "stress",
+    "adrenaline",
+    "cortisol",
+    "bedtime-snack",
+    "anti-stress-diet"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/drugs/caffeine.md",
+   "title": "Caffeine",
+   "category": "substance",
+   "tldr": "Caffeine \u2014 a methylxanthine that inhibits phosphodiesterase, antagonizes adenosine, and parallels thyroid hormone in its metabolic action. Peat treated it as a protective nutrient at doses several times the mainstream cap, the inverse of the orthodox 'stimulants are bad' framing.",
+   "tags": [
+    "caffeine",
+    "methylxanthine",
+    "phosphodiesterase",
+    "adenosine",
+    "cyclic-amp",
+    "thyroid",
+    "metabolism",
+    "stress",
+    "nootropic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/drugs/cascara-sagrada.md",
+   "title": "Cascara Sagrada",
+   "category": "substance",
+   "tldr": "Redirect \u2014 canonical article is [[cascara]].",
+   "tags": [
+    "redirect",
+    "cascara",
+    "cascara-sagrada"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/drugs/cascara.md",
+   "title": "Cascara",
+   "category": "substance",
+   "tldr": "Cascara sagrada \u2014 the aged bark of Rhamnus purshiana \u2014 is Peat's selectively endorsed bowel-active herb, sitting at the crossroads of three uses he treated as one: low-grade laxative, endotoxin-load reducer, and emodin source with anti-tumor and anti-inflammatory activity. The non-negotiable require",
+   "tags": [
+    "drug",
+    "herb",
+    "laxative",
+    "emodin",
+    "anthraquinone",
+    "cancer-adjunct",
+    "endotoxin-binder",
+    "peat-idiosyncratic",
+    "fda",
+    "koch-quinone-lineage"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/drugs/dca.md",
+   "title": "DCA",
+   "category": "substance",
+   "tldr": "Redirect \u2014 canonical article is [[dichloroacetate]].",
+   "tags": [
+    "redirect",
+    "dca",
+    "dichloroacetate"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/drugs/dichloroacetate.md",
+   "title": "Dichloroacetate (DCA)",
+   "category": "substance",
+   "tldr": "Pharmacological PDH activator \u2014 the substrate-entry counterpart to methylene blue's electron-chain bypass. DCA inhibits pyruvate dehydrogenase kinase, forces glucose carbon back into oxidative phosphorylation, and reverses the Warburg shift. Off-patent, mechanistically vindicated by Michelakis 2007 ",
+   "tags": [
+    "drug",
+    "dca",
+    "dichloroacetate",
+    "pdh-activator",
+    "warburg-counter",
+    "cancer-adjunct",
+    "mitochondrial",
+    "prescription",
+    "off-label",
+    "pdk-inhibitor",
+    "methylene-blue-sister-drug"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "substances/drugs/doxycycline.md",
+   "title": "Doxycycline",
+   "category": "substance",
+   "tldr": "Doxycycline (with tetracycline and minocycline) is the anti-endotoxin antibiotic of choice in Ray Peat's framework \u2014 a tetracycline-class drug whose value comes less from killing infections than from reducing gram-negative bowel flora that produces LPS, plus non-antibiotic effects: matrix-metallopro",
+   "tags": [
+    "- drug"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/drugs/leucomethylene-blue.md",
+   "title": "Leucomethylene Blue",
+   "category": "substance",
+   "tldr": "The reduced, colorless form of methylene blue \u2014 the electron-donor half of a continuously cycling redox couple. Peat treated leucomethylene blue as the operationally active species: the molecule doing work after it has accepted electrons from NADH or NADPH and is ready to hand them on to oxygen, cyt",
+   "tags": [
+    "drug",
+    "redox",
+    "electron-donor",
+    "mitochondria",
+    "cytochrome-oxidase",
+    "methemoglobinemia",
+    "paul-ehrlich",
+    "nadh",
+    "nadph",
+    "quinone-hydroquinone"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "substances/drugs/methylene-blue.md",
+   "title": "Methylene Blue",
+   "category": "substance",
+   "tldr": "The oldest synthetic drug \u2014 a thiazine dye that, at low doses, acts as a redox-active electron carrier capable of bypassing damaged mitochondrial respiratory complexes and delivering electrons to oxygen. Peat treated it as a chemical substitute for the role thyroid hormone normally plays, useful for",
+   "tags": [
+    "drug",
+    "mitochondria",
+    "electron-acceptor",
+    "redox",
+    "dye",
+    "antidote",
+    "antidepressant",
+    "nitric-oxide",
+    "paul-ehrlich",
+    "cytochrome-oxidase",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/fats/arachidonic-acid.md",
+   "title": "Arachidonic Acid",
+   "category": "substance",
+   "tldr": "Arachidonic acid is the 20-carbon, four-double-bond omega-6 fatty acid (20:4 \u03c9-6) the body elongates from dietary linoleic acid and stores in cell-membrane phospholipids \u2014 the substrate from which COX and LOX enzymes generate the inflammatory prostaglandins, leukotrienes, and thromboxanes that Peat ",
+   "tags": [
+    "pufa",
+    "omega-6",
+    "arachidonic-acid",
+    "prostaglandins",
+    "leukotrienes",
+    "eicosanoids",
+    "cox",
+    "lox",
+    "phospholipase",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/fats/cardiolipin.md",
+   "title": "Cardiolipin",
+   "category": "substance",
+   "tldr": "The four-tailed phospholipid that holds the electron transport chain in its functional shape. In Ray Peat's framework, cardiolipin is the dietary-determined skeleton of mitochondrial respiration: when its fatty-acid tails are short and saturated (palmitic acid in the fetus, in low-PUFA adults) cytoc",
+   "tags": [
+    "cardiolipin",
+    "mitochondria",
+    "phospholipid",
+    "pufa",
+    "cytochrome-oxidase",
+    "electron-transport",
+    "palmitic-acid",
+    "linoleic-acid",
+    "aging",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/fats/pufa.md",
+   "title": "Polyunsaturated Fatty Acids (PUFA)",
+   "category": "substance",
+   "tldr": "In Ray Peat's framework PUFA is the structural lever underneath modern degenerative disease \u2014 a class of unstable fats (linoleic, linolenic, arachidonic, EPA, DHA) that suppresses thyroid, generates inflammatory prostaglandins, accumulates in tissues with a ~600-day half-life (roughly four years for",
+   "tags": [
+    "pufa",
+    "linoleic-acid",
+    "seed-oils",
+    "fish-oil",
+    "hub",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/fats/saturated-fat.md",
+   "title": "Saturated Fat",
+   "category": "substance",
+   "tldr": "The structurally stable, oxidation-resistant class of dietary fats Ray Peat consistently endorsed against the seventy-year propaganda effort that demonized them \u2014 the chemical inverse of [[pufa]] and the substrate on which mammalian metabolism evolved to run.",
+   "tags": [
+    "fat",
+    "saturated",
+    "stearic",
+    "palmitic",
+    "coconut",
+    "anti-pufa",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/foods/fruit.md",
+   "title": "Fruit",
+   "category": "substance",
+   "tldr": "Peat's preferred carbohydrate vehicle and the umbrella category for the specific recommendations covered on [[orange-juice]], [[oranges]], [[watermelon]], [[mango]], [[papaya]], [[grapes]], [[cherries]], [[honey]], [[berries]], [[banana]], [[apple]], [[dates]], [[grapefruit]], and [[guava]]. The uni",
+   "tags": [
+    "food",
+    "fruit",
+    "sugar",
+    "fructose",
+    "glucose",
+    "tropical",
+    "ripeness",
+    "potassium",
+    "bioflavonoids",
+    "pufa-free",
+    "anti-stress-diet"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/hormones/adrenaline.md",
+   "title": "Adrenaline",
+   "category": "substance",
+   "tldr": "Adrenaline is the acute glucose-rescue signal. In Peat's framework it rises whenever blood sugar falls \u2014 overnight, between meals, under cold, under chronic hypothyroidism \u2014 and most of what mainstream medicine treats as anxiety, panic, or psychiatric arousal is actually metabolic adrenaline doing i",
+   "tags": [
+    "- hormone"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/hormones/aldosterone.md",
+   "title": "Aldosterone",
+   "category": "substance",
+   "tldr": "Aldosterone is the adrenal mineralocorticoid that signals the kidney to retain sodium at the expense of potassium and magnesium. In Ray Peat's framework it is read not as a salt-balance hormone but as a stress marker: low-sodium diets, hypothyroidism, estrogen excess, PUFA-derived adrenaline, and ch",
+   "tags": [
+    "aldosterone",
+    "raas",
+    "renin",
+    "angiotensin",
+    "salt",
+    "sodium",
+    "mineralocorticoid",
+    "stress",
+    "hormone",
+    "fibrosis",
+    "hypertension",
+    "preeclampsia",
+    "pms",
+    "menopause",
+    "magnesium",
+    "potassium",
+    "vegf",
+    "brewer"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/hormones/allopregnanolone.md",
+   "title": "Allopregnanolone",
+   "category": "substance",
+   "tldr": "The 5\u03b1-reduced, 3\u03b1-hydroxylated metabolite of progesterone and the most potent endogenous positive allosteric modulator of the GABA-A receptor. The neurosteroid through which progesterone actually does most of its anxiolytic, anti-seizure, and sedative work. The 'side action' through which fluoxetin",
+   "tags": [
+    "neurosteroid",
+    "gaba",
+    "anxiolytic",
+    "progesterone-metabolite",
+    "5-alpha-reductase",
+    "postpartum-depression",
+    "pms",
+    "finasteride",
+    "brexanolone",
+    "prozac",
+    "hormones"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/hormones/crh.md",
+   "title": "CRH (Corticotropin-Releasing Hormone)",
+   "category": "substance",
+   "tldr": "Corticotropin-releasing hormone is the hypothalamic peptide that sits one step upstream of ACTH and two steps upstream of cortisol, and in Ray Peat's framework it is a more direct marker of depression, anxiety, and inflammation than the cortisol the field has fixated on. CRH itself activates histami",
+   "tags": [
+    "crh",
+    "crf",
+    "hpa-axis",
+    "stress",
+    "depression",
+    "anxiety",
+    "postpartum",
+    "histamine",
+    "cytokines",
+    "nitric-oxide",
+    "peat-central"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/hormones/dht.md",
+   "title": "DHT (Dihydrotestosterone)",
+   "category": "substance",
+   "tldr": "Dihydrotestosterone is the 5\u03b1-reduced metabolite of testosterone and, in Ray Peat's framework, one of the body's stabilizing steroids \u2014 a bodyguard rather than an assassin. Because DHT cannot be aromatized into [[estrogen]], it is the safer androgen in a man whose [[aromatase]] is already hyperactiv",
+   "tags": [
+    "dht",
+    "dihydrotestosterone",
+    "testosterone",
+    "5-alpha-reductase",
+    "finasteride",
+    "allopregnanolone",
+    "androgen",
+    "neurosteroid",
+    "prostate",
+    "hair-loss",
+    "bph"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/hormones/growth-hormone.md",
+   "title": "Growth Hormone",
+   "category": "substance",
+   "tldr": "Growth hormone is the misnamed pituitary peptide that anti-aging clinics market as a youth-restoring tonic. In Ray Peat's reading of the same literature, the adult endogenous GH surge is a stress signal \u2014 it rises with hypoglycemia, fasting, sleep deprivation, running, heat, hypoxia, shock, and preg",
+   "tags": [
+    "hormone",
+    "growth",
+    "igf-1",
+    "controversial",
+    "peat-contrarian",
+    "stress-hormone",
+    "aging",
+    "pituitary",
+    "cancer",
+    "edema"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/hormones/parathyroid-hormone.md",
+   "title": "Parathyroid Hormone (PTH)",
+   "category": "substance",
+   "tldr": "Parathyroid hormone is the body's calcium-mobilizing emergency signal. In Ray Peat's framework it is not a benign 'calcium regulator' but a catabolic, anti-respiratory hormone of stress and aging \u2014 elevated by low calcium, low vitamin D, and high phosphate; it dissolves bone, calcifies arteries and ",
+   "tags": [
+    "pth",
+    "parathyroid",
+    "calcium",
+    "phosphate",
+    "vitamin-d",
+    "magnesium",
+    "bone",
+    "calcification",
+    "aging",
+    "stress",
+    "inflammation",
+    "milk",
+    "hair-loss",
+    "heart-disease",
+    "klotho",
+    "aldosterone"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/methylglyoxal.md",
+   "title": "Methylglyoxal",
+   "category": "substance",
+   "tldr": "A small dicarbonyl molecule produced as a side-stream of glycolysis and lipid peroxidation that Albert Szent-Gy\u00f6rgyi proposed in the 1950s and 1960s as the missing endogenous oxidative regulator \u2014 the candidate for his anti-cancer 'retine' \u2014 and whose Janus character (protective at homeostatic conce",
+   "tags": [
+    "methylglyoxal",
+    "dicarbonyl",
+    "retine",
+    "promine",
+    "szent-gyorgyi",
+    "ages",
+    "glycation",
+    "glyoxalase",
+    "lactate",
+    "cancer",
+    "diabetes",
+    "manuka-honey",
+    "carbonyl-stress"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "path": "substances/minerals/fluoride.md",
+   "title": "Fluoride",
+   "category": "substance",
+   "tldr": "An industrial byproduct rebranded as a public-health intervention. In Peat's framework fluoride is one of the clearest case studies in [[regulatory-capture]] applied to nutrition \u2014 a waste stream from aluminum smelting and phosphate fertilizer manufacturing that was reclassified, on the strength of ",
+   "tags": [
+    "mineral",
+    "thyroid-suppressor",
+    "industrial",
+    "water-fluoridation",
+    "controversial",
+    "regulatory-capture",
+    "pineal"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/minerals/lead.md",
+   "title": "Lead",
+   "category": "substance",
+   "tldr": "An industrial heavy metal whose twentieth-century history is, alongside [[fluoride]], the cleanest case study of [[regulatory-capture]] in environmental health. Tetraethyl lead in gasoline was defended for half a century by a single industry-funded laboratory (the Kettering Lab at the University of ",
+   "tags": [
+    "mineral",
+    "toxic",
+    "neurotoxin",
+    "industrial",
+    "lead-poisoning",
+    "regulatory-capture-case"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/minerals/selenium.md",
+   "title": "Selenium",
+   "category": "substance",
+   "tldr": "A trace mineral the thyroid cannot work without and the body cannot store much of. Selenium sits at the active site of the deiodinase enzymes that convert T4 to T3 and at the active site of glutathione peroxidase, the cell's main defense against lipid peroxidation. Peat treated it as essential, easi",
+   "tags": [
+    "selenium",
+    "thyroid",
+    "deiodinase",
+    "glutathione-peroxidase",
+    "hashimotos",
+    "t3",
+    "antioxidant",
+    "trace-mineral",
+    "peat-nutrition"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/vitamins/vitamin-c.md",
+   "title": "Vitamin C",
+   "category": "substance",
+   "tldr": "Ascorbic acid is the molecule of [[albert-szent-gyorgyi|Szent-Gy\u00f6rgyi's]] Nobel Prize and the most thoroughly misframed nutrient of the twentieth century. Peat read it the way Szent-Gy\u00f6rgyi did \u2014 as a redox indicator whose oxidized form (dehydroascorbate) predominates in healthy respiring cells and ",
+   "tags": [
+    "vitamin-c",
+    "ascorbic-acid",
+    "ascorbate",
+    "dehydroascorbate",
+    "redox-indicator",
+    "szent-gyorgyi",
+    "bioflavonoids",
+    "iron",
+    "pufa",
+    "megadose",
+    "pauling",
+    "cathcart"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/carbon-dioxide.md",
+   "title": "Carbon Dioxide",
+   "category": "substances",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/cholesterol.md",
+   "title": "Cholesterol",
+   "category": "substances",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/histamine.md",
+   "title": "Histamine",
+   "category": "substances",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/amino-acids/glycine.md",
+   "title": "Glycine",
+   "category": "substances/amino-acids",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/amino-acids/tryptophan.md",
+   "title": "Tryptophan",
+   "category": "substances/amino-acids",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/amino-acids/collagen.md",
+   "title": "Collagen",
+   "category": "substances/amino_acids",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/beverages/alcohol.md",
+   "title": "Alcohol",
+   "category": "substances/beverages",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/beverages/coffee.md",
+   "title": "Coffee",
+   "category": "substances/beverages",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/beverages/mexican-coke.md",
+   "title": "Mexican Coke",
+   "category": "substances/beverages",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/beverages/wine.md",
+   "title": "Wine",
+   "category": "substances/beverages",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/drugs/activated-charcoal.md",
+   "title": "Activated Charcoal",
+   "category": "substances/drugs",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/drugs/aspirin.md",
+   "title": "Aspirin",
+   "category": "substances/drugs",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/drugs/baking-soda.md",
+   "title": "Baking Soda",
+   "category": "substances/drugs",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/drugs/borax.md",
+   "title": "Borax",
+   "category": "substances/drugs",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/drugs/cyproheptadine.md",
+   "title": "Cyproheptadine",
+   "category": "substances/drugs",
+   "tldr": "An old antihistamine (brand Periactin) that also blocks serotonin receptors. Peat's most-recommended pharmaceutical after thyroid and aspirin \u2014 used for anxiety, sleep, appetite, IBS, migraine, and as a rescue from any acute serotonin excess. Effective at fractions of a 4 mg tablet.",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/drugs/naltrexone.md",
+   "title": "Naltrexone",
+   "category": "substances/drugs",
+   "tldr": "Oral opioid antagonist that Peat used as a short-course rescue tool \u2014 third in line behind aspirin and cyproheptadine. Low-dose naltrexone (LDN, 0.5-4.5 mg) blocks the endorphin signaling Peat treated as a chronic stress mediator; brief courses (3-4 days, repeated 2-3 times a year) frequently broke ",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/drugs/progest-e.md",
+   "title": "Progest-E",
+   "category": "substances/drugs",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/butter.md",
+   "title": "Butter",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/cocoa-butter.md",
+   "title": "Cocoa Butter",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "ray-peat",
+    "substances-fats"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/coconut-oil.md",
+   "title": "Coconut Oil",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/fish-oil.md",
+   "title": "Fish Oil",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/ghee.md",
+   "title": "Ghee",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "ray-peat",
+    "substances-fats"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/lard.md",
+   "title": "Lard",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "ray-peat",
+    "substances-fats"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/linoleic-acid.md",
+   "title": "Linoleic Acid",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/linoleic-acid.research.md",
+   "title": "Linoleic Acid \u2014 Research Brief",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/mead-acid.md",
+   "title": "Mead Acid",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/olive-oil.md",
+   "title": "Olive Oil",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/seed-oils.md",
+   "title": "Seed Oils",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/fats/tallow.md",
+   "title": "Tallow",
+   "category": "substances/fats",
+   "tldr": "",
+   "tags": [
+    "ray-peat",
+    "substances-fats"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/apple.md",
+   "title": "Apple",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/avocado.md",
+   "title": "Avocado",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/bamboo-shoots.md",
+   "title": "Bamboo Shoots",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/banana.md",
+   "title": "Banana",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/beans.md",
+   "title": "Beans",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/beef.md",
+   "title": "Beef",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/berries.md",
+   "title": "Berries",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/bone-broth.md",
+   "title": "Bone Broth",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/broccoli.md",
+   "title": "Broccoli",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/carrot-salad.md",
+   "title": "Carrot Salad",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/cheese.md",
+   "title": "Cheese",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/cherries.md",
+   "title": "Cherries",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "ray-peat",
+    "substances-foods"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/chicken.md",
+   "title": "Chicken",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/chocolate.md",
+   "title": "Chocolate",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/cream.md",
+   "title": "Cream",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/dates.md",
+   "title": "Dates",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "ray-peat",
+    "substances-foods"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/eggs.md",
+   "title": "Eggs",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/eggs.research.md",
+   "title": "Eggs \u2014 Research Brief",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/fructose.md",
+   "title": "Fructose",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/fructose.research.md",
+   "title": "Fructose \u2014 Research Brief",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/gelatin.md",
+   "title": "Gelatin",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/gelatin.research.md",
+   "title": "Gelatin \u2014 Research Brief",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/grapefruit.md",
+   "title": "Grapefruit",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/grapes.md",
+   "title": "Grapes",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "ray-peat",
+    "substances-foods",
+    "fruits",
+    "flavonoids",
+    "antioxidants",
+    "bioflavonoids"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/guava.md",
+   "title": "Guava",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/honey.md",
+   "title": "Honey",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/ice-cream.md",
+   "title": "Ice Cream",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/kale.md",
+   "title": "Kale",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/lamb.md",
+   "title": "Lamb",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/liver.md",
+   "title": "Liver",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/liver.research.md",
+   "title": "Liver (Beef/Organ Meat) \u2014 Research Brief",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- organ-meat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/mango.md",
+   "title": "Mango",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "ray-peat",
+    "substances-foods"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/milk.md",
+   "title": "Milk",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/foods/mushrooms.md",
+   "title": "Mushrooms",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/nuts.md",
+   "title": "Nuts",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/oats.md",
+   "title": "Oats",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/oranges.md",
+   "title": "Oranges",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/oysters.md",
+   "title": "Oysters",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/papaya.md",
+   "title": "Papaya",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "ray-peat",
+    "substances-foods"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/pork.md",
+   "title": "Pork",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/potatoes.md",
+   "title": "Potatoes",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/powdered-milk.md",
+   "title": "Powdered Milk",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/raw-milk.md",
+   "title": "Raw Milk",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/seeds.md",
+   "title": "Seeds",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/shellfish.md",
+   "title": "Shellfish",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/shrimp.md",
+   "title": "Shrimp",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/soy.md",
+   "title": "Soy",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/spinach.md",
+   "title": "Spinach",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/starch.md",
+   "title": "Starch",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/starch.research.md",
+   "title": "Starch \u2014 Research Brief",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/sucrose.md",
+   "title": "Sucrose",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/sucrose.research.md",
+   "title": "Sucrose \u2014 Research Brief",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/watermelon.md",
+   "title": "Watermelon",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "ray-peat",
+    "substances-foods"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/white-rice.md",
+   "title": "White Rice",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/whole-wheat.md",
+   "title": "Whole Wheat",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/foods/yogurt.md",
+   "title": "Yogurt",
+   "category": "substances/foods",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/cortisol.md",
+   "title": "Cortisol",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/dhea.md",
+   "title": "DHEA",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/dopamine.md",
+   "title": "Dopamine",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/estrogen.md",
+   "title": "Estrogen",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/insulin.md",
+   "title": "Insulin",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/melatonin.md",
+   "title": "Melatonin",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/pregnenolone.md",
+   "title": "Pregnenolone",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/progesterone.md",
+   "title": "Progesterone",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/hormones/prolactin.md",
+   "title": "Prolactin",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/serotonin.md",
+   "title": "Serotonin",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/testosterone.md",
+   "title": "Testosterone",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/hormones/thyroid.md",
+   "title": "Thyroid",
+   "category": "substances/hormones",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "path": "substances/minerals/calcium.md",
+   "title": "Calcium",
+   "category": "substances/minerals",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/copper.md",
+   "title": "Copper",
+   "category": "substances/minerals",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/iodine.md",
+   "title": "Iodine",
+   "category": "substances/minerals",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/iron.md",
+   "title": "Iron",
+   "category": "substances/minerals",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/magnesium.md",
+   "title": "Magnesium",
+   "category": "substances/minerals",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/phosphate.md",
+   "title": "Phosphate",
+   "category": "substances/minerals",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/minerals/salt.md",
+   "title": "Salt",
+   "category": "substances/minerals",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/vitamins/niacinamide.md",
+   "title": "Niacinamide",
+   "category": "substances/vitamins",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/vitamins/vitamin-a.md",
+   "title": "Vitamin A",
+   "category": "substances/vitamins",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/vitamins/vitamin-b12.md",
+   "title": "Vitamin B12",
+   "category": "substances/vitamins",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/vitamins/vitamin-d.md",
+   "title": "Vitamin D",
+   "category": "substances/vitamins",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/vitamins/vitamin-e.md",
+   "title": "Vitamin E",
+   "category": "substances/vitamins",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  },
+  {
+   "path": "substances/vitamins/vitamin-k.md",
+   "title": "Vitamin K",
+   "category": "substances/vitamins",
+   "tldr": "",
+   "tags": [
+    "- ray-peat"
+   ],
+   "confidence": ""
+  }
+ ]
+}

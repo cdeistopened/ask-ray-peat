@@ -1,0 +1,11 @@
+name: "Source hunt"
+description: "Found Peat material (interview, letter, email exchange) not in the archive"
+labels: ["source"]
+body:
+  - type: input
+    id: url
+    attributes: { label: Link to the material }
+    validations: { required: true }
+  - type: textarea
+    id: context
+    attributes: { label: What it covers and why it matters }

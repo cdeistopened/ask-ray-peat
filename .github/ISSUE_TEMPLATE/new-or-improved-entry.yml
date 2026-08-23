@@ -1,0 +1,21 @@
+name: "New or improved encyclopedia entry"
+description: "Suggest a page to add, or improvements to an existing one"
+labels: ["entry"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change?
+      options: ["New entry", "Improve existing entry", "Add counter-arguments / data gaps"]
+    validations: { required: true }
+  - type: input
+    id: subject
+    attributes: { label: Subject, description: "e.g. 'DHT', 'randle-cycle', 'endometriosis'" }
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes: { label: Peat sources, description: "Which newsletter, book, interview, or email says this? Quote or link." }
+    validations: { required: true }
+  - type: textarea
+    id: notes
+    attributes: { label: Notes }
