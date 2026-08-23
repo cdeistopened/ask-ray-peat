@@ -15,13 +15,13 @@ status: complete
 
 # Chocolate
 
-In a dietary landscape dominated by [[polyunsaturated fats]], chocolate stands out as one of the few widely available foods delivering a genuinely protective fat. Cocoa butter is composed predominantly of stearic acid---a long-chain [[saturated fat]] that Ray Peat placed alongside [[butter]] and [[coconut oil]] in the small category of safe dietary fats. But chocolate is more than its fat. It also provides [[caffeine]] and [[theobromine]] for metabolic stimulation, polyphenols that inhibit [[iron]] absorption as effectively as [[coffee]], and a [[magnesium]] content that rivals nuts without the accompanying PUFA burden. Hans Selye's research demonstrated that cocoa butter could neutralize the cardiac damage caused by [[linoleic acid]]---a finding that transforms chocolate from indulgence into something closer to metabolic medicine.
+In a dietary landscape dominated by [[polyunsaturated-fats]], chocolate stands out as one of the few widely available foods delivering a genuinely protective fat. Cocoa butter is composed predominantly of stearic acid---a long-chain [[saturated-fat]] that Ray Peat placed alongside [[butter]] and [[coconut-oil]] in the small category of safe dietary fats. But chocolate is more than its fat. It also provides [[caffeine]] and [[theobromine]] for metabolic stimulation, polyphenols that inhibit [[iron]] absorption as effectively as [[coffee]], and a [[magnesium]] content that rivals nuts without the accompanying PUFA burden. Hans Selye's research demonstrated that cocoa butter could neutralize the cardiac damage caused by [[linoleic acid]]---a finding that transforms chocolate from indulgence into something closer to metabolic medicine.
 
 ## Stearic Acid: The Heart-Protective Saturated Fat
 
 During a [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats|2011 discussion on energy production and saturated fats]], Peat listed the fats he considered safe: "The safe oils are butter, chocolate fat (which is mostly stearic acid), coconut oil, palm kernel oil, beef fat, lamb fat, and olive oil." Cocoa butter's composition---roughly 35% stearic acid, 35% oleic acid, and 25% palmitic acid, with minimal polyunsaturated fat---places it squarely within Peat's approved category.
 
-Stearic acid behaves differently from other saturated fats in ways that matter for Peat's framework. It does not raise LDL cholesterol (a point even mainstream nutrition concedes), it converts readily to oleic acid in the body, and it provides structural stability to cell membranes without creating the oxidative vulnerability that [[PUFA]] introduces. Where seed oils incorporate into membranes and become sites of destructive [[lipid peroxidation]], stearic acid provides a metabolically inert scaffold that resists oxidative damage.
+Stearic acid behaves differently from other saturated fats in ways that matter for Peat's framework. It does not raise LDL cholesterol (a point even mainstream nutrition concedes), it converts readily to oleic acid in the body, and it provides structural stability to cell membranes without creating the oxidative vulnerability that [[PUFA]] introduces. Where seed oils incorporate into membranes and become sites of destructive [[lipid-peroxidation]], stearic acid provides a metabolically inert scaffold that resists oxidative damage.
 
 The critical evidence came from [[Hans Selye]], the pioneering stress researcher Peat cited frequently. In experiments described during a [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food|2009 episode on food toxins]], Selye showed that stearic acid from cocoa butter "could neutralize the toxic effect on the heart" caused by linoleic acid. This was not merely a reduction in harm---cocoa butter actively reversed cardiac damage from PUFA already present in the diet. The implication is striking: adding chocolate to a diet still contaminated with seed oils provides measurable protection while the slow, four-year process of PUFA elimination continues.
 
@@ -80,6 +80,17 @@ When selecting chocolate products, the key criteria from Peat's perspective are:
 
 Combining chocolate with [[coffee]] delivers both caffeine and theobromine together, creating a potent metabolic combination. The mocha---coffee with chocolate---thus becomes a strategic metabolic intervention rather than mere indulgence: caffeine, theobromine, protective fats, and sugar working in concert to support [[energy production]] and hormonal balance.
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …noid + caffeine + theobromine package; quality of source matters (low cadmium). [[chocolate]] (1,575w)  **Cholesterol** — substrate for……
+- [[core-diet-protocol|protocols/core-diet-protocol]] — …ot a virtue.  Good afternoon snacks: an orange and a glass of milk; a square of [[chocolate]] (the real kind, with cocoa butter not……
+- [[caffeine|substances/drugs/caffeine]] — …own page at [[coffee]]. The other major caffeine-bearing food, chocolate, is at [[chocolate]]. The drug parallels at [[aspirin]] and……
+- [[cocoa-butter|substances/fats/cocoa-butter]] — …butter -- the fat extracted from cacao beans, and the structural foundation of [[chocolate]] -- is one of the richest dietary sources of……
+- [[magnesium|substances/minerals/magnesium]] — …imulant made it a particularly efficient recommendation in Peat's framework.  **[[Chocolate]]** received brief but consistent endorsement:……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats|Energy Production, Diabetes and Saturated Fats]] (KMUD, November 2011)
@@ -91,7 +102,7 @@ Combining chocolate with [[coffee]] delivers both caffeine and theobromine toget
 ## See Also
 
 - [[stearic acid]] - Cocoa butter's primary fatty acid
-- [[saturated fat]] - The protective fat category chocolate belongs to
+- [[saturated-fat]] - The protective fat category chocolate belongs to
 - [[PUFA]] - The harmful fats stearic acid counteracts
 - [[iron]] - Whose absorption cocoa inhibits
 - [[coffee]] - Equally effective at iron inhibition, complementary caffeine source
@@ -101,4 +112,4 @@ Combining chocolate with [[coffee]] delivers both caffeine and theobromine toget
 - [[Hans Selye]] - Demonstrated cocoa butter's cardiac protection
 - [[milk]] - Ideal pairing for cocoa powder
 - [[ice cream]] - The optimal chocolate delivery vehicle
-- [[coconut oil]] - Another safe saturated fat
+- [[coconut-oil]] - Another safe saturated fat

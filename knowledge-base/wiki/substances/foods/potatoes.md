@@ -38,13 +38,13 @@ The implications extend beyond potatoes to all starchy foods, but potatoes are t
 
 Peat's solution was specific and non-negotiable: boil potatoes for forty to sixty minutes, and eat them with fat. In the [[2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply|2015 KMUD episode]], he explained the dual mechanism: "If the starch is very well cooked -- like boiling it for 40 to 60 minutes -- and then eaten with fat, the fat slows down the absorption and allows the digestive enzymes to soften it up so it doesn't get through the intestine without being broken down."
 
-The extended boiling serves the first function: it gelatinizes and breaks apart the crystalline starch structure, making the granules accessible to digestive enzymes. The fat -- ideally [[butter]] or [[coconut oil]], the [[saturated fat]] sources Peat recommended -- serves the second: by slowing gastric emptying and intestinal transit, it gives those enzymes time to complete their work. Without the fat, even well-cooked starch may move through the intestine too quickly for full digestion.
+The extended boiling serves the first function: it gelatinizes and breaks apart the crystalline starch structure, making the granules accessible to digestive enzymes. The fat -- ideally [[butter]] or [[coconut-oil]], the [[saturated-fat]] sources Peat recommended -- serves the second: by slowing gastric emptying and intestinal transit, it gives those enzymes time to complete their work. Without the fat, even well-cooked starch may move through the intestine too quickly for full digestion.
 
 Young potatoes further reduce the risk. In a [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context|2011 discussion on glycemia]], Peat recommended "young turnips and potatoes that haven't maximized starch production, eaten with butter after being thoroughly cooked" as "pretty safe." New potatoes, harvested before the tuber has fully matured, contain less total starch and a higher proportion of sugars -- meaning less of the problematic granular material to begin with.
 
 ## Where Potatoes Fit in the Dietary Hierarchy
 
-In Peat's overall framework, potatoes occupy a middle tier. They are far superior to [[grains]], beans, and most other starchy plant foods -- rice is nutritionally impoverished by comparison, and beans carry their own burden of anti-nutrients and digestive irritants. But they require careful preparation that simpler foods do not. [[Fruit]], [[orange juice]], [[honey]], and [[sugar]] provide energy without any starch risk. [[Milk]] provides superior protein and calcium. [[Eggs]] and [[liver]] provide nutrients the potato cannot.
+In Peat's overall framework, potatoes occupy a middle tier. They are far superior to [[grains]], beans, and most other starchy plant foods -- rice is nutritionally impoverished by comparison, and beans carry their own burden of anti-nutrients and digestive irritants. But they require careful preparation that simpler foods do not. [[Fruit]], [[orange-juice]], [[honey]], and [[sugar]] provide energy without any starch risk. [[Milk]] provides superior protein and calcium. [[Eggs]] and [[liver]] provide nutrients the potato cannot.
 
 The potato's real value emerges for people who want a substantial, filling, savory food that is not an animal product -- or who need variety beyond the fruit-and-dairy pattern that forms the core of Peat's recommendations. For that specific niche, nothing in the plant kingdom competes. The combination of high-quality protein (40% of egg value), complete B vitamin coverage, balanced amino acids, and adequate carbohydrate makes the well-prepared potato genuinely nutritious rather than merely tolerable.
 
@@ -63,6 +63,22 @@ The message is characteristically Peatian: the food itself is not the enemy, but
 - [[calcium]] -- One of three nutrients Peat said potatoes need supplemented
 - [[fruit]] -- The simpler sugar source that avoids starch risks entirely
 - [[sugar]] -- Why simple sugars are preferred over complex carbohydrates
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …and exporting endotoxin and surplus estrogen. Full picture: [[carrot-salad]] + [[potatoes]] + [[mushrooms]] + [[bamboo-shoots]] +……
+- [[glossary|glossary]] — …potassium; well-cooked is the relevant form; framework-acceptable carbohydrate. [[potatoes]] (1,469w)  **Powdered milk** — convenient milk……
+- [[hypothyroid-recovery|protocols/hypothyroid-recovery]] — …tarch that feeds the liver overnight without the irritants of whole grains. See [[potatoes]] and [[white-rice]] in the foods catalogue. 9.……
+- [[banana|substances/foods/banana]] — …eat's framework - [[sugar]] -- What banana starch converts to during ripening - [[potatoes]] -- Another starchy food with similar cooking……
+- [[beans|substances/foods/beans]] — …e of protein, but that requires your intestine to be in fairly good health." If [[potatoes]] -- a food that rates at only 40% of egg yolk……
+- [[broccoli|substances/foods/broccoli]] — …ory entirely from the cruciferous family:  - **Well-cooked root vegetables** -- [[potatoes]], turnips (when thoroughly boiled), carrots……
+- [[shrimp|substances/foods/shrimp]] — …d: sauteed in [[butter]] or [[coconut-oil]], served alongside [[white rice]] or [[potatoes]] for glucose, with a glass of [[milk]] or……
+- [[starch|substances/foods/starch]] — …trogen]] - The hormone reinforced by starch-driven inflammation and endotoxin - [[potatoes]] - The exception, with its keto-acids and……
+- [[whole-wheat|substances/foods/whole-wheat]] — …s endotoxin. [[Honey]] and white [[sugar]] serve similar functions. Well-cooked [[potatoes]] with [[butter]] provide a starchy option that……
+- [[vitamin-c|substances/vitamins/vitamin-c]] — …ent-gyorgyi]]", "[[oxidative-metabolism]]", "[[orange-juice]]", "[[oranges]]", "[[potatoes]]", "[[iron]]", "[[PUFA]]",……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

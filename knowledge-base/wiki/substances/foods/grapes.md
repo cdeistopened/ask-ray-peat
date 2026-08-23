@@ -20,7 +20,7 @@ The flavonoid content in grapes contributes to what Peat describes as a "huge pr
 
 Both whole grapes and grape juice appear in Peat's recommendations, though each has distinct advantages. Fresh grapes, especially dark-pigmented varieties, provide concentrated flavonoids along with [[glucose]] and [[fructose]] in their natural matrix. The juice form offers similar protective compounds without the fiber content that might interfere with digestion in some individuals.
 
-Peat specifically noted that "things rich in flavonoids, such as [[orange juice]] and grape juice, have a huge protective effect" when discussing protection from heavy metal exposure. This suggests grape juice serves as a practical vehicle for delivering therapeutic amounts of flavonoids, particularly for those who need to increase their intake for detoxification purposes.
+Peat specifically noted that "things rich in flavonoids, such as [[orange-juice]] and grape juice, have a huge protective effect" when discussing protection from heavy metal exposure. This suggests grape juice serves as a practical vehicle for delivering therapeutic amounts of flavonoids, particularly for those who need to increase their intake for detoxification purposes.
 
 ## The Wine Question
 
@@ -51,6 +51,16 @@ For individuals working to reduce [[heavy metals|heavy metal]] burden or protect
 Grapes support several key aspects of Peat's metabolic framework beyond their flavonoid content. Their simple sugars—glucose and fructose—provide readily available fuel that supports [[liver]] function and thyroid activity. Unlike starches or complex carbohydrates, these simple sugars require minimal digestive effort while providing immediate metabolic support.
 
 The combination of protective flavonoids with simple sugars creates what Peat would consider an ideal food profile: immediate metabolic fuel paired with compounds that protect against the oxidative stress that energy production inevitably generates. This pairing reduces the net oxidative burden of consuming high-energy foods.
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …**Grapes** — fragile sugar source; resveratrol mainstream story is overhyped. [[grapes]] (847w)  **Guava** — tropical fruit; high vitamin……
+- [[fruit|substances/foods/fruit]] — …overed on [[orange-juice]], [[oranges]], [[watermelon]], [[mango]], [[papaya]], [[grapes]], [[cherries]], [[honey]], [[berries]],……
+- [[mango|substances/foods/mango]] — …ionally endorsed fruits like [[orange-juice|orange juice]], [[watermelon]], and [[grapes]] that topped his hierarchy. For those who……
+- [[watermelon|substances/foods/watermelon]] — …ources and regular consumption)  ## See Also  - [[orange-juice|Orange Juice]] - [[grapes|Grapes]] - [[sugar|Sugar]] - [[liver|Liver]] -……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

@@ -10,7 +10,7 @@ status: complete
 
 # Nuts
 
-Few foods enjoy a more unshakable reputation in mainstream nutrition than nuts. They are the darling of dietitians, the anchor of "heart-healthy" snack recommendations, and the centerpiece of Mediterranean diet pyramids. In Ray Peat's framework, however, nuts occupy a starkly different position: they are concentrated sources of [[polyunsaturated fats]], [[phytic acid]], and enzyme inhibitors--a combination of anti-nutritional factors that makes them, with one narrow exception, incompatible with the pro-metabolic diet. When Peat listed his safe foods in a [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud|2022 KMUD interview]]--"milk, cheese without additives, eggs, low-starch fruit, and generally meat and fish"--nuts were conspicuously absent. That omission was not an oversight. It was a conclusion drawn from decades of studying what polyunsaturated fatty acids do to [[thyroid-function|thyroid function]], [[estrogen]] metabolism, and cellular respiration.
+Few foods enjoy a more unshakable reputation in mainstream nutrition than nuts. They are the darling of dietitians, the anchor of "heart-healthy" snack recommendations, and the centerpiece of Mediterranean diet pyramids. In Ray Peat's framework, however, nuts occupy a starkly different position: they are concentrated sources of [[polyunsaturated-fats]], [[phytic acid]], and enzyme inhibitors--a combination of anti-nutritional factors that makes them, with one narrow exception, incompatible with the pro-metabolic diet. When Peat listed his safe foods in a [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud|2022 KMUD interview]]--"milk, cheese without additives, eggs, low-starch fruit, and generally meat and fish"--nuts were conspicuously absent. That omission was not an oversight. It was a conclusion drawn from decades of studying what polyunsaturated fatty acids do to [[thyroid-function|thyroid function]], [[estrogen]] metabolism, and cellular respiration.
 
 ## The Seed's Chemical Arsenal
 
@@ -57,7 +57,7 @@ This principle--that the plant's survival strategy and the animal's nutritional 
 ## See Also
 
 - [[seeds]] - Share the same anti-nutrient defense mechanisms as nuts
-- [[polyunsaturated fats]] - The primary metabolic concern with nut consumption
+- [[polyunsaturated-fats]] - The primary metabolic concern with nut consumption
 - [[phytic acid]] - Mineral-binding anti-nutrient concentrated in nuts
 - [[estrogen]] - Promoted by the PUFA content of most nuts
 - [[aromatase]] - Enzyme activity increased by polyunsaturated fat consumption
@@ -65,6 +65,18 @@ This principle--that the plant's survival strategy and the animal's nutritional 
 - [[selenium]] - Available from Brazil nuts but better sourced from shellfish and eggs
 - [[thyroid-function|Thyroid function]] - Suppressed by PUFA accumulation from nut consumption
 - [[Randle cycle]] - How fatty acids from nuts block glucose oxidation
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …* — high-PUFA mostly; macadamia is the main exception; not a recommended snack. [[nuts]] (1,477w)  ## O  **Oats** — fiber-heavy starch with……
+- [[vegetables-ranked|protocols/vegetables-ranked]] — …asional snack. | [[pufa]] content dominates. Walnuts are 47% linoleic acid. See [[nuts]]. | | **F** | Raw vegetable juices | Green juices,……
+- [[avocado|substances/foods/avocado]] — …ork, the avocado occupies a gray zone -- not as destructive as [[seed-oils]] or [[nuts]], but far from the protective [[saturated-fat]]……
+- [[seeds|substances/foods/seeds]] — …Metabolic Cost of Seed Fats  The most consequential problem with seeds, as with [[nuts]], is their fatty acid profile. Sarah Murray stated……
+- [[soy|substances/foods/soy]] — …lk - [[seeds]] - Soy shares the anti-nutrient defense mechanisms of all seeds - [[nuts]] - Another seed category with similar PUFA and……
+- [[README|substances/README]] — …es]], [[gelatin]], [[eggs]]) to actively discouraged ([[whole-wheat]], [[soy]], [[nuts]], [[beans]], [[kale]], [[spinach]]). 50 entries. -……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

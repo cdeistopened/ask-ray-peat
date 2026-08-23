@@ -79,6 +79,14 @@ This formula—tropical fruits rotated with citrus and cooked temperate fruits�
 - [[thyroid]] - Supported by the sugars and minerals in guava
 - [[sugar]] - The broader framework guava fits within
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …] (847w)  **Guava** — tropical fruit; high vitamin C; gut-binding pectin fiber. [[guava]] (1,702w)  ## H  **Hair loss** — DHT-as-marker……
+- [[fruit|substances/foods/fruit]] — …, [[honey]], [[berries]], [[banana]], [[apple]], [[dates]], [[grapefruit]], and [[guava]]. The unifying signal: ripe, juicy fruit delivers……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone|Dementia and Progesterone]] (KMUD, 2012)

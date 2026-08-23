@@ -46,7 +46,7 @@ Peat dismissed this concern directly: "Homogenized milk: it's o.k." The xanthine
 
 If pasteurization status and homogenization are not critical variables, what is? In Peat's framework, the factors that determine milk's health impact fall into a clear hierarchy.
 
-**The cow's diet** ranks first. Cows eating their natural grass diet produce milk with more [[saturated fat]], more conjugated linoleic acid, more [[vitamin A]], and less [[PUFA]] than cows fed corn and soy. The rumen converts much of the dietary PUFA into saturated fat, but the conversion is not complete -- grain-fed cows still produce milk with a higher polyunsaturated fat percentage. This is a meaningful difference that affects every glass of milk, raw or pasteurized.
+**The cow's diet** ranks first. Cows eating their natural grass diet produce milk with more [[saturated-fat]], more conjugated linoleic acid, more [[vitamin A]], and less [[PUFA]] than cows fed corn and soy. The rumen converts much of the dietary PUFA into saturated fat, but the conversion is not complete -- grain-fed cows still produce milk with a higher polyunsaturated fat percentage. This is a meaningful difference that affects every glass of milk, raw or pasteurized.
 
 **Adequate intake** ranks second. Peat recommended quantities that most people find surprising -- a quart or more daily -- to achieve the [[calcium]] intake he considered necessary for suppressing [[parathyroid hormone]] and maintaining metabolic rate. Whether that quart comes from raw, pasteurized, or ultrapasteurized milk is far less important than whether it is consumed at all.
 
@@ -76,6 +76,14 @@ The obsession with processing method, in his view, distracts from the metabolic 
 - [[PUFA]] -- Minimized by choosing milk from grass-fed cows
 - [[cheese]] -- Alternative dairy calcium source
 - [[butter]] -- Concentrated dairy fat from the same ruminant source
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …ths of metabolic support is rare in Peat's case notes. Full picture: [[milk]] + [[raw-milk]] + [[hypothyroidism]] +……
+- [[glossary|glossary]] — …essed dairy; quality + safety tradeoff; framework-acceptable when sourced well. [[raw-milk]] (1,426w)  **Red light** — 600–700nm +……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

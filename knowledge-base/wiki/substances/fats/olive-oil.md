@@ -10,19 +10,19 @@ status: complete
 
 # Olive Oil
 
-Olive oil occupies an unusual position in Ray Peat's dietary framework---neither condemned outright like the [[seed oils]] nor embraced as a staple like [[coconut oil]] and butter. Peat himself used olive oil, notably in his recommended [[carrot salad]] dressed with "olive oil, vinegar, and salt," as he described in a [[2020-01-16-jodellefit-jodellefit-insulin-resistance-vegans-low-cortisol-bone-broth-and-coconut|2020 conversation on insulin resistance and coconut]]. But his endorsement came with important qualifications. Olive oil is better than corn oil or canola---dramatically so---yet it is not the metabolically neutral fat its proponents imagine. Its 10 to 20 percent [[PUFA]] content means that liberal use can quietly accumulate the same polyunsaturated fatty acids Peat spent his career warning against.
+Olive oil occupies an unusual position in Ray Peat's dietary framework---neither condemned outright like the [[seed-oils]] nor embraced as a staple like [[coconut-oil]] and butter. Peat himself used olive oil, notably in his recommended [[carrot salad]] dressed with "olive oil, vinegar, and salt," as he described in a [[2020-01-16-jodellefit-jodellefit-insulin-resistance-vegans-low-cortisol-bone-broth-and-coconut|2020 conversation on insulin resistance and coconut]]. But his endorsement came with important qualifications. Olive oil is better than corn oil or canola---dramatically so---yet it is not the metabolically neutral fat its proponents imagine. Its 10 to 20 percent [[PUFA]] content means that liberal use can quietly accumulate the same polyunsaturated fatty acids Peat spent his career warning against.
 
 ## A Different Category from Seed Oils
 
 The crucial distinction between olive oil and industrial seed oils lies in fatty acid composition. As Peat explained in a [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone|2012 episode on dementia and progesterone]], "Olive oil is not considered a PUFA because it only has about 10% PUFA and the other 90% is monounsaturated." This is a meaningful difference. Where soybean oil delivers roughly 55 percent [[linoleic acid]] and sunflower oil can reach 70 percent, olive oil's dominant fatty acid is oleic acid---an omega-9 monounsaturated fat with only one double bond in its chain.
 
-That single double bond makes oleic acid substantially more stable than the multiply-unsaturated linoleic and linolenic acids that characterize seed oils. It does not undergo the same rapid oxidative breakdown inside the body, does not generate the same cascade of toxic aldehydes, and does not suppress [[thyroid-function|thyroid function]] with the same potency. In Peat's hierarchy of dietary fats, oleic acid sits in a tolerable middle ground---neither protective like the short and medium-chain [[saturated fat|saturated fats]] of coconut oil, nor destructive like the polyunsaturated fats of corn and soy.
+That single double bond makes oleic acid substantially more stable than the multiply-unsaturated linoleic and linolenic acids that characterize seed oils. It does not undergo the same rapid oxidative breakdown inside the body, does not generate the same cascade of toxic aldehydes, and does not suppress [[thyroid-function|thyroid function]] with the same potency. In Peat's hierarchy of dietary fats, oleic acid sits in a tolerable middle ground---neither protective like the short and medium-chain [[saturated-fat|saturated fats]] of coconut oil, nor destructive like the polyunsaturated fats of corn and soy.
 
 ## The PUFA That Remains
 
 Tolerance, however, is not endorsement. The 10 to 20 percent of olive oil that is polyunsaturated---primarily linoleic acid---accumulates in tissues just as effectively as the same fatty acid from any other source. A tablespoon of olive oil contains roughly one to two grams of PUFA. For someone using olive oil as a primary cooking fat---drizzling it on salads, sauteing vegetables, dipping bread---daily PUFA intake from olive oil alone can approach or exceed the four-gram threshold Peat identified as the inflection point for increased [[cancer]] risk.
 
-This arithmetic is what separates Peat's perspective from the mainstream Mediterranean diet narrative. Advocates of olive oil consumption often cite studies showing cardiovascular benefits in Mediterranean populations, but Peat observed that those populations also consumed substantial quantities of [[saturated fat]] from sheep's milk cheese, lamb, and goat---fats that are metabolically protective and that rarely feature in the American interpretation of "Mediterranean eating." The olive oil was a component of a diet rich in saturated fats, not a replacement for them.
+This arithmetic is what separates Peat's perspective from the mainstream Mediterranean diet narrative. Advocates of olive oil consumption often cite studies showing cardiovascular benefits in Mediterranean populations, but Peat observed that those populations also consumed substantial quantities of [[saturated-fat]] from sheep's milk cheese, lamb, and goat---fats that are metabolically protective and that rarely feature in the American interpretation of "Mediterranean eating." The olive oil was a component of a diet rich in saturated fats, not a replacement for them.
 
 ## Context-Dependent Acceptability
 
@@ -44,7 +44,7 @@ The practical resolution is straightforward: if using olive oil, choose a good e
 
 Peat's critique of olive oil extends to a broader skepticism about how the Mediterranean diet has been interpreted and marketed. The original observations by Ancel Keys and others noted that certain Mediterranean populations---particularly on Crete---had lower rates of heart disease. But the diets of those populations bore little resemblance to what American nutritionists prescribe under the "Mediterranean" label.
 
-Traditional Cretan diet included large amounts of cheese from sheep and goats (high in saturated fat), lamb and goat meat (again, saturated), wild greens, fruit, and modest amounts of olive oil. The modern American "Mediterranean diet" replaces the saturated animal fats with more olive oil and whole grains---a substitution that inverts the original fat profile. Peat viewed this transformation as another instance of the dietary establishment's long campaign against [[saturated fat]], using olive oil as a palatable vehicle for the same low-saturated-fat ideology that gave rise to the [[seed oils|seed oil]] catastrophe.
+Traditional Cretan diet included large amounts of cheese from sheep and goats (high in saturated fat), lamb and goat meat (again, saturated), wild greens, fruit, and modest amounts of olive oil. The modern American "Mediterranean diet" replaces the saturated animal fats with more olive oil and whole grains---a substitution that inverts the original fat profile. Peat viewed this transformation as another instance of the dietary establishment's long campaign against [[saturated-fat]], using olive oil as a palatable vehicle for the same low-saturated-fat ideology that gave rise to the [[seed-oils|seed oil]] catastrophe.
 
 ## Practical Position in the Fat Hierarchy
 
@@ -61,12 +61,23 @@ Olive oil sits squarely in the middle: not something to fear in small amounts, n
 
 ## See Also
 
-- [[seed oils]] --- The industrial PUFA sources olive oil is often confused with
+- [[seed-oils]] --- The industrial PUFA sources olive oil is often confused with
 - [[PUFA]] --- The polyunsaturated fraction that limits olive oil's safety
-- [[coconut oil]] --- Peat's preferred cooking fat
-- [[saturated fat]] --- The most protective fat category in Peat's framework
+- [[coconut-oil]] --- Peat's preferred cooking fat
+- [[saturated-fat]] --- The most protective fat category in Peat's framework
 - [[linoleic acid]] --- The specific PUFA present in olive oil at 10-20%
 - [[free-fatty-acids]] --- Elevated in extra virgin olive oil relative to refined
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …rated; better than seed oils but worse than saturated fats; not a daily staple. [[olive-oil]] (1,237w)  **Oranges** — vitamin C + fructose……
+- [[arthritis-protocol|protocols/arthritis-protocol]] — …ery restaurant order. Replace with butter, ghee, beef tallow, coconut oil, and ([[olive-oil|olive oil]]) for low-heat dressings. The……
+- [[fats-ranked|protocols/fats-ranked]] — …ation as a safety guarantee - [[ghee|Ghee]] - Butter minus the dairy proteins - [[olive-oil|Olive Oil]] - Acceptable in moderation, not……
+- [[cocoa-butter|substances/fats/cocoa-butter]] — …-- comparable in stability to [[tallow]] and substantially more saturated than [[olive-oil|olive oil]].  Stearic acid occupies a unique……
+- [[README|substances/README]] — …e central villain; [[coconut-oil]], [[butter]], [[ghee]], [[tallow]], [[lard]], [[olive-oil]], [[cocoa-butter]] are the staples Peat……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

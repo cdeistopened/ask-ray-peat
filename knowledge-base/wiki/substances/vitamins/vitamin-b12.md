@@ -93,6 +93,17 @@ This pragmatic stance avoided both the alarmism that sees B12 deficiency everywh
 
 > "I don't think the real causes of a B12 deficiency are known. A generous dietary source of both A and B12 is desirable, but usually not essential."
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …tamin A for most people. Full picture: [[liver]] + [[vitamin-a]] + [[copper]] + [[vitamin-b12]].  ### Are vegetables bad? No, but most……
+- [[glossary|glossary]] — …in B12** — energy + neurological + methylation cofactor; animal-food-dependent. [[vitamin-b12]] (1,796w)  **Vitamin C** — Peat reframed it……
+- [[brain-orthomolecular-protocol|protocols/brain-orthomolecular-protocol]] — …tive recovery in the elderly, post-anesthesia rehabilitation. Full mechanism at [[vitamin-b12]]. Dose: 1-5 mg sublingual daily.  The five……
+- [[protein|substances/amino-acids/protein]] — …ies more preformed [[vitamin-A]] than any other common food, along with copper, [[vitamin-B12|B12]], and the intracellular form of vitamin……
+- [[README|substances/README]] — …ble. [[vitamin-a]], [[vitamin-d]], [[vitamin-e]], [[vitamin-k]], [[vitamin-c]], [[vitamin-b12]], [[niacinamide]]. 7 entries. -……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - Ray Peat's email compilations

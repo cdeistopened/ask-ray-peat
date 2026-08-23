@@ -34,7 +34,7 @@ The mineral density of shellfish is not accidental. Ocean water contains dissolv
 
 ## Low PUFA: The Fat Advantage
 
-One of shellfish's most underappreciated qualities is their fat composition. While [[fish]] -- particularly cold-water fatty fish like salmon and mackerel -- can be high in [[polyunsaturated fats]], shellfish tend to carry a much lower total fat load, and the fats they do contain are more saturated than those of most aquatic animals.
+One of shellfish's most underappreciated qualities is their fat composition. While [[fish]] -- particularly cold-water fatty fish like salmon and mackerel -- can be high in [[polyunsaturated-fats]], shellfish tend to carry a much lower total fat load, and the fats they do contain are more saturated than those of most aquatic animals.
 
 This matters enormously in Peat's framework. PUFA -- especially the omega-3 and omega-6 fatty acids that mainstream nutrition celebrates -- suppress [[thyroid]] function, promote lipid peroxidation, and accumulate in tissues where they interfere with [[oxidative metabolism]] for months or years after ingestion. Peat consistently argued that the fat composition of an animal reflects its diet, and shellfish, feeding on algae, plankton, and detritus rather than other fish, accumulate far less of the problematic long-chain polyunsaturated fats. This makes shellfish a safer animal protein choice than chicken or pork, whose fat profiles are dominated by the corn and soy in their feed.
 
@@ -58,7 +58,7 @@ Shellfish avoid this tradeoff. They deliver the ocean mineral advantage -- selen
 
 ## Practical Considerations
 
-Shellfish are best consumed fresh and simply prepared. Steaming, boiling, and light sauteing in [[butter]] or [[coconut oil]] preserve their nutrient density without introducing problematic fats. Deep-frying in vegetable oil -- the standard restaurant preparation -- negates their low-PUFA advantage entirely.
+Shellfish are best consumed fresh and simply prepared. Steaming, boiling, and light sauteing in [[butter]] or [[coconut-oil]] preserve their nutrient density without introducing problematic fats. Deep-frying in vegetable oil -- the standard restaurant preparation -- negates their low-PUFA advantage entirely.
 
 Frequency matters more than quantity. A few servings of oysters, shrimp, or mussels per week provides meaningful zinc, selenium, iodine, and copper without requiring daily commitment. For those with access to fresh shellfish, they represent one of the most nutrient-dense and metabolically supportive animal foods available.
 
@@ -74,6 +74,20 @@ Concerns about heavy metal contamination -- particularly mercury and cadmium -- 
 - [[milk]] -- Another whole-food protein with favorable amino acid balance
 - [[copper]] -- Trace mineral concentrated in shellfish
 - [[zinc]] -- Immune and hormonal mineral, highest in oysters
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …centrated trace minerals; weekly small portions; food-quality varies by source. [[shellfish]] (1,412w)  **Shrimp** — clean lean protein;……
+- [[hypothyroid-recovery|protocols/hypothyroid-recovery]] — …s the lipid peroxides that PUFA generates. See [[selenium]] (if catalogued) and [[shellfish]].  **Zinc, 15 to 30 mg daily.** Required for……
+- [[proteins-ranked|protocols/proteins-ranked]] — …reserves fats | Vitamin A, cholesterol, fat-soluble vitamin package | | **A** | [[shellfish]] / oysters / shrimp / scallops / clams |……
+- [[protein|substances/amino-acids/protein]] — …PUFA-defined ceiling - [[liver]] - Weekly vitamin A and copper concentration - [[shellfish]] - Whole-animal protein with sea-mineral matrix……
+- [[nuts|substances/foods/nuts]] — …olyunsaturated fat. The trade-off is unfavorable: selenium can be obtained from [[shellfish]], [[eggs]], and other foods that do not come……
+- [[oysters|substances/foods/oysters]] — …tion and utilization are often inferior to food-form nutrients.  ## See Also  - [[shellfish]] -- Parent category; whole-animal protein and……
+- [[shrimp|substances/foods/shrimp]] — …that support [[thyroid]] function and [[oxidative metabolism]].  ## See Also  - [[shellfish]] -- Parent category; shared amino acid and……
+- [[selenium|substances/minerals/selenium]] — …have to work - [[oysters]] — the densest food source on the Peat-shaped diet - [[shellfish]] — the broader food category that delivers……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

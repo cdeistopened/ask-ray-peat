@@ -20,7 +20,7 @@ The amino acid advantage Peat described depends on eating the complete organism.
 
 Traditional preparations in Asian and Latin American cuisines often use small, whole dried shrimp precisely this way -- ground into pastes, stirred into soups, or eaten as snacks. These preparations capture the nutritional logic Peat articulated without requiring any specialized knowledge. The practice predates the science: cultures that ate the whole animal, including the whole shrimp, avoided the amino acid imbalance that modern diets create by serving boneless, skinless everything.
 
-Even peeled shrimp, however, retain significant advantages over most muscle meats. Their total fat content is low, their [[saturated fat]] ratio is favorable, and their mineral density reflects their ocean origin.
+Even peeled shrimp, however, retain significant advantages over most muscle meats. Their total fat content is low, their [[saturated-fat]] ratio is favorable, and their mineral density reflects their ocean origin.
 
 ## The Ocean Mineral Advantage
 
@@ -32,7 +32,7 @@ A single serving of shrimp provides a meaningful dose of selenium alongside smal
 
 ## Astaxanthin: The Built-In Antioxidant
 
-The pink-red pigment in shrimp is astaxanthin, a carotenoid antioxidant that wild shrimp accumulate from the microalgae in their food chain. Astaxanthin is one of the most potent lipid-soluble antioxidants identified in nature -- considerably more effective than beta-carotene or [[vitamin E]] at quenching the singlet oxygen and peroxyl radicals that drive lipid peroxidation.
+The pink-red pigment in shrimp is astaxanthin, a carotenoid antioxidant that wild shrimp accumulate from the microalgae in their food chain. Astaxanthin is one of the most potent lipid-soluble antioxidants identified in nature -- considerably more effective than beta-carotene or [[vitamin-e]] at quenching the singlet oxygen and peroxyl radicals that drive lipid peroxidation.
 
 This matters in Peat's framework because [[PUFA]] accumulation in tissues creates an ongoing source of lipid peroxidation, generating toxic aldehydes like malondialdehyde and 4-hydroxynonenal that damage mitochondria, suppress [[thyroid]] function, and accelerate [[aging]]. While the primary strategy is to avoid PUFA accumulation in the first place, the astaxanthin naturally present in shrimp provides an additional layer of protection against the peroxidation cascade.
 
@@ -42,7 +42,7 @@ The color of shrimp is a rough guide to astaxanthin content. Wild-caught shrimp,
 
 A standard serving of shrimp contains roughly 150-200 mg of [[cholesterol]], a fact that mainstream nutrition has treated as a liability for decades. In Peat's framework, this is an asset. Cholesterol is the precursor to [[pregnenolone]], [[progesterone]], [[DHEA]], [[testosterone]], and the entire family of protective steroid hormones. Dietary cholesterol supports the body's synthesis of these hormones and stabilizes cell membranes against the oxidative damage that PUFA promotes.
 
-The mainstream fear of dietary cholesterol rests on the same discredited lipid hypothesis that demonized [[eggs]], [[butter]], and [[saturated fat]]. Peat consistently argued that low cholesterol is a marker of metabolic stress and disease susceptibility, not health. The cholesterol in shrimp, like the cholesterol in eggs, is a feature of their nutritional value rather than a defect to be avoided.
+The mainstream fear of dietary cholesterol rests on the same discredited lipid hypothesis that demonized [[eggs]], [[butter]], and [[saturated-fat]]. Peat consistently argued that low cholesterol is a marker of metabolic stress and disease susceptibility, not health. The cholesterol in shrimp, like the cholesterol in eggs, is a feature of their nutritional value rather than a defect to be avoided.
 
 ## Farm-Raised vs. Wild-Caught
 
@@ -54,7 +54,7 @@ Wild-caught is preferable when available and affordable. Farm-raised remains a r
 
 Shrimp's greatest practical virtue may be their convenience. Frozen shrimp keep indefinitely, cook in minutes, and require no special technique. Canned shrimp, while less appealing in texture, retain their mineral content and protein quality. For travelers, people with limited cooking facilities, or anyone building a diet around minimal preparation, shrimp offer a shelf-stable, nutrient-dense protein that fits a bioenergetic framework without effort.
 
-They pair naturally with the other foods Peat recommended: sauteed in [[butter]] or [[coconut oil]], served alongside [[white rice]] or [[potatoes]] for glucose, with a glass of [[milk]] or [[orange juice]] to round out the meal. The combination provides balanced protein, protective fats, adequate carbohydrate, and the mineral cofactors that support [[thyroid]] function and [[oxidative metabolism]].
+They pair naturally with the other foods Peat recommended: sauteed in [[butter]] or [[coconut-oil]], served alongside [[white rice]] or [[potatoes]] for glucose, with a glass of [[milk]] or [[orange-juice]] to round out the meal. The combination provides balanced protein, protective fats, adequate carbohydrate, and the mineral cofactors that support [[thyroid]] function and [[oxidative metabolism]].
 
 ## See Also
 
@@ -66,6 +66,13 @@ They pair naturally with the other foods Peat recommended: sauteed in [[butter]]
 - [[PUFA]] -- The problematic fats shrimp are naturally low in
 - [[gelatin]] -- Supplement that serves the same amino acid balancing function
 - [[thyroid]] -- Supported by shrimp's selenium and iodine content
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …h]] (1,412w)  **Shrimp** — clean lean protein; selenium, copper, B12; low-PUFA. [[shrimp]] (1,145w)  **Sleep** — restorative low-stress……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

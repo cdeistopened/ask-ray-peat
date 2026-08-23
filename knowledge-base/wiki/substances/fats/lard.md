@@ -46,6 +46,17 @@ Lard occupies an uncomfortable position in dietary discourse. Advocates of tradi
 
 For those following Peat's principles, the safest approach is to treat modern commodity lard as a moderate PUFA source and avoid it as a primary cooking fat. If lard is used, it should come from verified pasture-raised sources with documented low-PUFA feed -- and even then, understood as a compromise rather than an ideal. The true Peattian cooking fats are those whose saturation is guaranteed either by ruminant biology or by the intrinsic chemistry of the plant itself.
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …** — increasingly PUFA-loaded by modern pig feeding; quality depends on source. [[lard]] (1,066w)  **Learned helplessness** — Seligman's……
+- [[fats-ranked|protocols/fats-ranked]] — …roteins - [[olive-oil|Olive Oil]] - Acceptable in moderation, not therapeutic - [[lard|Lard]] - Why commercial pork fat is closer to corn……
+- [[saturated-fat|substances/fats/saturated-fat]] — …butter for the stearic-dominant chocolate fat. Conspicuously absent: pork fat ([[lard]]) and chicken fat, both monogastric animals that……
+- [[tallow|substances/fats/tallow]] — …inery operates on whatever passes through it.  This stands in stark contrast to [[lard|pork fat]] or chicken fat, where dietary……
+- [[README|substances/README]] — …fa]] is the central villain; [[coconut-oil]], [[butter]], [[ghee]], [[tallow]], [[lard]], [[olive-oil]], [[cocoa-butter]] are the staples……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation|Radiation (KMUD, 2010)]]

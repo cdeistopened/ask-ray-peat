@@ -40,7 +40,7 @@ That single concession -- well-cooked oat bran, specifically, for bile binding -
 
 ## What to Eat Instead
 
-The breakfast problem is where oats gain their cultural power. People need something to eat in the morning, and oatmeal feels substantial, warm, and wholesome. Peat's framework offers alternatives that are genuinely nourishing rather than anti-nutritional: [[eggs]] cooked in [[butter]], ripe [[fruit]] with [[cheese]], [[milk]] with [[coffee]], [[orange juice]] with [[gelatin]], or a glass of [[milk]] with [[honey]]. These foods provide high-quality [[protein]], easily absorbed minerals, simple sugars that support [[thyroid]] function, and [[saturated fat]] that stabilizes metabolism -- none of which oats deliver, and several of which oats actively interfere with.
+The breakfast problem is where oats gain their cultural power. People need something to eat in the morning, and oatmeal feels substantial, warm, and wholesome. Peat's framework offers alternatives that are genuinely nourishing rather than anti-nutritional: [[eggs]] cooked in [[butter]], ripe [[fruit]] with [[cheese]], [[milk]] with [[coffee]], [[orange-juice]] with [[gelatin]], or a glass of [[milk]] with [[honey]]. These foods provide high-quality [[protein]], easily absorbed minerals, simple sugars that support [[thyroid]] function, and [[saturated-fat]] that stabilizes metabolism -- none of which oats deliver, and several of which oats actively interfere with.
 
 ## See Also
 
@@ -52,6 +52,15 @@ The breakfast problem is where oats gain their cultural power. People need somet
 - [[bile]] -- The excretion pathway oat bran fiber can assist
 - [[eggs]] -- A superior breakfast protein and fat source
 - [[fruit]] -- The preferred carbohydrate in Peat's framework
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …ather than as the prime cause. Full picture: [[whole-wheat]] + [[white-rice]] + [[oats]] + [[carbs-ranked]] + [[endotoxin]].  ##……
+- [[glossary|glossary]] — …ber-heavy starch with some PUFA; not the heart-health hero of cereal marketing. [[oats]] (1,086w)  **Olive oil** — monounsaturated; better……
+- [[starch|substances/foods/starch]] — …whole-wheat|Whole wheat]] - The greater evil, with PUFA-rich germ and phytate - [[oats]] - The oat bran fad Peat directly criticized -……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

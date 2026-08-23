@@ -10,7 +10,7 @@ status: complete
 
 # Avocado
 
-The avocado has become the unofficial mascot of contemporary health food culture -- smashed on toast, blended into smoothies, sliced onto grain bowls, and invoked with near-religious reverence in every "healthy fats" discussion. Ray Peat did not spend significant interview time on avocados specifically, which itself reveals something: they were not on his radar as either a recommended food or a food dangerous enough to single out. When asked in email exchanges to list his recommended fruits, he named "corossol, lychee, longan, guava, papaya, pawpaw, sapota, guanabana" -- tropical fruits rich in sugars and protective compounds, with minimal fat content. Avocado was absent from that list, and its absence tells the story. In Peat's framework, the avocado occupies a gray zone -- not as destructive as [[seed oils]] or [[nuts]], but far from the protective [[saturated fat]] sources he championed. The fat profile is the problem: avocado fat is roughly 71% monounsaturated (primarily oleic acid), 13% [[polyunsaturated fats|polyunsaturated]], and only 16% [[saturated fat]]. That 13% polyunsaturated fraction, in a food people eat in large quantities, adds up to roughly two grams of [[linoleic acid]] per fruit -- not trivial in a framework where PUFA avoidance is paramount.
+The avocado has become the unofficial mascot of contemporary health food culture -- smashed on toast, blended into smoothies, sliced onto grain bowls, and invoked with near-religious reverence in every "healthy fats" discussion. Ray Peat did not spend significant interview time on avocados specifically, which itself reveals something: they were not on his radar as either a recommended food or a food dangerous enough to single out. When asked in email exchanges to list his recommended fruits, he named "corossol, lychee, longan, guava, papaya, pawpaw, sapota, guanabana" -- tropical fruits rich in sugars and protective compounds, with minimal fat content. Avocado was absent from that list, and its absence tells the story. In Peat's framework, the avocado occupies a gray zone -- not as destructive as [[seed-oils]] or [[nuts]], but far from the protective [[saturated-fat]] sources he championed. The fat profile is the problem: avocado fat is roughly 71% monounsaturated (primarily oleic acid), 13% [[polyunsaturated-fats|polyunsaturated]], and only 16% [[saturated-fat]]. That 13% polyunsaturated fraction, in a food people eat in large quantities, adds up to roughly two grams of [[linoleic acid]] per fruit -- not trivial in a framework where PUFA avoidance is paramount.
 
 ## The Body Already Makes Its Own Oleic Acid
 
@@ -26,9 +26,9 @@ Peat did not merely tolerate monounsaturated fats -- he identified a specific pa
 
 ## The PUFA Contamination Problem
 
-A medium avocado delivers roughly 3 to 4 grams of polyunsaturated fat, of which approximately 2 grams are [[linoleic acid]] -- the omega-6 PUFA that Peat identified as one of the most metabolically destructive substances in the modern diet. This quantity, consumed daily as part of the avocado-toast lifestyle, contributes meaningfully to the body's total [[PUFA]] burden. Those polyunsaturated fats incorporate into cell membranes, accumulate in tissues, and persist for extended periods. Over months and years of regular avocado consumption, the tissue-level PUFA concentration rises, and with it the downstream effects Peat associated with polyunsaturated fat accumulation: suppressed [[oxidative metabolism]], increased [[lipid peroxidation]], and a hormonal environment tilted toward [[estrogen]] dominance.
+A medium avocado delivers roughly 3 to 4 grams of polyunsaturated fat, of which approximately 2 grams are [[linoleic acid]] -- the omega-6 PUFA that Peat identified as one of the most metabolically destructive substances in the modern diet. This quantity, consumed daily as part of the avocado-toast lifestyle, contributes meaningfully to the body's total [[PUFA]] burden. Those polyunsaturated fats incorporate into cell membranes, accumulate in tissues, and persist for extended periods. Over months and years of regular avocado consumption, the tissue-level PUFA concentration rises, and with it the downstream effects Peat associated with polyunsaturated fat accumulation: suppressed [[oxidative metabolism]], increased [[lipid-peroxidation]], and a hormonal environment tilted toward [[estrogen]] dominance.
 
-The comparison that matters is not avocado versus canola oil but avocado versus [[butter]] and [[coconut oil]]. Butter is approximately 63% saturated fat and 4% polyunsaturated. Coconut oil is over 90% saturated and under 2% polyunsaturated. These are the fats Peat recommended because their saturated structure resists oxidation, supports mitochondrial function, and does not accumulate as the kind of reactive, peroxidation-prone material that PUFA becomes in tissues. Measured against this standard, avocado is a dilute delivery vehicle for the wrong kind of fat, bundled with a monounsaturated fat the body already knows how to make.
+The comparison that matters is not avocado versus canola oil but avocado versus [[butter]] and [[coconut-oil]]. Butter is approximately 63% saturated fat and 4% polyunsaturated. Coconut oil is over 90% saturated and under 2% polyunsaturated. These are the fats Peat recommended because their saturated structure resists oxidation, supports mitochondrial function, and does not accumulate as the kind of reactive, peroxidation-prone material that PUFA becomes in tissues. Measured against this standard, avocado is a dilute delivery vehicle for the wrong kind of fat, bundled with a monounsaturated fat the body already knows how to make.
 
 ## Avocado Oil for Cooking
 
@@ -38,7 +38,7 @@ Coconut oil and butter remain the superior cooking fats in Peat's framework. Coc
 
 ## The "Healthy Fat" Framework Peat Rejected
 
-Much of the avocado's cultural prestige rests on the "healthy fat" narrative -- the idea, derived from the lipid hypothesis and Mediterranean diet research, that monounsaturated fats are cardioprotective and that replacing saturated fat with unsaturated fat reduces heart disease risk. Peat rejected this narrative at its root. He argued that [[saturated fat]] is the protective fat, that [[cholesterol]] is a vital structural and hormonal molecule, and that the dietary advice to replace butter with vegetable fats was based on flawed science that confused correlation with causation.
+Much of the avocado's cultural prestige rests on the "healthy fat" narrative -- the idea, derived from the lipid hypothesis and Mediterranean diet research, that monounsaturated fats are cardioprotective and that replacing saturated fat with unsaturated fat reduces heart disease risk. Peat rejected this narrative at its root. He argued that [[saturated-fat]] is the protective fat, that [[cholesterol]] is a vital structural and hormonal molecule, and that the dietary advice to replace butter with vegetable fats was based on flawed science that confused correlation with causation.
 
 Within this inversion, the avocado's monounsaturated fat profile is neither a strength nor a clear danger -- it is simply not what Peat was looking for in a dietary fat source. The marketing positions avocado as if its fat were actively therapeutic. In Peat's framework, it is at best redundant and at worst a quiet contributor to the polyunsaturated fat burden that accumulates over a lifetime.
 
@@ -46,20 +46,27 @@ Within this inversion, the avocado's monounsaturated fat profile is neither a st
 
 ## Where Avocado Fits in the Hierarchy
 
-Avocados are not dangerous the way [[seed oils]] are dangerous. They do not deliver the concentrated PUFA assault of a tablespoon of corn oil or the estrogenic compounds of [[soy]]. A person who eats an occasional avocado in an otherwise pro-metabolic diet built around [[fruit]], [[eggs]], [[milk]], [[cheese]], and [[saturated fat]] is not undermining their health in any dramatic way. The problem is the person who has replaced butter with avocado, who eats avocado daily as a fat staple, and who believes they are making a healthful choice because the marketing told them so. For that person, the 13% polyunsaturated fraction compounds day after day, the Mead acid pathway remains suppressed, and the fats they are not eating -- the protective saturated fats of butter, coconut oil, and cocoa butter -- remain absent from their tissues.
+Avocados are not dangerous the way [[seed-oils]] are dangerous. They do not deliver the concentrated PUFA assault of a tablespoon of corn oil or the estrogenic compounds of [[soy]]. A person who eats an occasional avocado in an otherwise pro-metabolic diet built around [[fruit]], [[eggs]], [[milk]], [[cheese]], and [[saturated-fat]] is not undermining their health in any dramatic way. The problem is the person who has replaced butter with avocado, who eats avocado daily as a fat staple, and who believes they are making a healthful choice because the marketing told them so. For that person, the 13% polyunsaturated fraction compounds day after day, the Mead acid pathway remains suppressed, and the fats they are not eating -- the protective saturated fats of butter, coconut oil, and cocoa butter -- remain absent from their tissues.
 
 The simplest summary of Peat's position: the body can make its own oleic acid from [[sugar]]. It cannot make its own saturated fat protection if that protection is never eaten. Choosing avocado over butter is choosing a food the body does not need over a food it does.
 
 ## See Also
 
-- [[coconut oil]] -- The saturated fat Peat recommended over all plant-derived unsaturated oils
+- [[coconut-oil]] -- The saturated fat Peat recommended over all plant-derived unsaturated oils
 - [[butter]] -- Superior dietary fat with protective saturated fatty acids and fat-soluble vitamins
 - [[PUFA]] -- The polyunsaturated fat fraction that makes avocado problematic at scale
-- [[seed oils]] -- The concentrated PUFA sources that avocado is better than, but not by enough
+- [[seed-oils]] -- The concentrated PUFA sources that avocado is better than, but not by enough
 - [[olive oil]] -- Shares avocado's oleic acid dominance and PUFA concerns
 - [[carrot salad]] -- Peat's preferred fiber intervention for bile and estrogen binding
-- [[saturated fat]] -- The fat category Peat considered genuinely protective
+- [[saturated-fat]] -- The fat category Peat considered genuinely protective
 - [[Mead acid]] -- The anti-inflammatory omega-9 fat the body makes when PUFA intake is low
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …ocado** — high-PUFA fruit; not recommended despite cultural health-food status. [[avocado]] (1,566w)  ## B  **Bag breathing** — rebreathing……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

@@ -128,6 +128,15 @@ The personal anecdote worth repeating, because it is so striking: Peat drank fou
 - [[gelatin]]
 - [[peatmaxxing-cut]]
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …[[carbs-ranked]], [[fats-ranked]], [[proteins-ranked]], [[vegetables-ranked]], [[beverages-ranked]]  ### Depth of coverage  **Hub articles……
+- [[README|protocols/README]] — …ts-ranked]], [[carbs-ranked]], [[proteins-ranked]], [[vegetables-ranked]], plus [[beverages-ranked]]) sit between protocol and substance —……
+- [[orange-juice|substances/beverages/orange-juice]] — …nge juice plus salt, which does the same job with better ingredients" (from the [[protocols/beverages-ranked|beverages-ranked]] protocol). ……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 ### Primary

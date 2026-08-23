@@ -10,7 +10,7 @@ status: complete
 
 # Seeds
 
-The modern superfood movement has elevated seeds to an almost sacred status. Chia pudding, flax smoothies, hemp hearts sprinkled on acai bowls--these are the sacraments of a nutritional philosophy that equates plant compounds with health. Ray Peat's bioenergetic framework dismantles this equation at its foundation. Seeds are not health foods; they are embryos armed with chemical defenses. Every mechanism that makes a seed viable--its mineral-binding [[phytic acid]], its digestion-blocking enzyme inhibitors, its stores of [[polyunsaturated fats]]--works against the metabolic needs of any animal that eats it. As Peat explained in a [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud|2022 KMUD interview]], "plants create a storage form of nutrients to support the embryo's development. Those nutrients have to be in an insoluble form so they don't wash away while the seed is waiting to germinate." The very insolubility that protects the seed in the soil makes its nutrients unavailable in the gut. And the chemical defenses layered on top--designed to disable the digestive enzymes of any animal that threatens the embryo--constitute an active assault on human [[absorption|nutrient absorption]].
+The modern superfood movement has elevated seeds to an almost sacred status. Chia pudding, flax smoothies, hemp hearts sprinkled on acai bowls--these are the sacraments of a nutritional philosophy that equates plant compounds with health. Ray Peat's bioenergetic framework dismantles this equation at its foundation. Seeds are not health foods; they are embryos armed with chemical defenses. Every mechanism that makes a seed viable--its mineral-binding [[phytic acid]], its digestion-blocking enzyme inhibitors, its stores of [[polyunsaturated-fats]]--works against the metabolic needs of any animal that eats it. As Peat explained in a [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud|2022 KMUD interview]], "plants create a storage form of nutrients to support the embryo's development. Those nutrients have to be in an insoluble form so they don't wash away while the seed is waiting to germinate." The very insolubility that protects the seed in the soil makes its nutrients unavailable in the gut. And the chemical defenses layered on top--designed to disable the digestive enzymes of any animal that threatens the embryo--constitute an active assault on human [[absorption|nutrient absorption]].
 
 ## The Biological Logic of Seed Defense
 
@@ -24,7 +24,7 @@ Enzyme inhibitors represent the second line of defense. These are proteins speci
 
 The most consequential problem with seeds, as with [[nuts]], is their fatty acid profile. Sarah Murray stated the principle plainly during a [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone|2012 KMUD episode on dementia]]: "PUFAs, also known as Omega-3 and Omega-6 oils, are found in all nuts and seeds." This universality is the critical point. There is no low-PUFA seed in the way that macadamia is a low-PUFA nut. Every seed marketed as a superfood is, by the standards of Peat's framework, a concentrated source of the fats most damaging to [[oxidative-metabolism|oxidative metabolism]].
 
-The polyunsaturated fats in seeds suppress [[thyroid-function|thyroid function]] by interfering with every stage of the thyroid hormone pathway--from the binding proteins that transport it in blood to the cellular receptors that respond to it. They promote [[estrogen]] production by increasing [[aromatase]] activity. They accumulate in cell membranes and mitochondrial membranes, where their chemical instability--the very double bonds that define them as "unsaturated"--makes them vulnerable to [[lipid peroxidation]], generating toxic aldehydes that cross-link proteins and contribute to [[age-pigment|age pigment]] formation. When Peat listed his safe foods, he explicitly excluded "seed-related parts such as nuts," a phrasing that underscores the categorical nature of the exclusion.
+The polyunsaturated fats in seeds suppress [[thyroid-function|thyroid function]] by interfering with every stage of the thyroid hormone pathway--from the binding proteins that transport it in blood to the cellular receptors that respond to it. They promote [[estrogen]] production by increasing [[aromatase]] activity. They accumulate in cell membranes and mitochondrial membranes, where their chemical instability--the very double bonds that define them as "unsaturated"--makes them vulnerable to [[lipid-peroxidation]], generating toxic aldehydes that cross-link proteins and contribute to [[age-pigment|age pigment]] formation. When Peat listed his safe foods, he explicitly excluded "seed-related parts such as nuts," a phrasing that underscores the categorical nature of the exclusion.
 
 ## Chia Seeds: The Omega-3 Trap
 
@@ -66,13 +66,22 @@ Peat's position was uncompromising: the human body has no dietary requirement fo
 
 - [[nuts]] - Tree nuts share the same anti-nutrient defense mechanisms
 - [[soy]] - The most industrially processed seed in the modern diet
-- [[polyunsaturated fats]] - The primary metabolic concern with seed consumption
+- [[polyunsaturated-fats]] - The primary metabolic concern with seed consumption
 - [[phytic acid]] - Mineral-binding anti-nutrient concentrated in seeds
 - [[estrogen]] - Promoted by seed PUFA and by flax lignans specifically
 - [[linoleic-acid|Linoleic acid]] - The dominant omega-6 fat in sunflower and many other seeds
 - [[thyroid-function|Thyroid function]] - Suppressed by PUFA accumulation
 - [[aromatase]] - Enzyme activity increased by polyunsaturated fat consumption
 - [[age-pigment|Age pigment]] - Generated by lipid peroxidation of accumulated PUFA
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …high-PUFA whole foods; not recommended despite mainstream health-food framing. [[seeds]] (1,636w)  **Serotonin** — Peat called it "the……
+- [[nuts|substances/foods/nuts]] — …atures, the macadamia, is the one nut Peat's framework permits.  ## See Also  - [[seeds]] - Share the same anti-nutrient defense mechanisms……
+- [[soy|substances/foods/soy]] — …n oil - [[milk]] - Peat's recommended alternative to soy formula and soy milk - [[seeds]] - Soy shares the anti-nutrient defense mechanisms……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

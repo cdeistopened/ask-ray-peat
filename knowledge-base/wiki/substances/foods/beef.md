@@ -11,7 +11,7 @@ status: complete
 
 # Beef
 
-Beef holds a privileged position in Ray Peat's dietary framework as one of only two commonly available meats whose fat is genuinely safe to eat. The reason is biological, not ideological: cattle are ruminants, and the rumen—a specialized fermentation chamber in the stomach—systematically destroys the [[PUFA|polyunsaturated fats]] present in whatever the animal eats. As Peat explained in a [[2008-09-18-eluv-eluv-good-fats|2008 discussion of dietary fats]], "Beef and lamb evolved to eat vegetable material. They evolved a stomach which specifically destroys polyunsaturated fat. They have enzymes which use Vitamin E to destroy about 98% of the vegetable oil in their food, turning it into [[saturated fat]]."
+Beef holds a privileged position in Ray Peat's dietary framework as one of only two commonly available meats whose fat is genuinely safe to eat. The reason is biological, not ideological: cattle are ruminants, and the rumen—a specialized fermentation chamber in the stomach—systematically destroys the [[PUFA|polyunsaturated fats]] present in whatever the animal eats. As Peat explained in a [[2008-09-18-eluv-eluv-good-fats|2008 discussion of dietary fats]], "Beef and lamb evolved to eat vegetable material. They evolved a stomach which specifically destroys polyunsaturated fat. They have enzymes which use Vitamin E to destroy about 98% of the vegetable oil in their food, turning it into [[saturated-fat]]."
 
 That 98% conversion rate is the central fact. It means that even when cattle are fed grain—corn and soy rations heavy in [[linoleic acid]]—the resulting beef fat remains overwhelmingly saturated. This makes beef fundamentally different from every non-ruminant meat on the market.
 
@@ -25,7 +25,7 @@ Peat reinforced this principle when discussing [[radiation]] exposure and dietar
 
 The rumen's enzymatic destruction of PUFA produces a beneficial byproduct. In a [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body|2014 interview on stress and trauma]], Peat described the mechanism and its consequence: "The ruminants are able to detoxify the polyunsaturated fats in grains or grasses. It happens to be vitamin E in the grass which enables them to convert polyunsaturated linoleic acid into the trans fatty acids. There is one of the components of butter or beef fat that is being sold as a drug or a health food because it counteracts the toxic effects of the polyunsaturated fats: conjugated linoleic acid."
 
-CLA has demonstrated anti-cancer properties in research. It also appears to improve metabolic function and body composition. The compound is more concentrated in grass-fed beef, where the higher [[vitamin E]] content in the animal's diet drives greater conversion. But even conventional beef contains meaningful amounts—the rumen produces CLA regardless of whether its substrate is grass or grain.
+CLA has demonstrated anti-cancer properties in research. It also appears to improve metabolic function and body composition. The compound is more concentrated in grass-fed beef, where the higher [[vitamin-e]] content in the animal's diet drives greater conversion. But even conventional beef contains meaningful amounts—the rumen produces CLA regardless of whether its substrate is grass or grain.
 
 ## Grass-Fed Versus Grain-Fed
 
@@ -35,7 +35,7 @@ This nuance is practically important. Peat's framework does not require the most
 
 ## Beef Fat as a Cooking Medium
 
-Beef tallow—rendered beef fat—is one of Peat's recommended cooking fats alongside [[butter]] and [[coconut oil]]. Its high saturated fat content makes it thermally stable, resistant to the [[oxidative stress|lipid peroxidation]] that occurs when polyunsaturated vegetable oils are heated. Before the dietary fat scare of the mid-twentieth century, tallow was the standard frying fat in American restaurants and households. Its displacement by vegetable oils represents one of the most consequential nutritional regressions of the modern era.
+Beef tallow—rendered beef fat—is one of Peat's recommended cooking fats alongside [[butter]] and [[coconut-oil]]. Its high saturated fat content makes it thermally stable, resistant to the [[oxidative stress|lipid peroxidation]] that occurs when polyunsaturated vegetable oils are heated. Before the dietary fat scare of the mid-twentieth century, tallow was the standard frying fat in American restaurants and households. Its displacement by vegetable oils represents one of the most consequential nutritional regressions of the modern era.
 
 ## Organ Meats and the Liver Exception
 
@@ -52,11 +52,22 @@ The ideal dietary pattern in Peat's framework is not unlimited beef consumption 
 - [[lamb]] — The other recommended ruminant meat
 - [[meat]] — General considerations for muscle meat consumption
 - [[butter]] — Dairy fat from the same ruminant biology
-- [[saturated fat]] — The protective fats beef provides
+- [[saturated-fat]] — The protective fats beef provides
 - [[PUFA]] — The harmful fats the rumen destroys
 - [[liver]] — Beef organ meat recommended weekly
 - [[gelatin]] — Balances beef's amino acid profile
-- [[coconut oil]] — Complementary saturated cooking fat
+- [[coconut-oil]] — Complementary saturated cooking fat
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …but Peat warned about its higher PUFA fraction from modern feed. Full picture: [[beef]] + [[lamb]] + [[liver]] + [[gelatin]] +……
+- [[glossary|glossary]] — …rotein but muscle-meat-heavy; needs gelatin/dairy balance for amino-acid ratio. [[beef]] (1,015w)  **Berries** — fragile fruits with……
+- [[protein|substances/amino-acids/protein]] — …concentration - [[shellfish]] - Whole-animal protein with sea-mineral matrix - [[beef]] / [[lamb]] - Acceptable muscle meats with the……
+- [[lamb|substances/foods/lamb]] — …-foods created: 2026-02-04 status: complete ---  # Lamb  Lamb appears alongside [[beef]] as one of Ray Peat's two consistently recommended……
+- [[spinach|substances/foods/spinach]] — …ium-fortified [[orange-juice|orange juice]] - **Iron**: [[liver]], [[oysters]], [[beef]] - **Magnesium**: [[milk]], [[coffee]], well-cooked……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

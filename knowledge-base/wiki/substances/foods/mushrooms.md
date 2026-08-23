@@ -28,7 +28,7 @@ This is not casual advice about preference. The cooking time is a safety require
 
 Beyond their antiseptic fiber, mushrooms have a distinct pharmacological property that aligns with Peat's broader anti-[[estrogen]] framework: they inhibit aromatase, the enzyme that converts [[testosterone]] and other androgens into estrogen. Andrew Murray highlighted this in a [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food|2016 KMUD episode on food]], noting that "mushroom extract in the past has been used as an aromatase inhibitor," a property with direct relevance for cancer treatment and prevention.
 
-Published research has confirmed that white button mushrooms (Agaricus bisporus) contain compounds that suppress aromatase activity in a dose-dependent manner. In Peat's framework, where excess estrogen is one of the "big four" metabolic disruptors--alongside [[polyunsaturated fats]], excess [[serotonin]], and [[endotoxin]]--a food that simultaneously cleans the intestine and lowers estrogen production addresses two pathological processes at once.
+Published research has confirmed that white button mushrooms (Agaricus bisporus) contain compounds that suppress aromatase activity in a dose-dependent manner. In Peat's framework, where excess estrogen is one of the "big four" metabolic disruptors--alongside [[polyunsaturated-fats]], excess [[serotonin]], and [[endotoxin]]--a food that simultaneously cleans the intestine and lowers estrogen production addresses two pathological processes at once.
 
 This dual action is what distinguishes mushrooms from simple fiber supplements. The carrot salad binds estrogen in the gut and carries it out before it can be reabsorbed through enterohepatic circulation. Mushrooms go further by also reducing estrogen synthesis at the enzymatic level. Used together, they attack the estrogen problem from both sides.
 
@@ -68,6 +68,18 @@ These three foods are not interchangeable--each has its own advantages--but they
 - [[inflammation]] -- Driven by intestinal endotoxin and excess estrogen
 - [[thyroid]] -- Supported when estrogen and endotoxin burdens decrease
 - [[progesterone]] -- Rises when estrogen is lowered
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …endotoxin and surplus estrogen. Full picture: [[carrot-salad]] + [[potatoes]] + [[mushrooms]] + [[bamboo-shoots]] + [[vegetables-ranked]] +……
+- [[glossary|glossary]] — …** — well-cooked anti-endotoxin food (chitin-binding); raw form is problematic. [[mushrooms]] (1,180w)  ## N  **Niacinamide** — vitamin B3……
+- [[aromatase|mechanisms/aromatase]] — …s." Celery and parsley are among the highest sources of apigenin.  White button [[mushrooms]] earned special mention. Peat cited a Chinese……
+- [[detoxification|mechanisms/detoxification]] — …ts in (an issue after years of daily eating), [[bamboo-shoots]] and well-cooked [[mushrooms]] supply similar non-fermentable, antiseptic……
+- [[vegetables-ranked|protocols/vegetables-ranked]] — …anking fits inside - [[fats-ranked]] — The companion ranking for dietary fats - [[mushrooms]] — Full entry on white button mushrooms and……
+- [[broccoli|substances/foods/broccoli]] — …(cooked as a food, raw as a [[carrot-salad|therapeutic fiber]]) - **Well-cooked [[mushrooms]]** -- Antimicrobial, anti-estrogenic, low in……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

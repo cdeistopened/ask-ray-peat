@@ -49,6 +49,15 @@ Peat did not promote borax specifically in his published writings or major inter
 
 Boron-rich dietary sources -- raisins, prunes, and certain fruits -- provide maintenance levels. For therapeutic fluoride displacement, supplementation through borax or pharmaceutical boron is likely necessary. The choice between them is a matter of cost, convenience, and personal comfort with an unconventional supplement form.
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …in low doses for joints and hormone balance; controversial mainstream framing. [[borax]] (1,069w)  **Broccoli** — sulforaphane and……
+- [[fluoride|substances/minerals/fluoride]] — …l fluoride clearance. The dedicated treatment of boron supplementation lives at [[borax]]. The dose is on the order of 3–6 mg of elemental……
+- [[README|substances/README]] — …], [[progest-e]], [[cascara-sagrada]], [[activated-charcoal]], [[baking-soda]], [[borax]]. 7 entries. - **amino-acids/** — [[glycine]],……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - Ray Peat discussions of fluoride, trace minerals, and thyroid suppression across newsletters and interviews

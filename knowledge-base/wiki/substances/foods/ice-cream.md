@@ -10,7 +10,7 @@ status: complete
 
 # Ice Cream
 
-Few dietary recommendations capture the spirit of Ray Peat's contrarian framework as vividly as his advocacy for ice cream. Where mainstream nutrition treats it as an indulgence to be rationed, Peat treated it as a legitimate therapeutic food--one he reached for during migraines, recommended for blood sugar emergencies, and formulated from scratch in his own kitchen using [[coconut oil]], [[eggs]], and [[sugar]]. Ice cream, in Peat's hands, is not a guilty pleasure but a delivery system for the nutrients his framework prizes most: rapidly absorbable sugar, [[calcium]]-rich [[milk]], [[saturated fat]], and high-quality [[protein]].
+Few dietary recommendations capture the spirit of Ray Peat's contrarian framework as vividly as his advocacy for ice cream. Where mainstream nutrition treats it as an indulgence to be rationed, Peat treated it as a legitimate therapeutic food--one he reached for during migraines, recommended for blood sugar emergencies, and formulated from scratch in his own kitchen using [[coconut-oil]], [[eggs]], and [[sugar]]. Ice cream, in Peat's hands, is not a guilty pleasure but a delivery system for the nutrients his framework prizes most: rapidly absorbable sugar, [[calcium]]-rich [[milk]], [[saturated-fat]], and high-quality [[protein]].
 
 ## The Migraine Cure: A Quart of Ice Cream
 
@@ -24,7 +24,7 @@ Peat elaborated on this approach in his email correspondence, noting that "lots 
 
 Ice cream works as a therapeutic food precisely because it combines multiple nutrients simultaneously. Pure sugar--a spoonful of table sugar, for instance--can restore blood sugar, but it arrives without the fat and protein needed to sustain the effect. The fat in ice cream slows gastric emptying, creating a sustained release of glucose rather than a spike-and-crash. The protein provides amino acids that support stable blood sugar through gluconeogenesis if needed. And the calcium from milk and cream suppresses [[parathyroid hormone]], which would otherwise amplify the stress response.
 
-This is the same principle that makes [[milk]] and [[orange juice]] central to Peat's dietary recommendations: the combination of macronutrients in a single food creates metabolic stability that isolated nutrients cannot. As Peat explained, "A very large amount of sugar will usually relieve a migraine; ice cream (about a quart) or milkshakes with some fat and protein make it easier to assimilate the sugar without stomach upset."
+This is the same principle that makes [[milk]] and [[orange-juice]] central to Peat's dietary recommendations: the combination of macronutrients in a single food creates metabolic stability that isolated nutrients cannot. As Peat explained, "A very large amount of sugar will usually relieve a migraine; ice cream (about a quart) or milkshakes with some fat and protein make it easier to assimilate the sugar without stomach upset."
 
 ## Peat's Homemade Recipe
 
@@ -53,9 +53,9 @@ The principle is simple: ice cream made from cream, sugar, and eggs delivers the
 
 ## Ice Cream in the Bioenergetic Diet
 
-Peat's ice cream recommendation became one of the most recognizable--and most misunderstood--elements of his dietary framework. For newcomers encountering his work, "eat a quart of ice cream for migraines" sounds like a joke. For those who understand the underlying [[bioenergetics]], it is a logical application of the same principles that lead Peat to recommend [[sugar]] over starch, [[milk]] over water, and [[saturated fat]] over polyunsaturated fat.
+Peat's ice cream recommendation became one of the most recognizable--and most misunderstood--elements of his dietary framework. For newcomers encountering his work, "eat a quart of ice cream for migraines" sounds like a joke. For those who understand the underlying [[bioenergetics]], it is a logical application of the same principles that lead Peat to recommend [[sugar]] over starch, [[milk]] over water, and [[saturated-fat]] over polyunsaturated fat.
 
-Ice cream combines every element Peat considered protective: sugar to maintain [[blood sugar]] and suppress stress hormones, calcium to suppress parathyroid hormone, saturated fat to support thyroid function without triggering the Randle cycle, and protein to sustain the metabolic effect. It is calorie-dense in a framework that views adequate caloric intake as anti-stress. It is palatable in a framework that views appetite suppression as a symptom of metabolic dysfunction. And in Peat's homemade formulation, it serves as an elegant delivery system for [[coconut oil]]--a fat he described in a [[2008-09-18-eluv-eluv-good-fats|2008 episode on good fats]] as "delicious for ice cream or cookies" while noting its weight loss, anti-cancer, and liver-protecting effects.
+Ice cream combines every element Peat considered protective: sugar to maintain [[blood sugar]] and suppress stress hormones, calcium to suppress parathyroid hormone, saturated fat to support thyroid function without triggering the Randle cycle, and protein to sustain the metabolic effect. It is calorie-dense in a framework that views adequate caloric intake as anti-stress. It is palatable in a framework that views appetite suppression as a symptom of metabolic dysfunction. And in Peat's homemade formulation, it serves as an elegant delivery system for [[coconut-oil]]--a fat he described in a [[2008-09-18-eluv-eluv-good-fats|2008 episode on good fats]] as "delicious for ice cream or cookies" while noting its weight loss, anti-cancer, and liver-protecting effects.
 
 The cultural resonance of the recommendation--a PhD biochemist telling people to eat ice cream--should not obscure the metabolic reasoning behind it. In Peat's framework, the stress of deprivation is more damaging than the calories of indulgence, and a food that restores blood sugar, provides calcium, and delivers protective fats is not an indulgence at all. It is medicine that happens to taste good.
 
@@ -63,14 +63,28 @@ The cultural resonance of the recommendation--a PhD biochemist telling people to
 
 - [[milk]] -- The calcium-rich base of ice cream
 - [[sugar]] -- The metabolic fuel ice cream delivers rapidly
-- [[coconut oil]] -- Peat's preferred fat for homemade ice cream
-- [[saturated fat]] -- The protective fats in cream and coconut oil
+- [[coconut-oil]] -- Peat's preferred fat for homemade ice cream
+- [[saturated-fat]] -- The protective fats in cream and coconut oil
 - [[calcium]] -- The anti-stress mineral concentrated in dairy ice cream
 - [[blood sugar]] -- The metabolic variable ice cream stabilizes
 - [[coffee]] -- Peat's preferred flavoring and metabolic enhancer
 - [[eggs]] -- Emulsifier and nutrient source in homemade recipes
 - [[progesterone]] -- Complementary migraine intervention
 - [[endotoxin]] -- Promoted by industrial ice cream additives
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[intermittent-fasting|concepts/intermittent-fasting]] — …glycogen through the night: [[orange-juice|orange juice]], [[milk]] with honey, [[ice-cream|ice cream]], salty snacks like pork rinds or……
+- [[glossary|glossary]] — …+ cream + sugar; calorie-dense recovery food; quality of source dictates value. [[ice-cream]] (1,441w)  **Immune protocol** — acute-illness……
+- [[eat-before-bed|practices/eat-before-bed]] — …w]]. This is the default if you don't know where to start. 3. **A small bowl of [[ice-cream|ice cream]].** Peat's literal recommendation……
+- [[core-diet-protocol|protocols/core-diet-protocol]] — …, dose, and the vitamin A ceiling. - [[oysters]] — the trace-mineral vehicle. - [[ice-cream]] — food and sleep aid. - [[randle-cycle]] —……
+- [[cheese|substances/foods/cheese]] — …rotein - [[yogurt]] -- The fermented dairy alternative Peat cautioned against - [[ice-cream]] -- Another vehicle for delivering dairy……
+- [[liver|substances/foods/liver]] — …wn experience: "I just make sure to have lots of butter or other fat and sugar--[[ice-cream]], for example--after eating some liver.……
+- [[powdered-milk|substances/foods/powdered-milk]] — …merely a theorist of powdered milk--he used it in his own kitchen. His homemade [[ice-cream]] recipe, shared in email correspondence,……
+- [[sucrose|substances/foods/sucrose]] — …ose delivery vehicle - [[honey]] - The "best refined sugar" in Peat's ranking - [[ice-cream]] - The therapeutic dessert for stress recovery……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

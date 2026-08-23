@@ -38,6 +38,15 @@ The primary practical barrier to papaya in temperate climates is sourcing ripe s
 
 Within Peat's hierarchy of sugar sources, papaya ranks among the recommended tropical fruits: not as universally accessible or frequently cited as orange juice, but genuinely endorsed as a regular food for those who can obtain it ripe.
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …Papaya** — tropical fruit with proteolytic enzymes; modest sugar; gut-friendly. [[papaya]] (864w)  **Parathyroid hormone (PTH)** —……
+- [[cherries|substances/foods/cherries]] — …- [[orange-juice|Orange Juice]] -- Peat's primary daily fruit recommendation - [[papaya]] -- Listed alongside cherries as a recommended……
+- [[fruit|substances/foods/fruit]] — …mendations covered on [[orange-juice]], [[oranges]], [[watermelon]], [[mango]], [[papaya]], [[grapes]], [[cherries]], [[honey]],……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - Ray Peat email correspondence (recommended sugar sources and safe tropical fruits)

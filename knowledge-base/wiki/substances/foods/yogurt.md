@@ -10,7 +10,7 @@ status: complete
 
 # Yogurt
 
-Yogurt occupies an unusual position in Ray Peat's dietary framework: a dairy product he explicitly cautioned against in most of its common forms. In a system that prizes [[milk]], [[cheese]], and [[cream]] as foundational foods, yogurt stands out as a qualified exception -- not because of its protein or fat content, which are fine, but because of what bacterial fermentation produces. The central problem is [[lactic acid]], a metabolic waste product that burdens the [[liver]], prevents [[glycogen]] storage, promotes [[fibrosis]], and contributes to the very stress physiology that Peat's entire framework aims to reverse.
+Yogurt occupies an unusual position in Ray Peat's dietary framework: a dairy product he explicitly cautioned against in most of its common forms. In a system that prizes [[milk]], [[cheese]], and [[cream]] as foundational foods, yogurt stands out as a qualified exception -- not because of its protein or fat content, which are fine, but because of what bacterial fermentation produces. The central problem is [[lactic-acid]], a metabolic waste product that burdens the [[liver]], prevents [[glycogen]] storage, promotes [[fibrosis]], and contributes to the very stress physiology that Peat's entire framework aims to reverse.
 
 ## The Lactic Acid Problem
 
@@ -57,11 +57,22 @@ In Peat's framework, the goal is to support the liver's capacity to store glycog
 
 - [[milk]] -- The preferred dairy food in Peat's framework
 - [[cheese]] -- Concentrated calcium without lactic acid concerns
-- [[lactic acid]] -- The metabolic waste product central to yogurt's problems
+- [[lactic-acid]] -- The metabolic waste product central to yogurt's problems
 - [[liver]] -- The organ burdened by lactic acid detoxification
 - [[fibrosis]] -- Promoted by chronic lactic acid exposure
 - [[blood sugar]] -- Destabilized by lactic acid's effect on glycogen storage
 - [[Warburg effect]] -- The cancer metabolism pattern lactic acid contributes to
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …* — fermented milk; some endotoxin-binding via strains; calcium/protein source. [[yogurt]] (1,203w)  ---  ## Cross-reference indices  ###……
+- [[lactic-acid|mechanisms/lactic-acid]] — …of confusion among new readers of Peat's work is whether dietary lactate -- in [[yogurt]], aged cheese, sauerkraut, sourdough, kefir, and……
+- [[endotoxin-reduction|protocols/endotoxin-reduction]] — …lated but distinct question — Peat tolerated some, was skeptical of others; see [[yogurt]] and the fermented-foods section in……
+- [[gut-restoration|protocols/gut-restoration]] — …lactic acid load alone is "extra work for your liver" and stimulates fibrosis ([[yogurt]]). - **Raw cruciferous in dysbiosis** — raw……
+- [[cheese|substances/foods/cheese]] — …[estrogen]] -- Opposed by the anti-stress effects of calcium and milk protein - [[yogurt]] -- The fermented dairy alternative Peat……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

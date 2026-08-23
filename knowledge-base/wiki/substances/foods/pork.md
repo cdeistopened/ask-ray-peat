@@ -32,7 +32,7 @@ This distinction explains why Peat consistently recommended beef and lamb while 
 
 Before the 1950s, pigs were fed differently--on scraps, whey, root vegetables, and whatever they foraged. The resulting lard was meaningfully more saturated than what modern industrial pork produces. Traditional cooking with lard was not the metabolic hazard that cooking with modern lard represents, because the fat composition was fundamentally different.
 
-This historical context matters because proponents of traditional diets sometimes argue that since grandparents cooked with lard and remained healthy, modern lard must be acceptable. The argument ignores the transformation Peat described. The lard of 1940 and the lard of today are chemically different products that share only a name. The shift from relatively saturated traditional lard to highly unsaturated industrial lard parallels the broader replacement of [[saturated fat]] with PUFA in the American diet--a change Peat connected to the rise of obesity, [[diabetes]], [[cancer]], and cardiovascular disease.
+This historical context matters because proponents of traditional diets sometimes argue that since grandparents cooked with lard and remained healthy, modern lard must be acceptable. The argument ignores the transformation Peat described. The lard of 1940 and the lard of today are chemically different products that share only a name. The shift from relatively saturated traditional lard to highly unsaturated industrial lard parallels the broader replacement of [[saturated-fat]] with PUFA in the American diet--a change Peat connected to the rise of obesity, [[diabetes]], [[cancer]], and cardiovascular disease.
 
 ## The Pastured Pork Question
 
@@ -44,7 +44,7 @@ The label "pastured" provides no guarantee about fatty acid composition. Without
 
 Despite his general caution about pork, Peat did consume one pork product in a modified form. As he described in email correspondence, "Sometimes pork rinds, chicharrones, are good for a salty snack; I usually heat them in coconut oil and then drain them, to remove some of the pork fat."
 
-Pork rinds are primarily collagen-rich skin rather than muscle meat, giving them a [[gelatin]]-like amino acid profile rich in [[glycine]] and proline. By heating them in [[coconut oil]]--a highly saturated fat--and draining them, Peat displaced some of the PUFA-laden pork fat with protective saturated fat. The technique illustrates a broader principle in his dietary framework: problematic foods can sometimes be made acceptable through preparation methods that reduce their harmful components. The goal is not purity but pragmatic reduction of metabolic stress.
+Pork rinds are primarily collagen-rich skin rather than muscle meat, giving them a [[gelatin]]-like amino acid profile rich in [[glycine]] and proline. By heating them in [[coconut-oil]]--a highly saturated fat--and draining them, Peat displaced some of the PUFA-laden pork fat with protective saturated fat. The technique illustrates a broader principle in his dietary framework: problematic foods can sometimes be made acceptable through preparation methods that reduce their harmful components. The goal is not purity but pragmatic reduction of metabolic stress.
 
 ## Processed Pork: Additional Concerns
 
@@ -57,11 +57,19 @@ Smoked and cured meats also tend to be high in [[iron]] from the curing process,
 - [[PUFA]] -- The polyunsaturated fats that dominate modern pork fat
 - [[chicken]] -- Another monogastric animal with the same PUFA problem
 - [[meat]] -- General guidance on meat in Peat's framework
-- [[coconut oil]] -- The saturated fat Peat used to displace pork fat in rinds
+- [[coconut-oil]] -- The saturated fat Peat used to displace pork fat in rinds
 - [[thyroid]] -- Suppressed by the PUFA in pork fat
-- [[saturated fat]] -- What historical lard contained and modern lard lacks
+- [[saturated-fat]] -- What historical lard contained and modern lard lacks
 - [[gelatin]] -- The amino acid profile pork rinds approximate
 - [[butter]] -- A recommended saturated fat source
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …gnanolone. [[pms]] (4,994w)  **Pork** — high-PUFA modern meat; not recommended. [[pork]] (1,184w)  **Post-finasteride syndrome** —……
+- [[protein|substances/amino-acids/protein]] — …ef]] / [[lamb]] - Acceptable muscle meats with the gelatin rule - [[chicken]] / [[pork]] - Monogastric meats with the modern PUFA problem -……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

@@ -24,7 +24,7 @@ The bran also contains [[phytic acid]], which binds minerals like [[calcium]], [
 
 Defending white rice against brown rice is not the same as recommending it. Peat placed all starches below simple sugars in his metabolic hierarchy, and rice was no exception. In a [[2020-03-16-one-radio-network-one-radio-network-what-is-a-virus-anyway|2020 interview]], he stated plainly: "I am cautious about starches. Any starch, even when well-cooked, can pass directly into your bloodstream." The concern is that incompletely digested starch molecules can enter circulation and provoke immune responses, and that even properly digested starch feeds bacterial populations in the lower intestine, generating [[endotoxin]].
 
-When a caller on a [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii|2010 episode]] asked whether Peat was "saying that sugars -- fruit sugars and even white sugar -- are okay, but the bad thing is white flour, white rice, pasta, and simple carbohydrates," Peat confirmed it: "Definitely. The starches and the polyunsaturated fats are the main culprits in fatness." This places white rice squarely in the category of foods Peat tolerated rather than championed. [[Fruit]], [[orange juice]], [[honey]], and white [[sugar]] -- all providing [[fructose]] alongside [[glucose]] -- were his preferred carbohydrate sources because they are absorbed quickly in the upper intestine, provide the metabolic advantages of fructose, and leave little residue for gut bacteria to ferment.
+When a caller on a [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii|2010 episode]] asked whether Peat was "saying that sugars -- fruit sugars and even white sugar -- are okay, but the bad thing is white flour, white rice, pasta, and simple carbohydrates," Peat confirmed it: "Definitely. The starches and the polyunsaturated fats are the main culprits in fatness." This places white rice squarely in the category of foods Peat tolerated rather than championed. [[Fruit]], [[orange-juice]], [[honey]], and white [[sugar]] -- all providing [[fructose]] alongside [[glucose]] -- were his preferred carbohydrate sources because they are absorbed quickly in the upper intestine, provide the metabolic advantages of fructose, and leave little residue for gut bacteria to ferment.
 
 In a [[2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i|2011 episode on sugar myths]], Sarah Murray reinforced this hierarchy when a caller mentioned preferring brown rice and whole grains: "All the grains, starches, and beans have a higher glycemic index than fruits, honey, and white sugar." The implication is clear -- even the "healthier" version of rice produces a larger and more disruptive blood sugar response than the simple sugars that mainstream nutrition considers more dangerous.
 
@@ -45,7 +45,7 @@ Rice is also less likely to contain the [[serotonin]]-promoting peptides found i
 For those who choose to include white rice in their diet, Peat's framework suggests several principles:
 
 - **Cook it thoroughly.** Well-cooked rice is more completely digested in the upper intestine, leaving less undigested starch to feed bacteria in the colon. Overcooked, soft rice is preferable to al dente preparations.
-- **Eat it with fat and protein.** [[Butter]], [[coconut oil]], or other [[saturated fat]] sources slow gastric emptying and improve the metabolic context. Pairing with [[eggs]], [[cheese]], or [[meat]] compensates for rice's near-absent protein quality.
+- **Eat it with fat and protein.** [[Butter]], [[coconut-oil]], or other [[saturated-fat]] sources slow gastric emptying and improve the metabolic context. Pairing with [[eggs]], [[cheese]], or [[meat]] compensates for rice's near-absent protein quality.
 - **Prefer it over brown rice, whole wheat, and other whole grains.** The polishing process is a feature, not a bug.
 - **Do not treat it as a staple.** In Peat's hierarchy, [[fruit]] and [[fruit juice]] are superior carbohydrate sources, followed by [[honey]] and white [[sugar]]. Rice is an acceptable fallback, not a foundation.
 - **Watch for digestive signs.** Bloating, gas, or increased intestinal discomfort after eating rice may indicate bacterial fermentation of undigested starch -- the very process Peat warned against.
@@ -65,6 +65,16 @@ For those who choose to include white rice in their diet, Peat's framework sugge
 - [[endotoxin]] - What gut bacteria produce from poorly digested starch
 - [[eggs]] - The protein benchmark against which rice measures poorly
 - [[Randle cycle]] - How fatty acids block the glucose that starch provides
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …and damaged gut rather than as the prime cause. Full picture: [[whole-wheat]] + [[white-rice]] + [[oats]] + [[carbs-ranked]] +……
+- [[glossary|glossary]] — …ite rice** — clean starch; well-cooked + with-fat form is framework-acceptable. [[white-rice]] (1,276w)  **Whole wheat** —……
+- [[hypothyroid-recovery|protocols/hypothyroid-recovery]] — …the liver overnight without the irritants of whole grains. See [[potatoes]] and [[white-rice]] in the foods catalogue. 9. **Iodized salt to……
+- [[starch|substances/foods/starch]] — …oxin - [[potatoes]] - The exception, with its keto-acids and superior protein - [[white-rice]] - The lesser evil among grains -……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

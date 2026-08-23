@@ -93,6 +93,16 @@ Psyllium, carrageenan, guar gum, pectins, and most of the fiber additives in mod
 - [[estrogen]] — The hormone antiseptic fiber binds and removes
 - [[pufa]] — Present in leaves, nuts, and seeds, cumulative with heavy consumption
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …picture: [[carrot-salad]] + [[potatoes]] + [[mushrooms]] + [[bamboo-shoots]] + [[vegetables-ranked]] + [[endotoxin]].  ### What about soy……
+- [[glossary|glossary]] — …temperature-tracking]], [[carbs-ranked]], [[fats-ranked]], [[proteins-ranked]], [[vegetables-ranked]], [[beverages-ranked]]  ### Depth of……
+- [[README|protocols/README]] — …our ranked-foods pages ([[fats-ranked]], [[carbs-ranked]], [[proteins-ranked]], [[vegetables-ranked]], plus [[beverages-ranked]]) sit……
+- [[personas|sequences/personas]] — …- For the diet side: [[carbs-ranked]] + [[proteins-ranked]] + [[fats-ranked]] + [[vegetables-ranked]] — the food triage. - For the……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 This article synthesizes the individual vegetable entity articles and mechanism articles in this vault rather than re-citing their underlying newsletter and interview sources. For primary Peat sources on any given vegetable, see the Sources section of the corresponding entity page:

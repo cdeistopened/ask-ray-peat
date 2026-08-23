@@ -34,7 +34,7 @@ What matters far more than the sweetener type is the role of sugar itself. Peat 
 
 ## Carbonation as Carbon Dioxide Therapy
 
-The bubbles in Coca-Cola are not merely aesthetic. Dissolved [[carbon dioxide]] is a metabolically active gas that Peat considered protective across numerous biological systems. CO2 inhibits [[lactic acid]] production, supports mitochondrial function, helps maintain proper [[pH]], and counteracts the effects of [[hyperventilation]] and metabolic alkalosis.
+The bubbles in Coca-Cola are not merely aesthetic. Dissolved [[carbon dioxide]] is a metabolically active gas that Peat considered protective across numerous biological systems. CO2 inhibits [[lactic-acid]] production, supports mitochondrial function, helps maintain proper [[pH]], and counteracts the effects of [[hyperventilation]] and metabolic alkalosis.
 
 Peat noted that "in a crisis situation, it (or baking soda in water) can be helpful"---referring to carbonated water as a source of CO2. The carbonation in Mexican Coke creates carbonic acid upon dissolution, providing a mild CO2 load that supports cellular respiration. This is not a dramatic therapeutic dose, but as a regular dietary habit, the cumulative effect of consuming CO2-rich beverages aligns with Peat's broader emphasis on maintaining adequate tissue carbon dioxide levels.
 
@@ -58,11 +58,20 @@ When asked whether Coke had any advantage over Pepsi, Peat responded with charac
 
 Mexican Coke works within Peat's framework not as a health food but as a practical metabolic tool. It provides sugar when blood sugar is falling, caffeine when metabolic rate needs support, CO2 when tissues need respiratory assistance, and anti-inflammatory coca extractives as a bonus. It is shelf-stable, widely available, and---critically---something people enjoy consuming.
 
-This last point matters more than purists might admit. A theoretically optimal beverage that sits unconsumed provides zero benefit. Fresh-squeezed [[orange juice]] offers superior nutrition---potassium, bioflavonoids, vitamin C, and no phosphoric acid---but it requires refrigeration, preparation, and has a limited shelf life. Mexican Coke requires nothing but a bottle opener.
+This last point matters more than purists might admit. A theoretically optimal beverage that sits unconsumed provides zero benefit. Fresh-squeezed [[orange-juice]] offers superior nutrition---potassium, bioflavonoids, vitamin C, and no phosphoric acid---but it requires refrigeration, preparation, and has a limited shelf life. Mexican Coke requires nothing but a bottle opener.
 
 The principle extends beyond the brand. Any cane-sugar soda with caffeine and carbonation delivers similar metabolic support. But Coca-Cola's unique coca leaf and cola nut extractives, which Peat considered "really biologically active," give it a specific advantage that generic sugar-caffeine-CO2 combinations may not match.
 
-The deeper lesson of Mexican Coke in Peat's framework is that metabolic reasoning trumps food moralism. A drink condemned by every public health institution on earth turns out to align more closely with sound metabolic principles than organic kombucha (which promotes [[endotoxin]] and [[lactic acid]]), green juice (which delivers [[iron]] and goitrogens), or coconut water (which provides a problematic potassium-to-sodium ratio). Understanding why requires abandoning the calorie-counting paradigm and thinking instead about what the body actually needs to maintain [[oxidative metabolism]].
+The deeper lesson of Mexican Coke in Peat's framework is that metabolic reasoning trumps food moralism. A drink condemned by every public health institution on earth turns out to align more closely with sound metabolic principles than organic kombucha (which promotes [[endotoxin]] and [[lactic-acid]]), green juice (which delivers [[iron]] and goitrogens), or coconut water (which provides a problematic potassium-to-sodium ratio). Understanding why requires abandoning the calorie-counting paradigm and thinking instead about what the body actually needs to maintain [[oxidative metabolism]].
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …; the framework's emergency sugar source when whole-food options aren't around. [[mexican-coke]] (1,395w)  **Milk** — Peat staple; complete……
+- [[beverages-ranked|protocols/beverages-ranked]] — …- Resveratrol as stilbene, histamine in red wine, the French Paradox critique - [[mexican-coke]] - Coca leaf extractives as "really……
+- [[README|substances/README]] — …iency problem. 3 entries. - **beverages/** — [[coffee]], [[alcohol]], [[wine]], [[mexican-coke]]. 4 entries.  ## Top 10 most-important……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 
@@ -79,7 +88,7 @@ The deeper lesson of Mexican Coke in Peat's framework is that metabolic reasonin
 - [[caffeine]] - Metabolic stimulant present in Coke
 - [[carbon dioxide]] - The protective gas dissolved in carbonation
 - [[coffee]] - Peat's primary caffeine recommendation
-- [[orange juice]] - The nutritionally superior alternative
+- [[orange-juice]] - The nutritionally superior alternative
 - [[phosphate]] - The concern, in context
 - [[calcium]] - Best paired with Coke to offset phosphoric acid
 - [[endotoxin]] - What kombucha promotes and Coke does not

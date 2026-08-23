@@ -60,6 +60,15 @@ The message is clear: broccoli's nutritional value, such as it is, requires aggr
 - [[hypothyroidism]] -- The condition cruciferous consumption can promote
 - [[magnesium]] -- The primary mineral extractable from broccoli via boiling protocol
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …ane and goitrogen content; not a Peat-preferred vegetable due to gas/endotoxin. [[broccoli]] (1,039w)  **Broda Barnes** — endocrinologist……
+- [[vegetables-ranked|protocols/vegetables-ranked]] — …e effect - [[bamboo-shoots]] — Full entry on the antiseptic fiber alternative - [[broccoli]] — Why the "anti-cancer vegetable" suppresses……
+- [[kale|substances/foods/kale]] — …h heavy consumption - [[calcium]] -- Bound by oxalates, preventing absorption - [[broccoli]] -- Fellow cruciferous goitrogen with similar……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil|Thyroid Metabolism and Coconut Oil]] (KMUD, 2008)

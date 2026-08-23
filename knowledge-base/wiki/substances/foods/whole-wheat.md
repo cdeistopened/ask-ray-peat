@@ -10,7 +10,7 @@ status: complete
 
 # Whole Wheat
 
-The dietary advice to choose whole wheat over white flour is among the most universally accepted recommendations in modern nutrition. It is also, in Ray Peat's framework, precisely backwards. The bran and germ that whole wheat preserves -- the components that give it its brown color and its reputation for nutritional superiority -- are the parts that contain the highest concentrations of [[polyunsaturated fats]], [[phytic acid]], and excess [[phosphate]]. When asked in an email exchange whether everyone should avoid [[gluten]], Peat's answer was unambiguous: "Yes." But whole wheat compounds the gluten problem with three additional mechanisms of harm that white flour at least partially avoids. In Peat's grain hierarchy -- nixtamalized corn, then [[white rice]], then real sourdough, then white bread, then whole wheat -- whole wheat occupies the bottom position. It is the worst way to eat wheat, marketed as the best.
+The dietary advice to choose whole wheat over white flour is among the most universally accepted recommendations in modern nutrition. It is also, in Ray Peat's framework, precisely backwards. The bran and germ that whole wheat preserves -- the components that give it its brown color and its reputation for nutritional superiority -- are the parts that contain the highest concentrations of [[polyunsaturated-fats]], [[phytic acid]], and excess [[phosphate]]. When asked in an email exchange whether everyone should avoid [[gluten]], Peat's answer was unambiguous: "Yes." But whole wheat compounds the gluten problem with three additional mechanisms of harm that white flour at least partially avoids. In Peat's grain hierarchy -- nixtamalized corn, then [[white rice]], then real sourdough, then white bread, then whole wheat -- whole wheat occupies the bottom position. It is the worst way to eat wheat, marketed as the best.
 
 ## Rancid Fats in the Germ: Why White Flour Was Invented
 
@@ -18,7 +18,7 @@ The wheat germ -- celebrated in health food stores as a stand-alone supplement -
 
 Peat explained this in a [[2021-12-17-ask-the-herb-doctor-ask-the-herb-doctor-the-hormones-behind-inflammation|2021 KMUD episode on inflammation]]: "The reason flour and grains were polished -- like white rice and white flour -- is that the whole grains get rancid and toxic fairly quickly in storage. If you're going to eat whole wheat flour soon after it's ground, it's probably not so bad. But once it gets in your blood, those excess polyunsaturated fats start to react with iron to produce lipid peroxides and free radical toxins." The refining process that mainstream nutrition condemns as stripping away nutrients was, historically, a solution to the rancidity problem. Traditional peoples who polished their rice and sifted their flour were not ignorant of nutrition -- they were protecting themselves from the toxic fats in the germ.
 
-White flour contains negligible polyunsaturated fat. Whole wheat flour retains it. Every slice of whole wheat bread delivers a dose of the PUFA that Peat identified as one of the four major metabolic disruptors, alongside excess [[estrogen]], excess [[serotonin]], and [[endotoxin]]. The quantities per serving may seem small compared to a tablespoon of corn oil, but they accumulate in cell membranes, in stored fat, and in tissues where PUFA progressively impairs [[oxidative metabolism]] and promotes [[lipid peroxidation]].
+White flour contains negligible polyunsaturated fat. Whole wheat flour retains it. Every slice of whole wheat bread delivers a dose of the PUFA that Peat identified as one of the four major metabolic disruptors, alongside excess [[estrogen]], excess [[serotonin]], and [[endotoxin]]. The quantities per serving may seem small compared to a tablespoon of corn oil, but they accumulate in cell membranes, in stored fat, and in tissues where PUFA progressively impairs [[oxidative metabolism]] and promotes [[lipid-peroxidation]].
 
 ## Seeds as Chemical Warfare
 
@@ -79,6 +79,17 @@ The breakfast toast, the sandwich bread, the pasta -- these are the cultural for
 - [[starch]] -- The macronutrient category Peat approached with caution
 - [[endotoxin]] -- What gut bacteria produce from poorly digested starch
 - [[fruit]] -- The carbohydrate source Peat preferred over all grains
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …am of low thyroid and damaged gut rather than as the prime cause. Full picture: [[whole-wheat]] + [[white-rice]] + [[oats]] +……
+- [[glossary|glossary]] — …ng fiber + PUFA + gluten; framework rejects in favor of white rice or potatoes. [[whole-wheat]] (1,752w)  **Wine** — alcohol + polyphenols;……
+- [[oats|substances/foods/oats]] — …ats includes avenin, a prolamin structurally related to the [[gluten]] found in [[whole-wheat|wheat]], barley, and rye. While oats are……
+- [[starch|substances/foods/starch]] — …to-acids and superior protein - [[white-rice]] - The lesser evil among grains - [[whole-wheat|Whole wheat]] - The greater evil, with……
+- [[README|substances/README]] — …milk]], [[liver]], [[oranges]], [[gelatin]], [[eggs]]) to actively discouraged ([[whole-wheat]], [[soy]], [[nuts]], [[beans]], [[kale]],……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

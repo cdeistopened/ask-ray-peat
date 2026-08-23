@@ -30,7 +30,7 @@ For practical purposes, most commercially available nonfat dry milk powder in th
 
 ## Peat's Own Use: The Ice Cream Recipe
 
-Peat was not merely a theorist of powdered milk--he used it in his own kitchen. His homemade [[ice-cream]] recipe, shared in email correspondence, reveals its practical role: "I blend an egg (warmed to 40 degrees C) with a cup of sugar (also warmed) and a cup of [[coconut oil]] until it's smoothly emulsified, and maybe half a cup of powdered milk for extra texture, then add milk to fill the blender."
+Peat was not merely a theorist of powdered milk--he used it in his own kitchen. His homemade [[ice-cream]] recipe, shared in email correspondence, reveals its practical role: "I blend an egg (warmed to 40 degrees C) with a cup of sugar (also warmed) and a cup of [[coconut-oil]] until it's smoothly emulsified, and maybe half a cup of powdered milk for extra texture, then add milk to fill the blender."
 
 The powdered milk serves dual purposes in this formulation. Nutritionally, it increases the calcium and protein density of the mixture. Texturally, the additional milk solids improve the body of the ice cream, preventing the icy crystallization that plagues homemade frozen desserts. The casein and lactose in powdered milk act as natural stabilizers--achieving what commercial ice cream manufacturers accomplish with guar gum, carrageenan, and other additives that Peat warned against.
 
@@ -42,7 +42,7 @@ Powdered milk's versatility explains its popularity in the bioenergetic communit
 
 **Coffee and tea.** A tablespoon or two of nonfat dry milk powder stirred into coffee provides a calcium boost without the volume of liquid milk--useful for people who drink multiple cups daily and want to increase calcium intake without consuming quarts of fluid. The powder dissolves easily in hot beverages and adds a mild creaminess.
 
-**Smoothies and shakes.** Blended with [[fruit]], [[honey]], or [[sugar]] and liquid milk, powdered milk increases the protein and calcium content of what is already a Peat-friendly meal. Combined with [[orange juice]], it creates a calcium-rich drink that balances the phosphate from other dietary sources.
+**Smoothies and shakes.** Blended with [[fruit]], [[honey]], or [[sugar]] and liquid milk, powdered milk increases the protein and calcium content of what is already a Peat-friendly meal. Combined with [[orange-juice]], it creates a calcium-rich drink that balances the phosphate from other dietary sources.
 
 **Baking and cooking.** Added to pancakes, custards, or puddings, powdered milk enriches the nutritional profile without altering flavor significantly. It is particularly useful in recipes that already call for milk, where it can simply be added to the dry ingredients for extra mineral content.
 
@@ -67,8 +67,15 @@ But nutritional perfectionism was never Peat's style. A person drinking reconsti
 - [[cheese]] -- Another concentrated dairy calcium source
 - [[ice-cream]] -- Peat's homemade recipe uses powdered milk for texture
 - [[parathyroid hormone]] -- Suppressed by adequate calcium intake
-- [[coconut oil]] -- Combined with powdered milk in Peat's ice cream
+- [[coconut-oil]] -- Combined with powdered milk in Peat's ice cream
 - [[phosphate]] -- The mineral that calcium from dairy helps balance
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …** — convenient milk concentrate; oxidized cholesterol concern; quality varies. [[powdered-milk]] (1,349w)  **Pregnancy nutrition** —……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

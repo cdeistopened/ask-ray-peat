@@ -63,6 +63,16 @@ In Peat's dietary framework, the foods that deliver minerals without blocking th
 - [[parathyroid-hormone]] -- Rises when calcium is inadequate, driving inflammation
 - [[inflammation]] -- Promoted by mineral depletion and oxalate accumulation
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …21w)  **Spinach** — oxalate-loaded; modest gain for the calcium/magnesium cost. [[spinach]] (1,090w)  **Spironolactone** —……
+- [[vegetables-ranked|protocols/vegetables-ranked]] — …esses thyroid - [[kale]] — Why raw kale smoothies are metabolic self-sabotage - [[spinach]] — Why the Popeye iron myth is doubly wrong -……
+- [[kale|substances/foods/kale]] — …nded to maximize cell rupture and goitrogen activation, often combined with raw [[spinach]] (adding oxalates), banana (adding……
+- [[README|substances/README]] — …actively discouraged ([[whole-wheat]], [[soy]], [[nuts]], [[beans]], [[kale]], [[spinach]]). 50 entries. - **vitamins/** — fat-soluble and……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - [[2021-05-21-ask-the-herb-doctor-ask-the-herb-doctor-may-2021-kmud|May 2021 KMUD]] (KMUD, 2021)

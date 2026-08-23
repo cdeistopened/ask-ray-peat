@@ -24,11 +24,11 @@ The antagonism extends down into personality. "About 35 or 40 years ago, a psych
 
 Parkinson's disease is the clinical territory where the reframing becomes most consequential. The standard account identifies Parkinson's as a dopamine deficiency caused by the death of dopamine-secreting cells in the substantia nigra, with L-DOPA as the gold standard of treatment since the late 1960s. Peat considered almost every element of that account mistaken.
 
-"Traditionally, they have thought of Parkinson's disease as a deficiency of dopamine," he explained in a [[2021-06-18-ask-the-herb-doctor-ask-the-herb-doctor-june-2021|June 2021 *Ask the Herb Doctor* episode]]. "But dopamine and serotonin are an antagonistic pair. The evidence more strongly indicates that Parkinson's is related to a serotonin excess rather than just a dopamine deficiency. A few people have argued that serotonin can't get from your intestines to your brain, but there is evidence that if you have an undetoxified amount of serotonin in the bloodstream, it can get into the brain and shift the balance away from dopamine."
+"Traditionally, they have thought of Parkinson's disease as a deficiency of dopamine," he explained in a [[2021-06-18-ask-the-herb-doctor-ask-the-herb-doctor-june-2021-kmud|June 2021 *Ask the Herb Doctor* episode]]. "But dopamine and serotonin are an antagonistic pair. The evidence more strongly indicates that Parkinson's is related to a serotonin excess rather than just a dopamine deficiency. A few people have argued that serotonin can't get from your intestines to your brain, but there is evidence that if you have an undetoxified amount of serotonin in the bloodstream, it can get into the brain and shift the balance away from dopamine."
 
 The pharmacology supports the reframe. The [[serotonin-depression-and-aggression-the-problem-of-brain-energy|2012 newsletter on brain energy]] laid it out bluntly: "In Parkinson's disease, the benefits seen from increasing the concentration of dopamine could result from dopamine's antagonism to serotonin; anti-serotonin drugs can alleviate the symptoms, and 5-hydroxytryptophan can worsen the symptoms. Other movement disorders, including akathisia and chorea, can be produced by serotonin." Giving a Parkinson's patient the direct serotonin precursor makes the tremor worse; giving an anti-serotonin drug makes it better. If dopamine deficiency were the primary problem, neither result should hold.
 
-L-DOPA itself turned out to be a trap. In [[2017-03-17-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-1|the first of a 2017 endocrinology trilogy]], Andrew Murray noted that within five years on the drug, most patients develop dyskinesia and end up worse than they would have been untreated. Peat's response was direct: "I think the problem is that the whole theory of what L-DOPA and dopamine are doing is mechanistic and mistaken." The mechanistic framing treats the brain as a machine with a broken part; Peat's alternative treats the substantia nigra as a living tissue with a metabolic problem, in which dopamine is the output of a healthy cell rather than the target to push when the cell is dying.
+L-DOPA itself turned out to be a trap. In [[2017-03-17-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-1-parkinson-s|the first of a 2017 endocrinology trilogy]], Andrew Murray noted that within five years on the drug, most patients develop dyskinesia and end up worse than they would have been untreated. Peat's response was direct: "I think the problem is that the whole theory of what L-DOPA and dopamine are doing is mechanistic and mistaken." The mechanistic framing treats the brain as a machine with a broken part; Peat's alternative treats the substantia nigra as a living tissue with a metabolic problem, in which dopamine is the output of a healthy cell rather than the target to push when the cell is dying.
 
 ## What Actually Damages the Substantia Nigra
 
@@ -62,7 +62,7 @@ Dopamine's most clinically consequential direct action is its inhibition of prol
 
 If pushing the dopamine end product damages the system that produces it, what remains is the indirect approach: lower serotonin by lowering its precursor, and supply the precursors of dopamine in a form the body can use. Peat's answer was gelatin.
 
-"A listener asks about restoring dopamine and reducing serotonin," Patrick Timpone read in a [[2019-10-15-one-radio-network-one-radio-network-plethora-of-wide-ranging-questions|2019 *One Radio Network* episode]]. The response was characteristically specific: "The important thing is to limit your tryptophan intake as far as you can without becoming protein deficient. That's why I advocate gelatin, because gelatin contains no tryptophan, which is the source for serotonin. It also has the precursor for dopamine." Muscle meat contains roughly 1% tryptophan by weight; gelatin contains essentially none. Balancing beef or chicken with bone broth or gelatin dramatically lowers total tryptophan intake without reducing protein intake, shifting brain amino acid uptake away from serotonin synthesis.
+"A listener asks about restoring dopamine and reducing serotonin," Patrick Timpone read in a 2019 *One Radio Network* episode. The response was characteristically specific: "The important thing is to limit your tryptophan intake as far as you can without becoming protein deficient. That's why I advocate gelatin, because gelatin contains no tryptophan, which is the source for serotonin. It also has the precursor for dopamine." Muscle meat contains roughly 1% tryptophan by weight; gelatin contains essentially none. Balancing beef or chicken with bone broth or gelatin dramatically lowers total tryptophan intake without reducing protein intake, shifting brain amino acid uptake away from serotonin synthesis.
 
 Gelatin also contains tyrosine, the direct amino acid precursor to L-DOPA and dopamine. Supplementing isolated tyrosine was something Peat viewed with modest caution. "Tyrosine is okay in moderation; it leads to adrenaline," he noted in a [[2019-07-18-one-radio-network-one-radio-network-milk|2019 episode on milk]]. "But gelatin has a generous amount of the precursors to adrenaline and dopamine." The same episode dismissed the widely recommended 5-HTP: "I don't think 5-HTP is good at all; it can lead to increased inflammation." Taking 5-HTP to treat depression is, in Peat's reading, the pharmacological equivalent of giving a Parkinson's patient the substance that worsens tremor. The [[tryptophan]] article covers the amino acid's broader metabolic role.
 
@@ -102,6 +102,21 @@ The [[thyroid-insomnia-and-the-insanities-commonalities-in-disease|2009 newslett
 - [[melatonin]] - Pineal conversion product of serotonin; part of the same monoamine system
 - [[cortisol]] - Adrenal hormone elevated by serotonin, suppressed by the dopamine-supporting protocol
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[tsh|concepts/tsh]] — …ensive: "Aging, infection, trauma, prolonged cortisol excess, [[somatostatin]], [[dopamine]] or L-dopa, adrenaline, amphetamine,……
+- [[parkinsons|conditions/parkinsons]] — …he-herb-doctor-ask-the-herb-doctor-environmental-enrichment-bad-science]]"   - "[[dopamine]]"   - "[[dementia]]"   - "[[alzheimers]]"   -……
+- [[serotonin-syndrome|conditions/serotonin-syndrome]] — …, evolving over days, with global rigidity and normal reflexes) is treated with [[dopamine]] agonists and dantrolene — a strategy that……
+- [[glossary|glossary]] — …ertness/anti-prolactin neurotransmitter; opposite-of-serotonin partner in mood. [[dopamine]] (3,092w)  ## E  **Eggs** — complete protein +……
+- [[oysters|substances/foods/oysters]] — …ceutical intervention -- it is a mineral deficiency problem. Zinc also supports [[dopamine]] synthesis, the neurotransmitter associated……
+- [[adrenaline|substances/hormones/adrenaline]] — …ed from the amino acid tyrosine through a short pathway — tyrosine to L-DOPA to [[dopamine]] to noradrenaline to adrenaline — with the……
+- [[prolactin|substances/hormones/prolactin]] — …inant."  The neurochemical dimension involves the balance between serotonin and [[dopamine]]. In a……
+- [[serotonin|substances/hormones/serotonin]] — …while anti-authoritarians tend to have novelty seeking personalities, with high [[dopamine]] and low serotonin functions." What serotonin……
+- [[README|substances/README]] — …ol]], [[insulin]], [[prolactin]], [[allopregnanolone]], [[dht]], [[serotonin]], [[dopamine]], [[melatonin]], [[testosterone]],……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 ### Articles and Newsletters
@@ -116,13 +131,13 @@ The [[thyroid-insomnia-and-the-insanities-commonalities-in-disease|2009 newslett
 
 ### Transcripts
 
-- [[2021-06-18-ask-the-herb-doctor-ask-the-herb-doctor-june-2021|June 2021 *Ask the Herb Doctor*]] - Clearest statement of the Parkinson's-serotonin-excess reframe
-- [[2017-03-17-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-1|2017 *Ask the Herb Doctor*, Endocrinology Part 1: Parkinson's]] - L-DOPA critique, PUFA-prostaglandin damage, caffeine protection
+- [[2021-06-18-ask-the-herb-doctor-ask-the-herb-doctor-june-2021-kmud|June 2021 *Ask the Herb Doctor*]] - Clearest statement of the Parkinson's-serotonin-excess reframe
+- [[2017-03-17-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-1-parkinson-s|2017 *Ask the Herb Doctor*, Endocrinology Part 1: Parkinson's]] - L-DOPA critique, PUFA-prostaglandin damage, caffeine protection
 - [[2017-04-21-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-2|2017 *Ask the Herb Doctor*, Endocrinology Part 2]] - Testosterone in Parkinson's
 - [[2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3|2017 *Ask the Herb Doctor*, Endocrinology Part 3]] - Serotonin-dopamine antagonism; estrogen-progesterone axis
 - [[2019-09-17-one-radio-network-one-radio-network-fascinating-insights-into-mr-thyroid|2019 *One Radio Network* on thyroid]] - Dopamine as the body's balancing factor for serotonin
 - [[2019-09-20-ask-the-herb-doctor-ask-the-herb-doctor-education-and-reeducation|2019 *Ask the Herb Doctor* on education and reeducation]] - Cloninger framework, harm avoidance vs. creative reach
-- [[2019-10-15-one-radio-network-one-radio-network-plethora-of-wide-ranging-questions|2019 *One Radio Network* Q&A]] - Gelatin, tryptophan restriction, dopamine precursors
+- 2019 *One Radio Network* Q&A - Gelatin, tryptophan restriction, dopamine precursors
 - [[2019-07-18-one-radio-network-one-radio-network-milk|2019 *One Radio Network* on milk]] - Tyrosine, 5-HTP warning
 - [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress|2011 *Ask the Herb Doctor* on serotonin and endotoxins]] - Bromocriptine rebranding history
 - [[2015-08-21-ask-the-herb-doctor-ask-the-herb-doctor-longevity-and-nootropics|2015 *Ask the Herb Doctor* on longevity and nootropics]] - Ginkgo, MAO inhibition, brain circulation

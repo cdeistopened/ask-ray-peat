@@ -86,6 +86,17 @@ This is why the ranking is what it is. A fat is good for you if it supports oxid
 - [[randle-cycle|Randle Cycle]] - The glucose-fat substrate competition PUFA locks in
 - [[anti-stress-diet|Anti-Stress Diet]] - The protocol that puts this ranking into practice
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …question. Full picture: [[butter]] + [[coconut-oil]] + [[ghee]] + [[tallow]] + [[fats-ranked]] + [[seed-oils]] + [[pufa]].  ### How much……
+- [[glossary|glossary]] — …os-protocol]], [[peatmaxxing-cut]], [[temperature-tracking]], [[carbs-ranked]], [[fats-ranked]], [[proteins-ranked]],……
+- [[README|protocols/README]] — …o be read alongside their matching condition page. The four ranked-foods pages ([[fats-ranked]], [[carbs-ranked]], [[proteins-ranked]],……
+- [[vegetables-ranked|protocols/vegetables-ranked]] — …into the body - [[anti-stress-diet]] — The protocol this ranking fits inside - [[fats-ranked]] — The companion ranking for dietary fats -……
+- [[personas|sequences/personas]] — …e [[Sequence 3]] in this file. - For the dietary foundation: [[carbs-ranked]] + [[fats-ranked]] + [[proteins-ranked]] — the food triage. ……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 This article synthesizes the individual fat entity articles in this vault rather than re-citing their underlying newsletter and interview sources. For primary Peat sources on any given fat, see the Sources section of the corresponding entity page:

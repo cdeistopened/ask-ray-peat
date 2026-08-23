@@ -38,14 +38,14 @@ This is one reason Peat's dietary advice, as summarized in a [[2011-05-21-ask-th
 
 ## Where Bananas Sit in the Fruit Hierarchy
 
-Peat's fruit recommendations followed a clear hierarchy. At the top were juicy, ripe tropical and citrus fruits -- [[orange juice]], mangoes, papayas -- foods that deliver their energy as simple sugars (roughly equal parts [[fructose]] and [[glucose]]) with generous [[potassium]] and [[magnesium]]. These fruits require no cooking, carry minimal starch, and support rather than oppose the metabolic direction Peat advocated.
+Peat's fruit recommendations followed a clear hierarchy. At the top were juicy, ripe tropical and citrus fruits -- [[orange-juice]], mangoes, papayas -- foods that deliver their energy as simple sugars (roughly equal parts [[fructose]] and [[glucose]]) with generous [[potassium]] and [[magnesium]]. These fruits require no cooking, carry minimal starch, and support rather than oppose the metabolic direction Peat advocated.
 
 Bananas fall below this tier. Their high potassium content -- the feature most commonly cited in their favor -- is not a particular advantage in Peat's mineral framework. He emphasized [[sodium]] and [[calcium]] as the minerals most people are deficient in, and warned that excessive potassium relative to sodium could actually suppress cellular energy production. The banana's potassium-to-sodium ratio, while impressive by conventional standards, is precisely the kind of imbalance Peat cautioned against.
 
 > "Bananas and jack-fruit are strong allergens, possibly because of their cultivation methods. Mangos, apples, and pears are allergenic to some people. Poorly ripened fruits of all sorts should be avoided."
 > -- Ray Peat, email correspondence on fruit selection
 
-The practical message is not absolute prohibition but conditional acceptance with significant restrictions: the banana must be fully ripe (dark spots, soft flesh, strong sweet aroma), and even then it remains a second-tier choice compared to juicier, less starchy, less serotonin-rich fruits. Plantains and green bananas can be redeemed through thorough cooking -- fried in [[butter]] or [[coconut oil]], the heat gelatinizes the starch granules and the [[saturated fat]] slows intestinal transit to allow complete digestion. But for someone choosing between a banana and a ripe mango, Peat's answer was never in doubt.
+The practical message is not absolute prohibition but conditional acceptance with significant restrictions: the banana must be fully ripe (dark spots, soft flesh, strong sweet aroma), and even then it remains a second-tier choice compared to juicier, less starchy, less serotonin-rich fruits. Plantains and green bananas can be redeemed through thorough cooking -- fried in [[butter]] or [[coconut-oil]], the heat gelatinizes the starch granules and the [[saturated-fat]] slows intestinal transit to allow complete digestion. But for someone choosing between a banana and a ripe mango, Peat's answer was never in doubt.
 
 ## See Also
 
@@ -57,6 +57,16 @@ The practical message is not absolute prohibition but conditional acceptance wit
 - [[sugar]] -- What banana starch converts to during ripening
 - [[potatoes]] -- Another starchy food with similar cooking requirements
 - [[butter]] -- The preferred fat for cooking plantains and pairing with starchy foods
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …ugar; potassium-rich; not a top-tier fruit due to starch and serotonin content. [[banana]] (1,354w)  **Beans** — high in PUFA, phytate, and……
+- [[fruit|substances/foods/fruit]] — …lon]], [[mango]], [[papaya]], [[grapes]], [[cherries]], [[honey]], [[berries]], [[banana]], [[apple]], [[dates]], [[grapefruit]], and……
+- [[mango|substances/foods/mango]] — …warning for mango appeared in the same email correspondence where he identified [[banana|bananas]] and jackfruit as "strong allergens,……
+- [[papaya|substances/foods/papaya]] — …gave to [[orange-juice|orange juice]] or the cautionary treatment he applied to [[banana|bananas]], but it appeared repeatedly in his……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

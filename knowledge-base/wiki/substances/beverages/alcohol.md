@@ -40,9 +40,9 @@ Peat qualified this recommendation: even pure distilled alcohol "can have antiox
 
 The pharmacology of ethanol itself, stripped of the estrogenic cargo of its typical delivery vehicles, reveals a substance with real biological complexity. Ethanol inhibits the oxidation of sugars, fats, and amino acids. As Peat described in his [[ray-peat-articles/sugar-issues|"Sugar Issues"]] article, "ethyl alcohol is a common potentially toxic substance that can have this effect, causing oxidative damage by allowing an excess of electrons to accumulate in the cell, shifting the cells' balance away from the stable oxidized state." The language is precise: alcohol does not directly oxidize tissues. Instead, it pushes cells into a [[reductive-stress|reductive state]] by interfering with the electron transport chain, and this accumulation of reducing equivalents is what produces the downstream damage.
 
-This metabolic shift explains alcohol's relationship to fatty liver disease. In an email exchange on liver pathology, Peat wrote that "alcohol shifts metabolism away from oxidation, and that metabolic shift is responsible for aneurysms as well as fatty liver." The liver, deprived of its normal oxidative capacity, begins accumulating fat instead of burning it. The treatment Peat identified follows directly from the diagnosis: "Aspirin, [[thyroid]], vitamin D, and some of the flavonoids in [[orange juice]] help to restore normal oxidation."
+This metabolic shift explains alcohol's relationship to fatty liver disease. In an email exchange on liver pathology, Peat wrote that "alcohol shifts metabolism away from oxidation, and that metabolic shift is responsible for aneurysms as well as fatty liver." The liver, deprived of its normal oxidative capacity, begins accumulating fat instead of burning it. The treatment Peat identified follows directly from the diagnosis: "Aspirin, [[thyroid]], vitamin D, and some of the flavonoids in [[orange-juice]] help to restore normal oxidation."
 
-The interaction between alcohol and dietary [[PUFA|polyunsaturated fats]] is especially dangerous. "If a person eats polyunsaturated fats, alcohol is more likely to cause oxidative reactions between iron and the fats," Peat warned. The combination creates a synergistic assault: alcohol damages [[mitochondria|mitochondrial]] respiration while PUFA provides abundant substrate for [[lipid peroxidation]]. Conversely, animals raised on diets free of polyunsaturated fats proved remarkably resistant to alcohol's worst effects. In his [[ray-peat-articles/fats-and-degeneration|"Fats and Degeneration"]] article, Peat described PUFA-free animals as "very hard to kill by trauma and a wide variety of toxins," noting specifically that "they weren't susceptible to various fibrotic conditions, including alcoholic liver cirrhosis." The implication is stark: a significant portion of what we attribute to alcohol toxicity may actually be PUFA toxicity, amplified by alcohol's metabolic disruption.
+The interaction between alcohol and dietary [[PUFA|polyunsaturated fats]] is especially dangerous. "If a person eats polyunsaturated fats, alcohol is more likely to cause oxidative reactions between iron and the fats," Peat warned. The combination creates a synergistic assault: alcohol damages [[mitochondria|mitochondrial]] respiration while PUFA provides abundant substrate for [[lipid-peroxidation]]. Conversely, animals raised on diets free of polyunsaturated fats proved remarkably resistant to alcohol's worst effects. In his [[ray-peat-articles/fats-and-degeneration|"Fats and Degeneration"]] article, Peat described PUFA-free animals as "very hard to kill by trauma and a wide variety of toxins," noting specifically that "they weren't susceptible to various fibrotic conditions, including alcoholic liver cirrhosis." The implication is stark: a significant portion of what we attribute to alcohol toxicity may actually be PUFA toxicity, amplified by alcohol's metabolic disruption.
 
 ## Fructose as Protection
 
@@ -70,7 +70,7 @@ The "better ways" Peat identified were hormonal, and the case studies he reporte
 
 The first involved a man who had struggled with alcoholism for thirteen years while unhappy in his work. Peat suspected a deficiency in [[pregnenolone]], the master precursor hormone from which [[progesterone]], [[DHEA]], cortisol, and the sex hormones are all synthesized. "A few minutes after he took 100 mg of pregnenolone, his depression and anxiety disappeared," Peat reported. "Later, he said 'that's the feeling I've been trying to get from alcohol, but it never worked.' Pregnenolone, more powerfully than alcohol, lowers cortisol while stabilizing other systems." The man had been self-medicating an endocrine deficiency with ethanol for over a decade. The actual substance he needed cost a few dollars and took effect in minutes.
 
-The second case was more dramatic. A musician who had used heroin and alcohol for forty years, and had been continuously drunk for six weeks, came to Peat asking to sober up for an important job. He had serious cirrhosis of the liver. Peat gave him approximately 100 mg of [[progesterone]] dissolved in [[vitamin E]] at bedtime, along with [[triiodothyronine]] (T3, the active form of [[thyroid]] hormone), reasoning that the musician's damaged liver was probably producing very little of it. The next morning, the man "was smiling and very happy looking. He said he had never had this experience before, of waking up without a hangover after heavy drinking."
+The second case was more dramatic. A musician who had used heroin and alcohol for forty years, and had been continuously drunk for six weeks, came to Peat asking to sober up for an important job. He had serious cirrhosis of the liver. Peat gave him approximately 100 mg of [[progesterone]] dissolved in [[vitamin-e]] at bedtime, along with [[triiodothyronine]] (T3, the active form of [[thyroid]] hormone), reasoning that the musician's damaged liver was probably producing very little of it. The next morning, the man "was smiling and very happy looking. He said he had never had this experience before, of waking up without a hangover after heavy drinking."
 
 The musician stayed sober, completed his performances, and continued taking progesterone over the following months, consuming roughly 30 grams in vitamin E over several months along with 50 micrograms of Cytomel (T3) morning and night. His doctors gave him magnesium injections. The outcome was remarkable: "His doctors noticed that his liver was getting smaller, and about a year and a half later they said it was normal, without cirrhosis." A liver destroyed by forty years of alcoholism regenerated under the influence of progesterone, thyroid hormone, and magnesium. Peat noted that "since then other people have noticed similar effects on inflamed and enlarged livers, when taking progesterone with vitamin E and thyroid."
 
@@ -124,6 +124,18 @@ For those struggling with alcohol dependence, Peat's case studies suggest that p
 - [[endotoxin]] - Absorbed through alcohol-damaged intestinal lining
 - [[coffee]] - Peat's preferred stimulant beverage
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[fatty-liver|conditions/fatty-liver]] — …alcohol is more likely to cause oxidative reactions between iron and the fats" ([[alcohol]]).  **"Liver cleanse" supplement stacks.** Milk……
+- [[glossary|glossary]] — …otoxin and serotonin, but ethanol's NADH load and acetaldehyde damage dominate. [[alcohol]] (3,628w)  **Aldosterone** — salt-retaining……
+- [[beverages-ranked|protocols/beverages-ranked]] — …ne and resveratrol | Resveratrol is a stilbene structurally similar to DES. See [[alcohol]]. | | 17 | Aged whiskey, bourbon, dark rum |……
+- [[pregnancy-nutrition|protocols/pregnancy-nutrition]] — …ht occasional drinking does not produce measurable harm. Peat's position in the [[alcohol|email exchange]]: "small amounts of alcohol can……
+- [[wine|substances/beverages/wine]] — …, and resveratrol  ## See Also  - [[beer]] - Even more estrogenic due to hops - [[alcohol]] - The general category - [[estrogen]] - The……
+- [[README|substances/README]] — …ated as a glycine-deficiency problem. 3 entries. - **beverages/** — [[coffee]], [[alcohol]], [[wine]], [[mexican-coke]]. 4 entries.  ## Top……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 ### Newsletters
@@ -160,9 +172,9 @@ For those struggling with alcohol dependence, Peat's case studies suggest that p
 - [[phytoestrogens]]
 - [[auto-brewery syndrome]]
 - [[triiodothyronine]]
-- [[vitamin E]]
+- [[vitamin-e]]
 - [[magnesium]]
 - [[sodium thiosulfate]]
 - [[activated charcoal]]
 - [[iron]]
-- [[lipid peroxidation]]
+- [[lipid-peroxidation]]

@@ -56,6 +56,17 @@ The argument that traditional cultures thrived on beans ignores the context: tho
 - [[protein]] -- Better sourced from eggs, milk, cheese, shellfish, and gelatin
 - [[fruit]] -- The carbohydrate source that avoids all bean-related problems
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …s a marketing artifact, not a metabolic recommendation. Full picture: [[soy]] + [[beans]] + [[endotoxin]].  ### Should I avoid gluten and……
+- [[glossary|glossary]] — …PUFA, phytate, and endotoxin-promoting fiber; not a recommended protein source. [[beans]] (1,116w)  **Beef** — solid mainstream protein but……
+- [[vegetables-ranked|protocols/vegetables-ranked]] — …tins, indigestible oligosaccharides that feed endotoxin-producing bacteria. See [[beans]]. | | **F** | Raw goitrogens as daily staples |……
+- [[starch|substances/foods/starch]] — …-rich germ and phytate - [[oats]] - The oat bran fad Peat directly criticized - [[beans]] - The resistant starch Peat placed below potato……
+- [[README|substances/README]] — …latin]], [[eggs]]) to actively discouraged ([[whole-wheat]], [[soy]], [[nuts]], [[beans]], [[kale]], [[spinach]]). 50 entries. -……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food|Food]] (KMUD, 2016)

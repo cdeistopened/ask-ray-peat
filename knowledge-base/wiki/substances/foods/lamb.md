@@ -11,13 +11,13 @@ status: complete
 
 # Lamb
 
-Lamb appears alongside [[beef]] as one of Ray Peat's two consistently recommended meats—a pairing so frequent in his interviews and writings that the phrase "beef and lamb" functions almost as a single dietary unit. The reason is shared ruminant biology: like cattle, sheep possess a rumen that enzymatically converts dietary [[PUFA|polyunsaturated fats]] into [[saturated fat]], producing meat and fat that support rather than suppress [[metabolism]]. But lamb carries its own advantages within this category. Sheep are smaller animals that reach market weight on pasture more easily than cattle, and lamb fat may contain the lowest PUFA concentration of any commonly available meat.
+Lamb appears alongside [[beef]] as one of Ray Peat's two consistently recommended meats—a pairing so frequent in his interviews and writings that the phrase "beef and lamb" functions almost as a single dietary unit. The reason is shared ruminant biology: like cattle, sheep possess a rumen that enzymatically converts dietary [[PUFA|polyunsaturated fats]] into [[saturated-fat]], producing meat and fat that support rather than suppress [[metabolism]]. But lamb carries its own advantages within this category. Sheep are smaller animals that reach market weight on pasture more easily than cattle, and lamb fat may contain the lowest PUFA concentration of any commonly available meat.
 
 ## Rumen Detoxification
 
 The mechanism that makes lamb safe is the same one that protects beef. As Peat explained in a [[2008-09-18-eluv-eluv-good-fats|2008 discussion of dietary fats]], "Beef and lamb evolved to eat vegetable material. They evolved a stomach which specifically destroys polyunsaturated fat. They have enzymes which use Vitamin E to destroy about 98% of the vegetable oil in their food, turning it into saturated fat."
 
-That enzymatic conversion—driven by [[vitamin E]] and the microbial ecosystem of the rumen—transforms [[linoleic acid]] and other polyunsaturated fatty acids into saturated and trans-fatty acids before they ever reach the animal's tissues. The result is fat that is thermally stable, metabolically supportive, and free of the [[thyroid]]-suppressing, [[inflammation]]-promoting effects that characterize the fats found in monogastric animals like chickens and pigs.
+That enzymatic conversion—driven by [[vitamin-e]] and the microbial ecosystem of the rumen—transforms [[linoleic acid]] and other polyunsaturated fatty acids into saturated and trans-fatty acids before they ever reach the animal's tissues. The result is fat that is thermally stable, metabolically supportive, and free of the [[thyroid]]-suppressing, [[inflammation]]-promoting effects that characterize the fats found in monogastric animals like chickens and pigs.
 
 Peat drew this contrast explicitly when discussing dietary strategy for [[radiation]] protection in a [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation|2010 KMUD episode]]: "Avoid pork and non-ruminants because those reflect whatever they ate and are usually highly unsaturated and anti-thyroid. Beef and lamb are saturated." The directness of the recommendation reflects its physiological basis—there is no ambiguity about the rumen's effect on fatty acid composition.
 
@@ -25,7 +25,7 @@ Peat drew this contrast explicitly when discussing dietary strategy for [[radiat
 
 Among ruminant meats, lamb fat may represent the optimal fatty acid profile. Sheep are generally raised on pasture for more of their lives than cattle, particularly in traditional sheep-rearing regions. The combination of rumen biology and grass-dominant feeding means lamb fat tends to be highly saturated with minimal residual PUFA, elevated conjugated linoleic acid (CLA), and a favorable ratio of stearic acid—the long-chain saturated fat that Peat regarded as particularly beneficial.
 
-Lamb tallow, rendered from the fat trimmings, is an excellent cooking fat. Like beef tallow and [[coconut oil]], its saturated composition makes it resistant to the [[oxidative stress|lipid peroxidation]] that occurs when polyunsaturated oils are heated. In traditional cuisines where lamb is the primary meat—across the Middle East, Central Asia, North Africa, and parts of the Mediterranean—lamb fat has served as the default cooking medium for centuries.
+Lamb tallow, rendered from the fat trimmings, is an excellent cooking fat. Like beef tallow and [[coconut-oil]], its saturated composition makes it resistant to the [[oxidative stress|lipid peroxidation]] that occurs when polyunsaturated oils are heated. In traditional cuisines where lamb is the primary meat—across the Middle East, Central Asia, North Africa, and parts of the Mediterranean—lamb fat has served as the default cooking medium for centuries.
 
 ## Traditional Dietary Context
 
@@ -43,7 +43,7 @@ The age of the animal at slaughter affects both flavor and composition. Spring l
 
 ## Balancing Lamb in the Diet
 
-Like all [[meat]], lamb carries the general caveats of high [[phosphate]] relative to [[calcium]] and an amino acid profile that benefits from balancing with [[gelatin]]. Peat's standard recommendations apply: pair meat with [[cheese]] or [[milk]] to offset the phosphate burden, eat [[fruit]] alongside protein to prevent [[cortisol]] surges during digestion, and include gelatin or [[bone broth]] to moderate the [[tryptophan]], [[cysteine]], and [[methionine]] content.
+Like all [[meat]], lamb carries the general caveats of high [[phosphate]] relative to [[calcium]] and an amino acid profile that benefits from balancing with [[gelatin]]. Peat's standard recommendations apply: pair meat with [[cheese]] or [[milk]] to offset the phosphate burden, eat [[fruit]] alongside protein to prevent [[cortisol]] surges during digestion, and include gelatin or [[bone-broth]] to moderate the [[tryptophan]], [[cysteine]], and [[methionine]] content.
 
 Within these constraints, lamb is one of the most straightforwardly beneficial foods in Peat's dietary system. Its ruminant biology ensures safe fat, its traditional culinary heritage provides tested preparation methods, and its nutritional profile—complete protein, saturated fat, CLA, and fat-soluble vitamins—supports the high-[[energy]] [[oxidative metabolism]] that Peat identified as the foundation of health.
 
@@ -52,11 +52,21 @@ Within these constraints, lamb is one of the most straightforwardly beneficial f
 - [[beef]] — The other recommended ruminant meat
 - [[meat]] — General considerations for muscle meat consumption
 - [[butter]] — Dairy fat produced by the same ruminant biology
-- [[saturated fat]] — The protective fats lamb provides
+- [[saturated-fat]] — The protective fats lamb provides
 - [[PUFA]] — The harmful fats the rumen destroys
 - [[gelatin]] — Balances lamb's amino acid profile
-- [[coconut oil]] — Complementary saturated cooking fat
+- [[coconut-oil]] — Complementary saturated cooking fat
 - [[cheese]] — Calcium source to offset meat's phosphate
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …arned about its higher PUFA fraction from modern feed. Full picture: [[beef]] + [[lamb]] + [[liver]] + [[gelatin]] + [[proteins-ranked]]. ……
+- [[glossary|glossary]] — …** — moderate-PUFA red meat; better than chicken or pork, not as clean as beef. [[lamb]] (957w)  **Lard** — increasingly PUFA-loaded by……
+- [[protein|substances/amino-acids/protein]] — …ion - [[shellfish]] - Whole-animal protein with sea-mineral matrix - [[beef]] / [[lamb]] - Acceptable muscle meats with the gelatin rule -……
+- [[beef|substances/foods/beef]] — …whatever they ate and are usually highly unsaturated and anti-thyroid. Beef and [[lamb]] are saturated." The metabolic implications are……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

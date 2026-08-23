@@ -1,224 +1,306 @@
 ---
 title: "Hypothyroid Recovery"
-category: "protocols"
-tags:
-  - ray-peat
-  - protocols
-  - therapeutic
-created: 2026-04-09
-status: complete
+tldr: "The five-pillar lifestyle and nutrition layer that makes thyroid recovery actually work — pro-metabolic diet, micronutrient stack, warmth and circadian rhythm, stress reduction, and the medication context. Thyroid medication is necessary but not sufficient; everything else on this page is what allows the medication to do its job."
+category: protocol
+tags: [thyroid, hypothyroidism, recovery, diet, lifestyle, micronutrients, tracking, ray-peat]
+sources: ["[[hypothyroidism]]", "[[thyroid-dosing]]", "[[metabolic-rate]]", "[[core-diet-protocol]]", "[[anti-stress-diet]]", "[[broda-barnes]]", "[[ray-peat]]", "[[tsh-temperature-pulse-rate-and-other-indicators-in-hypothyroidism]]", "[[thyroid-misconceptions]]", "[[2008-10-31-other-hope-for-health-hope-for-health-thyroid]]"]
+explored: false
+confidence: high
 ---
 
 # Hypothyroid Recovery
 
-If your morning oral temperature is under 98.0 degrees Fahrenheit or your resting pulse is under 75 beats per minute, you are hypothyroid regardless of what your blood tests say. That is the thesis of this protocol, and it is also the thesis of the pre-1945 medical literature that Ray Peat spent five decades defending against the blood-test scandal documented in [[tsh]]. The thermometer and the second hand on a watch measure metabolism directly. The TSH assay measures a pituitary opinion calibrated to an eightfold "normal range" that was engineered to match a 5% prevalence figure no honest physician from the 1930s would have recognized. If the thermometer says 97.2 at 3 PM and the lab printout says euthyroid, the thermometer is right.
+Hypothyroid recovery is multi-tiered. The thyroid tablet is the most conspicuous part of the protocol and the part that gets the most attention from physicians, patients, and online forums, but in the framework Ray Peat documented across fifty years of correspondence, the medication is necessary but not sufficient. A patient who swallows desiccated thyroid every morning on top of a diet built around seed oils, skipped meals, raw kale smoothies, ten thousand steps of compensatory cardio, a cold bedroom, and chronic vigilant cortisol will improve on paper and stall in life. The lab values move; the temperature does not; the hair does not grow back; the libido does not return; the cold hands stay cold. Then the dose gets raised. Then it stalls again. The diagnostic conclusion is escalation. The actual problem is that the medication is being asked to do work the rest of the patient's life is undoing in real time.
 
-[[hypothyroidism]] is the central condition in Peat's framework. Nearly every other problem he discussed across fifty years of writing, from [[cancer]] and [[heart-disease|heart disease]] to depression, infertility, hair loss, and brain fog, connects back to it. Recovery is therefore not about chasing a TSH number or layering one supplement on top of another. It is about restoring the conditions under which cells can oxidize glucose completely to carbon dioxide and water, which is what thyroid hormone enables them to do.
+This protocol documents the other four pillars. Diet, micronutrient adequacy, warmth and circadian rhythm, and stress reduction are what allow whatever thyroid the gland still makes (and whatever supplemental thyroid is being added) to actually drive cells to oxidize glucose completely. They are the pillars that make the medication work. Many patients who execute them carefully discover that the medication dose required falls over time, sometimes to zero. Others remain on a stable maintenance dose for life and feel well there. Both are recoveries. The marker that recovery is happening is not the TSH; it is the morning temperature, the resting pulse, the warmth of the hands, the depth of sleep, the density of hair, the return of dreams, and the steadiness of mood — the constellation Broda Barnes catalogued before the blood tests existed and the constellation Peat defended against fifty years of pharmaceutical revisionism.
 
-The protocol that follows is staged deliberately. Food comes before supplements. Measurement comes before medication. Most people who execute Stages 1 through 3 properly never need Stage 4, because the diet alone does more than most endocrinologists think possible. [[broda-barnes|Broda Barnes]] watched this play out across thousands of patients in Fort Collins. Peat watched it across a correspondence that lasted until the end of his life. The order matters because getting it wrong produces the clinical absurdity of a patient whose TSH looks beautiful on paper while their temperature is 96.8 and their hands are cold.
+For the medication layer itself — what to take, how to titrate, dose patterns, cortisol pre-conditioning, when to escalate, when to back off — see [[thyroid-dosing]]. For the underlying biology of the gland, the hormone, and the conversion pathway, see [[thyroid]], [[hypothyroidism]], and [[metabolic-rate]]. For the diagnostic case against TSH-driven medicine, see [[tsh]]. This page covers everything else, and "everything else" is most of what actually determines whether recovery happens.
 
-The four stages:
+## The Five-Pillar Framework
 
-1. Diet baseline, weeks 1 through 3
-2. Temperature and pulse tracking, starting day 1 and continuing throughout
-3. Targeted cofactors, weeks 3 through 6
-4. Thyroid glandular, only after 6 weeks if still stuck
+Recovery rests on five pillars. Removing any of them weakens the structure; removing two collapses it. The order is partly sequential (you start eating before you start supplementing) and partly parallel (warmth and stress reduction begin on day one alongside the food).
 
-This is a therapeutic trial, which is the diagnostic method Peat endorsed as the only one that survived the abandonment of the pre-war clinical standard. If your symptoms improve as your temperature, pulse, and food intake normalize, the diagnosis is confirmed and the treatment is already working.
+1. **Thyroid medication, when needed.** Desiccated natural thyroid (Armour, Cynoplus, NP Thyroid) or low-dose T3 (Cytomel, Cynomel), dosed in microgram portions with food, titrated against waking and afternoon temperature and pulse rather than against TSH. Many patients never need this pillar; many require it for a season; some require it for life. The detailed dose decisions and titration loop live in [[thyroid-dosing]] and are not duplicated here.
+2. **Pro-metabolic diet.** Whole milk, orange juice, ripe fruit, gelatin, eggs, weekly liver, white rice and potatoes with butter, coconut oil for cooking, salt to appetite, frequent meals, a bedtime snack. PUFA eliminated. Raw goitrogens cooked or removed. Soy and flax avoided. This is the [[core-diet-protocol]] and [[anti-stress-diet]] expressed as a thyroid-specific template below.
+3. **Micronutrient adequacy.** Selenium, zinc, magnesium, vitamin K2, vitamin E, vitamin A, B-complex, calcium, and — with careful low-dose handling — iodine. The minerals and fat-soluble vitamins are what the thyroid gland uses to synthesize hormone, what the liver uses to convert T4 to T3, and what the receptors use to respond. Deficiency in any one produces a clinical picture indistinguishable from primary hypothyroidism.
+4. **Warmth and circadian rhythm.** Morning sun, a warm bedroom, a warm bath in the evening, a bedtime snack that holds blood sugar through the night, minimized evening blue light, and a wake-up that lets the body warm into the day rather than blasting it with adrenaline and cold. Hypothyroidism is, mechanically, a heat-deficiency syndrome. The environment has to stop competing with the medication.
+5. **Stress reduction.** Walking instead of running, bag-breathing for elevated lactate, sleep at seven to nine hours, no cold plunges, no fasting, no skipped meals, no over-exercise. The stress system runs on cortisol and adrenaline; these hormones suppress thyroid at the gland, the conversion step, and the receptor. A patient who is still grinding through a high-cortisol life will not recover, regardless of which prescription bottle is on the nightstand.
 
-## Stage 1: Diet Baseline (Weeks 1 Through 3)
+The remainder of this protocol details Pillars 2 through 5, plus the tracking template that detects whether the pillars are actually working, the expected recovery timeline, the most common stalls, and the conditions where the protocol is insufficient and medical escalation is required.
 
-Do not supplement thyroid before you have been on the [[anti-stress-diet]] for three weeks. This is not a preference. It is a sequencing rule. Most people raise their morning temperature by 0.5 to 1.0 degrees Fahrenheit from food alone if they execute the diet completely, and a person who reaches for a thyroid glandular before they have tried feeding their liver is treating a fuel problem with a hormone.
+## Pillar 2 — Diet Template
 
-The baseline to execute, every day, without exceptions:
+The diet is the central pillar. Peat made this point in dozens of interviews and emails: "The diet has to come first, because exogenous thyroid raises metabolic demand, and a person who has not first fed their liver will crash on the first tablet" ([[2008-10-31-other-hope-for-health-hope-for-health-thyroid|2008 *Hope for Health*]]). The template below is the [[core-diet-protocol]] expressed for the thyroid-recovery use case. The full rationale for each item — why milk, why orange juice, why salt, why no PUFA — lives in [[core-diet-protocol]] and is referenced rather than rebuilt here.
 
-1. **Two quarts of milk per day.** Whole milk, not skim. This single item provides roughly 2,000 mg of calcium, which suppresses parathyroid hormone (itself an antithyroid signal), plus about 65 grams of protein, plus lactose sugar.
-2. **One quart of orange juice per day.** Fresh-squeezed or well-made not-from-concentrate. The fructose and glucose feed the liver directly, the potassium supports the heart, and the small amount of magnesium matters.
-3. **Coconut oil, 1 to 3 tablespoons daily.** Used in cooking or stirred into coffee. The saturated fat dilutes tissue PUFA and contributes directly to thyroid function at the cellular level. See [[coconut oil]].
-4. **Gelatin daily.** A heaping tablespoon dissolved in a warm drink or cooked into broth. Glycine balances the tryptophan and cysteine load from muscle meats and supports the liver.
-5. **Liver, 4 to 6 ounces weekly.** Once or twice a week, no more. See [[liver]] for preparation.
-6. **Eggs, up to 2 per day.** The cholesterol is the precursor to [[progesterone]], [[pregnenolone]], and the steroid hormones thyroid hormone conversion depends on.
-7. **Raw carrot daily.** A medium carrot, grated or eaten whole with a little vinegar and coconut oil. This binds endotoxin in the gut and helps clear excess estrogen, which is the hormonal antagonist of thyroid at every level.
-8. **Salt to appetite.** Iodized salt, used liberally. Salt restriction raises aldosterone and adrenaline, both of which suppress thyroid function.
-9. **Eliminate all PUFA.** No seed oils. No fish oil. No nuts except for sparing use of Brazil nuts and macadamias. No margarine. No salad dressings made with soybean, corn, canola, sunflower, safflower, or grapeseed oil. This is the single most important food rule in the entire Peat framework. See [[polyunsaturated fats]] and [[seed oils]].
-10. **Never fast. Never skip meals.** [[intermittent-fasting|Intermittent fasting]] depletes liver glycogen within 12 to 24 hours and shuts down T4-to-T3 conversion as a survival response. It is the opposite of what you are trying to do.
-11. **Bedtime snack is non-negotiable.** A glass of milk, a piece of fruit, a spoonful of honey, a small bowl of ice cream. The overnight adrenaline-cortisol surge that wakes hypothyroid people at 2 or 3 AM is directly driven by falling blood sugar. Feed the liver before bed and the surge attenuates.
+### Daily baseline
 
-See [[anti-stress-diet]] for the full version of this protocol, including calorie targets, meal structure, and the rationale for each item. Stage 1 is not complicated but it is relentless. Three weeks of total compliance beats three months of partial compliance every time.
+1. **Two quarts of whole milk per day.** Roughly 2,000 mg of calcium, 65 grams of protein, 100 grams of lactose, and the fat-soluble vitamins that ride along with the cream. Calcium suppresses parathyroid hormone, which is itself antithyroid. Lactose feeds the liver. Whole milk, not skim — the saturated fat is part of the medicine. See [[milk]] for the full account.
+2. **One quart of orange juice per day.** Fresh-squeezed or well-made not-from-concentrate. Fructose and glucose feed the liver; potassium supports the heart and steadies the nerves; the small amount of magnesium matters. Hypothyroid people are often potassium-depleted from chronic adrenaline drive, and juice corrects that more reliably than tablets. See [[orange-juice]].
+3. **Ripe fruit through the day.** Two to four pieces of well-ripened, sweet, in-season fruit. Mangoes, peaches, melons, grapes, dates, papaya. Underripe fruit, raw greens, and high-starch tropical roots without preparation are not equivalent. See [[fruit]] for the ripeness rule.
+4. **One to three tablespoons of coconut oil daily.** In coffee, in cooking, on toast, or eaten by the spoonful with honey. The saturated fat displaces tissue PUFA over months, supports thyroid function at the cellular membrane level, and helps with body temperature within hours of a dose. See [[coconut-oil]].
+5. **One heaping tablespoon of gelatin daily.** Dissolved in a warm drink, stirred into yogurt, or cooked into broth. Glycine balances the cysteine and tryptophan load of muscle meats, supports liver glucuronidation (which clears excess estrogen), and softens the inflammatory edge of a high-protein day. See [[gelatin]].
+6. **Two eggs daily.** The cholesterol is the precursor to [[progesterone]], pregnenolone, and the steroid hormones whose synthesis depends on adequate thyroid function. The choline supports liver function. See [[eggs]].
+7. **Four to six ounces of liver per week.** Once or twice weekly, no more. The single most concentrated source of preformed retinol (vitamin A), copper, B12, folate, and bioavailable iron in the food supply. See [[liver]].
+8. **White rice or potatoes with butter at every dinner.** A starch that feeds the liver overnight without the irritants of whole grains. See [[potatoes]] and [[white-rice]] in the foods catalogue.
+9. **Iodized salt to appetite.** Liberal, not restricted. Low-salt diets raise aldosterone and adrenaline, both of which antagonize thyroid. A pinch of salt added to orange juice can be a quick recovery tactic during an adrenaline spike.
+10. **A bedtime snack, every night.** A glass of milk with a teaspoon of honey, a small dish of ice cream, cheese and fruit, or a slice of toast with butter. The 2 to 3 AM cortisol surge that wakes hypothyroid patients is driven by falling blood sugar; the bedtime snack flattens it. See [[eat-before-bed]].
 
-## Stage 2: Temperature and Pulse Tracking (Weeks 1 Through 3, In Parallel)
+### What to avoid
 
-Start tracking on day 1. Do not wait. The data you collect during Stage 1 is the only way to know whether diet alone is enough or whether you need to proceed to the cofactor stage.
+1. **All industrial seed oils.** Soybean, corn, canola, sunflower, safflower, cottonseed, grapeseed, rice bran, and the "vegetable oil" of unspecified provenance that dominates restaurant cooking. Also fish oil — supplementing PUFA in pill form is no improvement on consuming it in a salad dressing. See [[seed-oils]] and [[pufa]].
+2. **Raw cruciferous and goitrogenic vegetables.** Raw cabbage, raw kale, raw broccoli, raw cauliflower, raw mustard greens, raw collards, raw bok choy. Cooking deactivates most of the goitrogenic compounds. Eat them cooked or eat something else. Millet and cassava also goitrogenic and best avoided.
+3. **Soy in any form.** Soy milk, edamame, tempeh, tofu, soy protein isolate, soy lecithin in processed foods. Antithyroid across every preparation, every fermentation status, every dose.
+4. **Flax.** Both the seed and the oil. High in antithyroid lignans on top of being PUFA-loaded.
+5. **Fasting or skipped meals.** Twelve hours without food depletes liver glycogen and shuts down T4-to-T3 conversion as a survival response ([[intermittent-fasting]]). Eat every three to four waking hours. The bedtime snack closes the longest window.
+6. **Low-carbohydrate diets.** Keto, carnivore, paleo-without-fruit, Atkins. All of them suppress thyroid conversion within days and produce the "I feel fine but I am cold all the time" pattern that is pathognomonic for diet-induced hypothyroidism.
 
-Take three readings per day:
+For the full meal-by-meal scheduling, calorie targets, and meal-template examples, see [[core-diet-protocol]] and [[anti-stress-diet]]. The point of the template above is that it tells you what to eat without asking you to re-derive the rationale every morning.
 
-1. **Morning on waking.** Before drinking water, eating, speaking more than necessary, or getting out of bed. Oral thermometer under the tongue until it beeps. Pulse at the radial artery for 60 seconds.
-2. **30 to 60 minutes after breakfast.** Same technique, same position.
-3. **Afternoon, between 3 and 4 PM.** This is the daily peak of thyroid rhythm and the most reliable single reading.
+## Pillar 3 — Micronutrient Stack
 
-Record everything in a spreadsheet or paper notebook. Date, time, temperature, pulse, notes on sleep, energy, bowel movements, menstrual phase if applicable, and anything unusual. See [[temperature-tracking]] for the full measurement protocol, the confounders that can ruin a reading, and the interpretation matrix for the patterns you will see.
+The food template above covers most of what the thyroid system needs in food form. The supplemental stack is a backstop, not a replacement, and it is most useful in the early months when stores are depleted, in patients whose diet remains partly compromised, and in cases where a specific deficiency (selenium in the inland US, zinc in vegetarians, magnesium in coffee drinkers) is making the difference between stuck and unstuck.
 
-The target numbers, taken from the Peat canon and from the research brief behind this vault:
+**Selenium, 100 to 200 mcg daily.** The cofactor for the deiodinase enzymes that convert T4 to T3 in the liver. A selenium deficiency produces a clinical picture indistinguishable from primary hypothyroidism: low T3, normal T4, low temperature, low pulse. Soils across the inland US, Europe, and China are selenium-depleted, so food alone is unreliable. Best food sources are shellfish, ocean fish, and Brazil nuts (one or two per day, not a handful — Brazil nuts run highly variable in selenium content and a large dose can exceed the upper limit). Selenium also supports glutathione peroxidase, which is what clears the lipid peroxides that PUFA generates. See [[selenium]] (if catalogued) and [[shellfish]].
 
-- **Morning temperature:** trending upward toward 98.0 degrees Fahrenheit
-- **Post-breakfast temperature:** 0.3 to 0.5 degrees higher than the morning reading
-- **Afternoon temperature:** 98.6 degrees Fahrenheit or slightly above
-- **Resting pulse:** 75 to 85 beats per minute
+**Zinc, 15 to 30 mg daily.** Required for thyroid hormone synthesis inside the gland and for the conversion step in the liver. Oysters are the densest dietary source — six medium oysters supply 30 to 50 mg, several times the daily requirement. Liver, beef, and dairy are reasonable backups. Long-term zinc supplementation should be paired with copper (a 10-to-1 zinc-to-copper ratio is the classic balance), because high-dose zinc depletes copper over months. Liver once weekly supplies the copper.
 
-A resting pulse below 75 is not fitness. Peat cited studies of high school students in which the best grades correlated with an average resting rate of 85, and studies of elderly pacemaker patients whose cognitive function improved when their paced rate was raised from 70 to 85. Athletic bradycardia is hibernation physiology, not health.
+**Magnesium glycinate, 200 to 400 mg daily.** Many hypothyroid patients are magnesium-depleted from chronic adrenaline drive (adrenaline pulls magnesium out of cells) and from coffee consumption (caffeine increases urinary magnesium loss). Symptoms of magnesium deficiency overlap heavily with hypothyroidism: muscle cramps, insomnia, anxiety, twitching eyelids, constipation. Glycinate is the gentlest form; citrate is laxative; oxide is poorly absorbed. Magnesium is also a cofactor for the ATP-using reactions thyroid hormone activates, so deficiency limits how much benefit any thyroid dose can produce.
 
-**Decision rule:** if your morning temperature is still under 97.8 degrees Fahrenheit after two full weeks of perfect dietary compliance, proceed to Stage 3. If it is climbing, stay in Stage 1. The body is doing the work and interrupting it with supplements is counterproductive.
+**B-complex daily.** A standard B-complex with riboflavin (B2), niacinamide (B3), pantothenic acid (B5), pyridoxal-5-phosphate (B6), folate, B12, and biotin. Riboflavin in particular is required for the FAD-dependent steps in thyroid hormone synthesis; niacinamide supports the NAD-dependent steps in oxidative metabolism. The water-soluble B vitamins are cheap, well-tolerated, and have a wide safety margin. Liver weekly plus the B-complex covers most patients.
 
-## Stage 3: Targeted Cofactors (Weeks 3 Through 6)
+**Vitamin K2, 1 to 15 mg of MK-4 daily.** The form Peat preferred. MK-4 supports steroid synthesis (it shows up in the testes and adrenals at significant concentrations), suppresses excess clotting from PUFA-induced inflammation, and directs calcium toward bone and away from arteries. Doses up to 45 mg daily have been used in Japanese osteoporosis trials without toxicity. See [[vitamin-k2]] if catalogued.
 
-Before adding thyroid hormone itself, add the cofactors the thyroid gland and the liver need to produce, transport, and respond to thyroid hormone. Most of these are already covered by the Stage 1 diet, but if you are stuck at low temperatures after three weeks of the anti-stress diet, it is worth auditing each one explicitly.
+**Vitamin E, 100 to 400 IU of mixed tocopherols daily.** Mixed tocopherols, not the synthetic dl-alpha-tocopherol alone. Vitamin E protects PUFA in cell membranes from peroxidation, supports thyroid function, and has documented estrogen-antagonist effects that matter for women whose hypothyroidism is being driven by estrogen excess. See [[vitamin-e]].
 
-1. **Iodine.** From iodized salt and occasional seafood. Peat was cautious about high-dose iodine supplementation. Ordinary dietary iodine is sufficient for almost everyone, and megadose iodine protocols that circulate in the alternative health world can induce Hashimoto's flares by driving the gland harder than it can tolerate. If you are salting your food and eating shrimp or oysters once a week, you are covered. See [[iodine]].
-2. **Vitamin A.** From liver weekly and eggs daily. Thyroid hormone conversion depends on adequate vitamin A, and the conversion of cholesterol to pregnenolone (and then to all the downstream steroid hormones) also requires it. Carotene from vegetables does not count. Hypothyroid people fail to convert carotene to retinol, which is why carotene-loaded palms are a classic Peat diagnostic sign. See [[vitamin-a|vitamin A]].
-3. **Selenium.** From Brazil nuts in moderation (one or two per day, not a handful) or from shellfish. Selenium is the cofactor for the deiodinase enzyme that converts T4 to T3 in the liver. A selenium deficiency produces a clinical picture identical to hypothyroidism even when the gland itself is fine.
-4. **Zinc and copper.** From shellfish weekly and liver weekly. Both are needed for thyroid hormone synthesis inside the gland. Oysters, shrimp, and liver cover the needs of almost everyone.
-5. **Protein at 100 grams per day or more.** From milk (roughly 32 grams per quart), cheese, gelatin, eggs, and modest amounts of meat. Thyroid hormone is built on tyrosine, which is an amino acid. Chronic underfeeding on protein starves the gland of its raw material. See [[anti-stress-diet]] for the full protein breakdown.
-6. **Calcium at 2,000 milligrams per day or more.** From two quarts of milk, which delivers exactly that. Calcium suppresses parathyroid hormone, which is antithyroid at multiple levels, and it also blunts the overnight adrenaline surge that drags so many hypothyroid people out of sleep.
-7. **Carbohydrates at 180 to 350 grams per day.** From milk, juice, fruit, honey, maple syrup, and white rice or potatoes with butter. The thyroid system needs glucose to function. Low-carb diets suppress T4-to-T3 conversion within days, and chronic low-carb produces the "I feel fine but I am cold all the time" pattern that is pathognomonic for diet-induced hypothyroidism.
+**Vitamin A, 5,000 to 20,000 IU of preformed retinol from food and small supplements.** Required at every step of thyroid hormone production, conversion, and steroid synthesis. Liver weekly covers most of the requirement. Carotene from vegetables does not count — hypothyroid people fail to convert carotene to retinol, which is why carotene-loaded palms are a classic Peat diagnostic sign. Egg yolks, dairy fat, and small cod-liver oil doses fill in gaps. Peat warned against megadose vitamin A and against synthetic retinoid drugs. See [[vitamin-a]].
 
-If you have been doing Stage 1 properly, most of these are already in place. The audit is a check: is the liver making it in every week? Are you actually salting food to taste? Is the milk whole and real? Are you eating enough carbohydrate to feed the liver through the afternoon? Three more weeks at this level of detail is often what tips a stuck case into recovery.
+**Iodine — caution.** Ordinary dietary iodine from iodized salt, occasional seafood, and dairy is enough for almost everyone. Megadose iodine protocols (Iodoral, Lugol's solution at 12.5 mg or higher) circulate in alternative health communities and can precipitate Hashimoto's flares by driving the gland harder than it can tolerate. If autoimmune thyroid disease is in the family history, or if antibodies are elevated on a recent panel, keep iodine supplementation to the trace amounts in a multivitamin and skip the megadose Lugol protocols entirely. See [[iodine]] (if catalogued) and [[hashimotos]] (if catalogued).
 
-If after six total weeks of correct diet and cofactor loading your morning temperature is still below 98.0 and your resting pulse is still below 75, proceed to Stage 4.
+The whole stack costs roughly $30 to $60 per month from a competent supplement supplier. It is a small investment compared with what gets spent on thyroid medication appointments, lab draws, and the symptom-management drugs (statins, antidepressants, sleep aids, anti-anxiety prescriptions) that often appear when the underlying hypothyroidism is treated only at the gland.
 
-## Stage 4: Thyroid Glandular (After 6 Weeks If Still Stuck)
+## Pillar 4 — Warmth and Circadian Rhythm
 
-Only at this point should thyroid supplementation be considered. The delay is not a religious position. It is a practical one. A person who adds thyroid hormone on top of a broken diet often feels worse within days, because exogenous thyroid raises metabolic demand without providing the substrate the liver needs to meet it. Food first, hormone second. Always.
+Hypothyroidism is, mechanically, a heat-deficiency state. Cells fail to oxidize glucose completely to carbon dioxide and water, the heat byproduct of that reaction fails to appear, and the body runs cold. Every environmental input that helps the body retain or generate heat reduces the metabolic demand that thyroid hormone is trying to meet. Every input that drains heat out of the body or disrupts the circadian rhythm of cortisol, melatonin, and thyroid release adds to that demand.
 
-Peat's preference ranking for thyroid supplementation, from best to worst:
+**Morning sunlight, fifteen to thirty minutes within the first hour of waking.** A walk outside, breakfast on the porch, sitting near an open east-facing window. Morning red and orange wavelengths suppress nighttime melatonin, set the central circadian clock, support thyroid hormone production through the day, and improve sleep onset the next night. The contrast with hours-later sun exposure matters — the time-locked signal is what entrains the rhythm. See [[morning-sunlight]].
 
-1. **Desiccated natural thyroid** (Armour, Nature-Throid, Thyroid-S, NP Thyroid). Contains both T4 and T3 in roughly a 4:1 ratio, which matches what the healthy human gland secretes. Peat noted in his 1993 "Thyroid: Misconceptions" newsletter that "every batch is biologically standardized, and studies have shown it to be reliably within 1% of the labeled potency. The best known brand of the supposedly chemically precise levothyroxine, however, was for a long time 30% below the labeled potency." The pharmaceutical narrative that Armour is imprecise and Synthroid is reliable is exactly backwards.
-2. **T4 plus T3 combined therapy** (synthetic, prescribed together). Second-best because it provides both hormones but loses the natural ratio and the other trace factors in the desiccated glandular.
-3. **T4 alone** (Synthroid, levothyroxine). The medical default, and the default is wrong for a large fraction of patients. T4 is the inactive storage form. It must be converted to T3 in the liver, and the livers of hypothyroid women are precisely the ones where conversion fails because estrogen impairs it. Peat told the story of a woman on 400 micrograms of thyroxine who went into myxedema coma and recovered within hours of receiving T3. T4-only therapy can make a patient more hypothyroid, not less.
-4. **T3 alone** (Cytomel, liothyronine). Fast-acting and effective, but the half-life is short and the dose has to be spread through the day in small portions with meals. Peat used it clinically and recommended divided doses approximating the body's natural production rate of about 4 micrograms per hour.
+**A warm bath in the evening, 102 to 105°F for twenty minutes.** Raises core temperature, then allows the post-bath cooling that signals the brain to release melatonin. Effective enough to be used as a sleep aid in randomized trials. The Japanese tradition of the evening *ofuro* encodes this without any thyroid framework. A warm shower works less well because the immersion is what allows the temperature elevation.
 
-**Dosing the glandular.** Start very low. A quarter grain (15 mg) of desiccated thyroid at breakfast, or 5 to 10 micrograms of Cytomel taken with food. Wait a full week. Track your temperature and pulse. If the morning reading has not risen and there are no side effects, add another quarter grain at lunch. Continue incrementing by 15 mg per week until the morning temperature reaches 98.0 and the resting pulse reaches 75 to 85. Summer requirements can be as low as a quarter of winter requirements. Most people land somewhere between one and three grains per day at steady state, though Peat saw individuals who needed as little as 15 mg and others who briefly needed 500 mg.
+**A warm bedroom, not a cold one.** The current sleep-hygiene consensus that the bedroom should be cold (60-65°F) was derived from studies of healthy young men with active thyroids and high metabolic rates, for whom a warm room felt overheated. Hypothyroid patients are running cold already, and a cold bedroom forces the body to spend the night generating heat against the room rather than restoring tissues. Set the thermostat to 68-72°F and use a heavier blanket. The marker of correct bedroom temperature is whether you wake warm or cold.
 
-**The rules that prevent disasters:**
+**A bedtime snack to hold blood sugar overnight.** A glass of warm milk with a teaspoon of honey, a small dish of ice cream, a piece of cheese with fruit, a tablespoon of coconut oil stirred into orange juice. Falling blood sugar at 2 to 3 AM triggers the cortisol-adrenaline surge that wakes hypothyroid patients, and the surge converts to a wide-eyed staring-at-the-ceiling pattern that no sleep aid handles cleanly. The food prevents the surge. See [[eat-before-bed]] for the mechanism and the full menu of options.
 
-1. Never start at a high dose. The initial dose is a probe, not a treatment.
-2. Never take thyroid on an empty stomach. Food buffers the absorption and prevents the palpitations and anxiety that come from a sudden T3 spike.
-3. Never take the full daily dose all at once. Divide into two or three portions with meals. Peat's physiological target was roughly 4 micrograms of T3 per hour, which is the body's own secretion rate.
-4. Never ignore new jitteriness, anxiety, or heart pounding after a dose increase. That is the signal that your cortisol reserves are too low to handle the metabolic acceleration. The fix is not more thyroid. The fix is more food: more sugar, more salt, more milk, more frequent meals, and a larger bedtime snack. Then, and only then, reconsider the dose.
+**Minimized evening blue light, two hours before sleep.** Screens, overhead LEDs, fluorescent kitchens, and ring lights for video calls all push blue-spectrum light into the retina at hours when the body is preparing for melatonin release. The opposite signal — incandescent bulbs, candlelight, dim red-spectrum lamps, screen filters set to warm — supports the rhythm. Hypothyroid patients are especially sensitive to evening light disruption because their cortisol curve is already deformed.
 
-**The cortisol caveat.** Thyroid supplementation stresses the adrenals if cortisol reserves are low. A hypothyroid person who has been living on adrenaline and cortisol for years has a fragile stress system, and pushing metabolism up before the diet has rebuilt liver glycogen is a reliable way to trigger a panic-attack-like reaction. See [[cortisol]]. This is why Stages 1 through 3 are mandatory before Stage 4: the food stages rebuild the glycogen reserves that make thyroid supplementation tolerable.
+**A consistent wake time, with light immediately on waking.** Variable wake times within a four-hour window are tolerated by healthy thyroids and not tolerated by recovering ones. Pick a wake time and hold it within thirty minutes seven days a week. Pair it with morning light exposure within the first hour. The recovery is fragile in the early weeks; protect the rhythm.
 
-A line from the research brief is worth holding in mind: "Taking a thyroid supplement is reasonable until the ratio of saturated fats to PUFA is about 2 to 1." Until the tissues clean up, thyroid supplementation is a bridge, not a destination. See [[thyroid]].
+The pattern across these practices is that warmth and circadian alignment reduce the metabolic load the thyroid system has to carry. They are not optional ornaments on the medication; they are the conditions under which the medication does measurable work.
 
-## The PUFA Ceiling
+## Pillar 5 — Stress Reduction
 
-A critical caveat that governs the entire protocol. If you are PUFA-loaded from years of seed oil consumption, thyroid supplementation may not produce the full expected effect because PUFA blocks thyroid at the cellular level. Peat identified at least three distinct sites of interference: the proteolytic enzymes inside the gland that release stored hormone, the transport proteins in the bloodstream, and the active sites on the target cells where T3 should bind to activate respiration.
+Cortisol and adrenaline antagonize thyroid at every level. They suppress TSH release from the pituitary, inhibit the deiodinase enzymes that convert T4 to T3 in the liver, displace thyroid hormone from its receptors, and accelerate hormone breakdown in the cytoplasm. A patient who is grinding through a high-cortisol life will not recover from hypothyroidism, no matter how carefully the medication is dosed. The stress pillar is what removes the headwind that the other pillars are working against.
 
-The half-life of stored PUFA in body fat is approximately four years. This is the origin of Peat's "four-year body" claim: the composition of your tissues at any given moment is a rolling average of your last four years of dietary fat. A person who stops eating vegetable oils today is still carrying the PUFA from yesterday in every membrane of every cell. Supplementation gets easier as the tissues clean up, and the temperature and pulse targets become easier to hit as the cumulative PUFA load drops. See [[polyunsaturated fats]] and [[fish oil]].
+**Walking instead of running.** Long-duration cardio elevates cortisol, depletes glycogen, raises catecholamines, and accelerates thyroid hormone breakdown. Twenty to forty minutes of unhurried walking, preferably outdoors in morning or afternoon light, produces the cardiovascular and mood benefits of exercise without the cortisol penalty. Strength training in short sets with adequate rest is also fine. The exercise pattern to avoid is the one most fitness culture endorses: long runs, HIIT, two-a-days, fasted cardio, training to failure as a regular practice. See [[walking]].
 
-The practical implication is that a person in their twenties or thirties coming off a lifetime of industrial seed oils should expect the first year of recovery to be harder than the second, and the second to be harder than the third. Patience is part of the protocol.
+**Bag-breathing for elevated lactate or panic.** Cupped hands or a paper bag, breathing in and out at normal tidal volume for two to five minutes, raises blood CO2 and shuts down the hyperventilation that drives anxiety, lactate accumulation, and the cold-extremity vasoconstriction characteristic of late-stage hypothyroidism. Useful as an acute tool and as a discipline that retrains chronic over-breathing. See [[bag-breathing]].
 
-## Confounders That Block Recovery
+**Avoid cold plunges.** The Wim Hof and ice-bath culture has popularized cold exposure as a longevity practice. For an already-hypothyroid patient running cold, the cold plunge is a thyroid-depleting stress, not a hormetic one. The brief catecholamine surge feels invigorating; the sustained metabolic cost is a setback. The same applies to cold showers, prolonged outdoor work in inadequate clothing, and the "embrace discomfort" school of self-improvement. Cold tolerance is a *result* of recovery, not a method for producing it. See [[cold-plunge-dont-do-it]].
 
-If you are doing the diet, tracking faithfully, and still not moving, look at this list. Any of these can flatten progress.
+**Sleep at seven to nine hours, with consistent timing.** Sleep deprivation raises cortisol, suppresses thyroid release, impairs glucose tolerance, and dysregulates appetite. The eight-hour target is not a luxury; it is part of the protocol. Patients who sleep five or six hours during recovery should expect slower progress and should not assume they can substitute caffeine for thyroid.
 
-1. **Fasting or intermittent fasting.** Shuts down T4-to-T3 conversion within 24 hours. Stop immediately.
-2. **Chronic under-eating.** Same mechanism as fasting. Calorie restriction signals the body that famine has arrived.
-3. **Low-carbohydrate diets.** Suppresses conversion and depletes liver glycogen. Keto, carnivore, and Atkins are all incompatible with thyroid recovery.
-4. **Raw goitrogens.** Raw cabbage, raw kale, raw broccoli, raw cauliflower, raw mustard greens, raw collards, millet, cassava. Cooking denatures most of the goitrogenic compounds. Eat them cooked or not at all.
-5. **Soy in any form.** Soy milk, soy protein isolate, edamame, tempeh, tofu, soy lecithin. Actively antithyroid across all preparations.
-6. **Fluoride in drinking water.** Competes directly with iodine. Peat said that "a glass of fluoridated water is enough to knock out a day's portion of the active thyroid hormone." Use filtered water or a reverse osmosis system.
-7. **Heavy metal exposure.** Mercury from amalgam fillings and large predatory fish, lead from old plumbing, cadmium from cigarette smoke.
-8. **Chronic stress without recovery.** Sustained cortisol suppresses thyroid function at multiple points in the feedback loop.
-9. **Over-exercise.** Especially long-duration endurance training. Chronic cortisol again, plus accelerated thyroid hormone breakdown.
-10. **Low salt.** Raises aldosterone and adrenaline, both of which antagonize thyroid. Salt your food to taste and do not apologize for it.
-11. **Estrogen dominance.** Estrogen suppresses thyroid at the gland, at the transport level, and at the liver conversion step. See [[xenoestrogens]]. For women, this is often the hidden variable that makes recovery stall.
+**No fasting, no skipped meals.** The fasting-as-medicine movement has produced one of the more durable myths in alternative health. For a hypothyroid patient, fasting depletes liver glycogen within twelve to twenty-four hours, shuts down T4-to-T3 conversion as a survival response, raises cortisol, raises adrenaline, and stalls every other variable the protocol is trying to move. Eat every three to four waking hours. Close the longest window with the bedtime snack.
 
-## The Subclinical Trap
+**Minimize the chronic stressors that can be minimized.** The job that requires emergency vigilance every Tuesday afternoon; the relationship that produces nightly cortisol spikes; the financial situation that makes the bedtime snack feel like a frivolous indulgence; the news consumption pattern that keeps the sympathetic nervous system half-activated through the day. Some of these are not negotiable in the short term. Many of them have margins that can be adjusted. The protocol's tolerance for chronic stress is low, and patients who try to outrun a hostile life with thyroid medication discover the medication cannot keep up.
 
-Your doctor will look at your TSH, see a number between 2.5 and 4.0, and tell you that your thyroid is "normal." Peat's target for TSH was below 1.0, and ideally close to zero. The eightfold normal range that modern endocrinology accepts was calibrated to match the fraudulent 5% prevalence figure that the PBI test produced in the late 1940s, and it has survived every subsequent revision of thyroid testing because revising it honestly would mean acknowledging that a third or more of the population is functionally hypothyroid.
+This is not a sermon about life balance. It is the recognition that the recovery framework has an upper limit on the cortisol load it can tolerate, and that the patient is the one who controls most of that load. The medication and the diet and the supplements work better when the day stops trying to defeat them.
 
-The full history of this scandal, including Peat's claim that "over a period of several years I never saw a person whose TSH was over 2 microunits per milliliter who was comfortably healthy," is documented in [[tsh]]. For the purpose of this protocol, the rule is simple: do not be fooled by a "normal" lab range. If your temperature is low and your pulse is low, you are hypothyroid. The blood test is a distraction.
+## Tracking Template
 
-## Signs Recovery Is Working
+The recovery is a moving target, and the only honest way to know whether the pillars are working is to measure. Peat's measurement set was simple, cheap, and ruthlessly informative. The blood tests fit at the edges; the temperature, pulse, and subjective markers do the heavy lifting.
 
-Progressive markers you can expect to see if the protocol is working. The exact timing varies by person and by starting point, but this is the general order.
+### Daily
 
-- **Week 1:** Warmer hands and feet after meals. The skin feels less like a reptile and more like a mammal again.
-- **Week 2:** Morning temperature rising by 0.3 to 0.5 degrees Fahrenheit. Sleep starting to deepen.
-- **Week 3:** Vivid dreams, morning energy on waking without adrenaline, less need for coffee to function.
-- **Week 4:** Libido returns. Men notice morning erections coming back. Women notice more regular cycles and less PMS.
-- **Week 6:** Resting pulse up by 5 to 10 beats per minute, approaching the 75 to 85 target.
-- **Week 8:** Cold intolerance gone. Hair thickening along the outer eyebrows and at the temples. Skin changes in tone and hydration.
-- **Week 12:** Morning temperature consistently in the 98.0 to 98.6 range. Most of the symptom picture that brought you to this protocol has softened or resolved.
-- **Six months:** Full metabolic stabilization. Less dietary rigidity needed because the liver has rebuilt its glycogen reserves and the cell membranes have started to turn over their PUFA load.
-- **Twelve months and beyond:** PUFA depletion begins to show in additional markers. Cholesterol metabolism normalizes, skin continues to improve, and the background anxiety that many hypothyroid people carry starts to lift for good.
+1. **Morning oral temperature.** Before drinking, eating, getting out of bed, or speaking more than necessary. Under the tongue until the thermometer beeps. Target: 97.8°F or higher, trending toward 98.0°F.
+2. **Morning pulse.** Sixty seconds at the radial artery. Target: 75 to 85 beats per minute. Athletic bradycardia below 60 is not health.
+3. **Mid-afternoon temperature.** Between 2 and 4 PM, the daily peak. Target: 98.6°F or slightly higher.
+4. **Mood, 1 to 5.** A subjective rating taken at the same time each evening. Watch the trend more than the absolute number.
+5. **Sleep quality, 1 to 5.** Subjective. Pair with notes on time-to-sleep, mid-night wakings, and waking energy.
 
-If you are not seeing the week 1 and week 2 markers, the protocol is not being executed cleanly. Audit the diet first. The most common failures are hidden PUFA (restaurant food, "healthy" snacks, chicken and pork from PUFA-fed animals), inadequate sugar, and skipping the bedtime snack.
+Record everything in a spreadsheet or a paper notebook with one row per day. The full measurement protocol, the confounders that can ruin a reading (a recent hot drink, an active head cold, a menstrual phase shift, a thermometer with a dead battery), and the interpretation matrix for the patterns you will see, are in [[temperature-tracking]].
 
-## When to Seek Medical Support
+### Weekly
 
-Honest note, and a necessary one. Some cases need medical supervision and prescription thyroid hormone monitored by a physician. Peat's framework is not a substitute for medical care in severe cases, and it was never presented as one.
+1. **Body weight, fasted, after the bathroom in the morning.** Once a week, not daily. Daily weight readings drive the kind of obsessive monitoring that itself raises cortisol.
+2. **Waist circumference at the navel.** Once a week. More informative than weight for tracking the body composition shift that accompanies recovery.
+3. **A written one-paragraph summary.** What changed this week. What stayed stuck. What needs attention.
 
-Situations where you should work with a physician, not against one:
+### Monthly
 
-1. Hashimoto's thyroiditis with high antibody counts and active gland destruction.
-2. Previous thyroid surgery or radioactive iodine ablation. The gland is gone and exogenous hormone is mandatory.
-3. Congenital hypothyroidism or genetic conversion disorders.
-4. Severe myxedema, pretibial edema, or other signs of advanced hypothyroid decompensation.
-5. Pregnancy or active fertility treatment, where dosing precision matters for the developing child.
-6. Concurrent heart disease, where unsupervised thyroid supplementation can precipitate arrhythmias.
+1. **Labs if available.** A basic panel can include TSH, free T4, free T3, reverse T3, vitamin D, ferritin, a metabolic panel with lipids. Read them in light of the temperature and pulse trend, not against the lab's reference range. TSH below 1.0 is the Peat target; the lab's "normal" goes up to 4.5 and is not informative.
+2. **Photos.** Front, side, back. Hair on the scalp, hair on the outer eyebrows, skin tone. The phone camera at the same time of day under the same light, monthly. The visual trend often shows what the scale and the lab miss.
 
-The food and cofactor protocol supports medical treatment in all of these cases. It does not replace it. A patient on a prescribed thyroid medication who also executes Stages 1 through 3 of this protocol will typically need a lower dose over time, not a higher one, because the liver will finally be in a position to convert whatever hormone is prescribed into its active form. That is progress, not failure, and the dose adjustment should be made with the prescribing physician rather than unilaterally.
+## Recovery Timeline
 
-Peat's repeated observation in his correspondence was that recovery is possible in a wide range of cases, including many that the medical system had written off. But a wide range is not the same as every range. Know which one you are in, and if you are in the subset that needs medical supervision, get it.
+The timeline below is an average across cases Peat documented and an average across what the temperature-and-pulse literature shows. Individuals vary; the order is consistent.
+
+**Week 1 to 2 — Warming and mood.** Hands and feet less cold within days of the dietary baseline being executed. A first lift in mood as blood sugar stabilizes and the chronic cortisol pattern begins to soften. Morning temperature beginning to inch upward by 0.2 to 0.4°F. Vivid dreams returning for many patients. Sleep latency reducing.
+
+**Weeks 2 to 8 — Temperature and pulse normalization.** Morning temperature crossing 97.8°F and trending toward 98.0°F. Afternoon temperature reaching 98.6°F on most days. Resting pulse climbing into the 70s and toward 75 to 85. Vivid dreams persisting. Less afternoon fog. Less caffeine required to function. Bowel pattern normalizing. Cold intolerance fading.
+
+**Months 2 to 6 — Hair, skin, and libido.** Hair thickening along the outer eyebrows and at the temples — the classic Peat marker. Skin tone changing, shifting from sallow toward warm. Libido returning. Men noticing morning erections coming back. Women noticing more regular cycles, less PMS, less estrogen-dominant breast tenderness. Body composition shifting, often without weight change, as edema clears and lean tissue rebuilds.
+
+**Months 6 to 12 — Full energy and fat redistribution.** Sustained energy through the afternoon without caffeine. Libido stable rather than intermittent. Body composition shift becoming visible to others. Less dietary rigidity required as the liver rebuilds glycogen reserves and the cell membranes begin to turn over their PUFA load. Many patients begin to need a lower thyroid dose at this stage; the medication should be re-titrated against temperature and pulse, not increased reflexively.
+
+**Beyond twelve months — PUFA depletion shows.** The four-year half-life of stored PUFA in body fat means that the second year of recovery is generally easier than the first, and the third easier than the second. Cholesterol metabolism normalizes. Background anxiety that many hypothyroid patients carry for decades begins to lift for good. Cold tolerance returns — not because the patient is white-knuckling through the cold, but because metabolism actually generates heat now.
+
+The timeline tells you what to look for and when. If you are not seeing the week 1 and week 2 markers, the diet is not being executed cleanly. If you are not seeing the month 2 to 6 markers, look at the common stalls below.
+
+## Common Stalls and the Five Reasons
+
+The protocol has predictable failure modes. Five of them account for the vast majority of stuck cases.
+
+**1. Under-dosed thyroid.** The patient is on 25 or 50 mcg of T4-only and the prescribing physician is dosing against TSH. The TSH looks beautiful; the temperature is 97.0 and the pulse is 62. Resolution: re-titrate against temperature and pulse per the framework in [[thyroid-dosing]], and consider a switch from T4-only to a combination preparation. The conversation with the prescribing physician is critical; if they will not engage with the temperature and pulse data, find one who will.
+
+**2. Persistent PUFA from old cooking habits.** The patient cleaned up the kitchen but still eats Sunday lunch at a restaurant that fries in soybean oil. The chicken in the supermarket is fed soy and corn so its tissue PUFA is high. The "healthy" granola, the salad dressing at work, the energy bar between meetings. PUFA is everywhere in the modern food supply, and the half-life of stored PUFA is roughly four years. Resolution: audit the kitchen again with skepticism, ask at restaurants, accept that two or three meals a week of hidden PUFA can flatten progress, and be patient — the tissues clean up slowly even under perfect compliance.
+
+**3. Gut dysbiosis blocking conversion.** A large fraction of T4-to-T3 conversion happens not in the liver but in the gut wall and the bacterial flora. SIBO, persistent diarrhea or constipation, and the bloating-after-every-meal pattern point at a gut that is not converting properly. Resolution: raw carrot daily (the antibiotic-like effect Peat documented), well-cooked food, adequate protein, and where indicated a short course of antibacterials (tetracycline at low dose, or natural antimicrobials like coconut oil and aspirin) under medical guidance. See [[gut-health]] if catalogued.
+
+**4. Estrogen excess in women blocking the thyroid receptor.** Estrogen suppresses thyroid at the gland, at the transport step (it raises thyroid-binding globulin, locking hormone away from tissues), and at the receptor. For women, this is the hidden variable that most often stalls recovery. Sources: PUFA-loaded body fat (estrogen is stored in adipose tissue), oral contraceptives, plastic and personal-care xenoestrogens, low progesterone of perimenopause. Resolution: weight loss if applicable, progesterone supplementation in some cases, and the estrogen-detox protocol in [[estrogen-detox]] and [[xenoestrogens]].
+
+**5. Chronic unaddressed stressor.** The job, the relationship, the financial pressure, the news habit. Cortisol and adrenaline are running at high baseline and the thyroid system is being told, hormonally, that the famine continues. Resolution: identify the largest tractable stressor and reduce it. This is rarely a one-week intervention; it is a season of life. Patients who try to medicate around a chronic stressor without addressing it discover the medication cannot keep up.
+
+The order to investigate stalls is roughly the order above. Most stuck cases will resolve when one or two of these reasons are corrected. Cases that remain stuck after careful work through all five point at the escalation criteria in the next section.
+
+## When to Escalate
+
+Several presentations require medical supervision and cannot be safely run on the protocol alone. The framework supports medical treatment in all of these cases; it does not replace it.
+
+**Cardiac symptoms.** New palpitations, chest discomfort, irregular pulse, or unexplained shortness of breath during recovery require an immediate cardiology workup. Thyroid medication can precipitate atrial fibrillation in patients with underlying heart disease, and unrecognized hyperthyroid states can produce arrhythmias. Do not raise the dose, do not lower the dose, and do not change the protocol unilaterally — see a cardiologist.
+
+**Severe hair loss, persistent edema, and cognitive decline suggesting myxedema.** Advanced hypothyroid decompensation can present with non-pitting edema in the face and lower legs, slowed reflexes, cold-induced confusion, and the puffy-faced appearance characteristic of severe untreated hypothyroidism. This is a presentation that warrants an endocrinology consultation, prescription thyroid hormone, and inpatient management in extreme cases. The food and lifestyle protocol supports recovery once medication is in place, but the medication is required first.
+
+**Pregnancy planning, active pregnancy, or fertility treatment.** Dosing precision matters for the developing child. Thyroid hormone requirements rise by roughly 30 percent in the first trimester. Work with a physician who is willing to monitor temperature, pulse, and free T3 alongside TSH and adjust the dose proactively. The food and supplement layer of the protocol applies; the medication layer requires more careful supervision than a non-pregnant patient. See [[pregnancy-nutrition]] for the dietary specifics.
+
+**Hashimoto's flare with rising antibody titers.** Active autoimmune destruction of the gland behaves differently from primary hypothyroidism. Iodine restriction (not megadose iodine), low-dose naltrexone, careful attention to gut barrier function, and selenium adequacy all matter more in Hashimoto's than in other presentations. Antibody titers should be tracked alongside the temperature-pulse data. See [[hashimotos]] if catalogued.
+
+**Concurrent depression, anxiety, or psychiatric medication.** SSRIs, SNRIs, and antipsychotics interact with thyroid metabolism in ways that complicate titration. Lithium directly suppresses thyroid function. Patients on these medications should adjust the protocol with their prescribing psychiatrist's knowledge, not in opposition to it. The food, supplement, and lifestyle layers are compatible with psychiatric medication; the thyroid dose adjustments require coordination. See [[anxiety-depression-protocol]] for the parallel framework.
+
+**Previous thyroid surgery or radioactive iodine ablation.** The gland is gone and exogenous hormone is mandatory. The protocol's other four pillars still apply and still improve outcomes, but the medication layer is non-discretionary. Work with the prescribing endocrinologist.
+
+The framework's tolerance for "this patient is the exception" is low. Most stalled cases are not exceptions; they are one of the five common stalls above. But genuine medical escalation is a real category, and the patient who needs it should get it.
 
 ## See Also
 
+- [[thyroid-dosing]] - The medication layer paired with this protocol; covers Pillar 1 in detail
 - [[hypothyroidism]] - The condition this protocol addresses
-- [[anti-stress-diet]] - The Stage 1 dietary baseline
-- [[temperature-tracking]] - The Stage 2 measurement method
-- [[morning-routine]] - Daily structure that supports the protocol
-- [[tsh]] - Why the standard blood test is misleading
-- [[broda-barnes]] - Clinical pioneer of temperature-based thyroid diagnosis
-- [[thyroid]] - The broader biology of thyroid function in Peat's framework
-- [[liver]] - Dietary source and metabolic site of T4-to-T3 conversion
-- [[iodine]] - Cofactor, with Peat's cautions on high-dose protocols
-- [[vitamin-a|vitamin A]] - Required for thyroid conversion and steroid synthesis
-- [[cortisol]] - The stress hormone that complicates thyroid supplementation
-- [[coconut oil]] - Saturated fat that supports thyroid function
-- [[polyunsaturated fats]] - The dietary thyroid blocker
-- [[seed oils]] - Industrial sources of PUFA
-- [[fish oil]] - A PUFA to avoid, not a supplement to take
-- [[xenoestrogens]] - Environmental estrogens that antagonize thyroid
-- [[intermittent-fasting|intermittent fasting]] - Why it sabotages recovery
+- [[metabolic-rate]] - The variable the protocol is steering
+- [[core-diet-protocol]] - The full pro-metabolic diet template
+- [[anti-stress-diet]] - The historical roots of the dietary baseline
+- [[temperature-tracking]] - The measurement method for Pillar 4
+- [[broda-barnes]] - Clinical pioneer of temperature-based recovery
+- [[ray-peat]] - The framework's author
+- [[tsh]] - Why the standard blood test misleads
+- [[milk]] - The dietary calcium-protein-fat backbone
+- [[orange-juice]] - The liver fuel that supports overnight cortisol stability
+- [[gelatin]] - The amino acid balancer
+- [[fruit]] - The ripe-fruit principle for variety in the diet
+- [[liver]] - The weekly micronutrient source
+- [[coconut-oil]] - The saturated fat that supports thyroid at the cellular level
+- [[eggs]] - The cholesterol and choline source
+- [[seed-oils]] - The thyroid-blocking PUFA category
+- [[pufa]] - The mechanism of polyunsaturated-fat interference
+- [[intermittent-fasting]] - Why fasting sabotages recovery
+- [[morning-sunlight]] - Pillar 4 circadian anchor
+- [[eat-before-bed]] - The bedtime snack rationale
+- [[walking]] - The cortisol-friendly exercise pattern
+- [[bag-breathing]] - The acute lactate and panic tool
+- [[cold-plunge-dont-do-it]] - Why cold exposure sets back hypothyroid recovery
+- [[xenoestrogens]] - Environmental estrogens that antagonize thyroid in women
+- [[estrogen-detox]] - The parallel protocol for estrogen excess
+- [[hashimotos]] - Autoimmune thyroiditis that requires modified handling
+- [[pregnancy-nutrition]] - The pregnancy-specific dietary layer
+
+## Counter-arguments
+
+The mainstream endocrinology framework rejects most of what is on this page. The standard model is that TSH plus free T4 is sufficient diagnosis, that T4-only replacement is adequate for almost all patients, that combination T4-plus-T3 therapy is unnecessary and possibly harmful, that desiccated thyroid is imprecise and outdated, that temperature and pulse are too crude to titrate against, and that subclinical hypothyroidism in the 2.5-to-4.0 TSH range is not a clinical entity requiring treatment. The basis for this consensus is fifty years of TSH-driven literature, much of which Peat argued was calibrated to a fraudulent prevalence figure from the late 1940s (see [[tsh]] for the historical case). Both positions cannot be right, and the patient stuck between them has to choose which framework better matches the actual clinical picture in front of them.
+
+The mainstream nutrition framework also rejects much of Pillar 2. Whole milk, orange juice, salt to appetite, weekly liver, no PUFA, no fasting, and a bedtime snack are all positions that current dietary guidance treats as risk factors for cardiovascular disease, obesity, or insulin resistance. The Peat counter-argument is that those guidelines were derived from epidemiological studies of populations already metabolically compromised by industrial seed oils, chronic stress, and undereating — and that prescribing the same restrictions to recovering hypothyroid patients makes the recovery slower, not faster. The empirical test is the patient's temperature and pulse over months, not a published meta-analysis.
+
+## Data gaps
+
+The protocol's evidence base is dominated by Peat's correspondence, Broda Barnes's clinical records, and patient self-reports. Randomized controlled trials of the integrated five-pillar approach do not exist. The component pieces — desiccated thyroid versus T4 alone, low-PUFA diets, vitamin K2 supplementation, morning light exposure — have varying degrees of trial support, but the integration is clinical practice rather than RCT-validated medicine. Patients who require the certainty of placebo-controlled trial evidence will not be satisfied by what is documented here. Patients who have been failing on the standard protocol for years and are willing to run a structured therapeutic trial against measurable endpoints (temperature, pulse, symptom resolution) are the audience for whom the framework was built.
+
+The timing rules above (week 1-2 warming, months 2-6 hair) are averages across cases Peat described, not statistical distributions. Individual variation is wide. The order is more reliable than the calendar.
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[allergies-asthma|conditions/allergies-asthma]] — …iable in chronic allergy or asthma. Dosing is covered at [[thyroid-dosing]] and [[hypothyroid-recovery]].  **Gut decontamination and……
+- [[diabetes-complications|conditions/diabetes/diabetes-complications]] — …[[substances/hormones/thyroid|thyroid]], [[hypothyroidism|hypothyroidism]], and [[protocols/hypothyroid-recovery|hypothyroid-recovery]]. ……
+- [[eczema|conditions/eczema]] — …tern even before thyroid is fully restored. Dosing is at [[thyroid-dosing]] and [[hypothyroid-recovery]].  **Gut decontamination.** Daily……
+- [[gallstones|conditions/gallstones]] — …nt to the most consequential intervention available. See [[thyroid-dosing]] and [[hypothyroid-recovery]]. A patient with stones who……
+- [[hashimotos|conditions/hashimotos]] — …diseases]]", "[[thyroid-misconceptions]]", "[[iodine]]", "[[hypothyroidism]]", "[[hypothyroid-recovery]]", "[[thyroid-dosing]]", "[[tsh]]",……
+- [[kidney-disease|conditions/kidney-disease]] — …riables in the shortest time is thyroid restoration. See [[hypothyroidism]] and [[hypothyroid-recovery]].  **Chronic inflammation.** The……
+- [[lyme|conditions/lyme]] — …s require a clinician.  **Thyroid optimization.** The non-negotiable layer. See [[hypothyroid-recovery]]. Temperature and pulse rate (foot……
+- [[obesity|conditions/obesity]] — …ng weight." Thyroid restoration is the central intervention; the protocol is in [[hypothyroid-recovery|hypothyroid-recovery]]. ……
+- [[iatrogenic-obesity|conditions/obesity/iatrogenic-obesity]] — …e most common upstream lesion that the drugs create. The protocol layer sits in [[hypothyroid-recovery|hypothyroid-recovery]] and……
+- [[leptin-resistance-and-set-point|conditions/obesity/leptin-resistance-and-set-point]] — …yroid restoration moves it back down. See [[hypothyroidism|hypothyroidism]] and [[hypothyroid-recovery|hypothyroid-recovery]].  **Chronic……
+- [[osteoporosis|conditions/osteoporosis]] — …or a T4/T3 combination — dosed by basal temperature and pulse, the framework at [[hypothyroid-recovery]] — addresses the upstream defect……
+- [[pcos|conditions/pcos]] — …Armour), titrated against waking temperature and pulse, is the foundation. See [[hypothyroid-recovery]] for the full protocol. ……
+- [[post-finasteride-syndrome|conditions/post-finasteride-syndrome]] — …d by morning temperature and resting pulse) is the Peat-framework standard. See [[hypothyroid-recovery]].  **7. Calcium-over-phosphate.**……
+- [[faq|faq]] — …fault and is often inadequate. Full picture: [[thyroid]] + [[hypothyroidism]] + [[hypothyroid-recovery]] + [[tsh]].  ### Should I take……
+- [[glossary|glossary]] — …— Barnes-style T3 introduction + nutritional substrate + temperature tracking. [[hypothyroid-recovery]] (4,014w)  ## I  **Ice cream** —……
+- [[detoxification|mechanisms/detoxification]] — …the reference range) is often enough to restart detoxification on its own. See [[hypothyroid-recovery]].  **Regular alcohol.** Ethanol……
+- [[eat-before-bed|practices/eat-before-bed]] — …icient; thyroid status and the broader [[anti-stress-diet]] need attention. See [[hypothyroid-recovery]]. - *High evening caffeine,……
+- [[README|practices/README]] — …rotocols/README|protocols]] are multi-week or multi-month staged interventions ([[hypothyroid-recovery]], [[pufa-depletion]],……
+- [[acne-protocol|protocols/acne-protocol]] — …male pattern stack - [[pufa-depletion]] — the inflammation-reduction timeline - [[hypothyroid-recovery]] — when temperature is below 98.0°F……
+- [[anxiety-depression-protocol|protocols/anxiety-depression-protocol]] — …ventional reference range. Diagnostic argument on [[hypothyroidism]]; dosing on [[hypothyroid-recovery]].  - **Start low, go slow.**……
+- [[arthritis-protocol|protocols/arthritis-protocol]] — …lse, Achilles reflex relaxation time) is on [[hypothyroidism]]; the protocol is [[hypothyroid-recovery]] and [[thyroid-dosing]]. The……
+- [[brain-orthomolecular-protocol|protocols/brain-orthomolecular-protocol]] — …pdate do not replace [[dementia-protocol]], [[anxiety-depression-protocol]], or [[hypothyroid-recovery]] — they cross them. Read this when……
+- [[cancer-protocol|protocols/cancer-protocol]] — …low. If labs and symptoms point to subclinical hypothyroidism, the entry is the [[hypothyroid-recovery]] protocol: six weeks of dietary……
+- [[constipation-protocol|protocols/constipation-protocol]] — …[endotoxin-reduction]]"   - "[[gut-restoration]]"   - "[[hypothyroidism]]"   - "[[hypothyroid-recovery]]"   - "[[magnesium]]"   -……
+- [[core-diet-protocol|protocols/core-diet-protocol]] — …ll no improvement after two weeks, the underlying issue is hypothyroidism — see [[hypothyroid-recovery]].  **Loose stools or bloating in……
+- [[cycle-phase-eating|protocols/cycle-phase-eating]] — …"[[blood-sugar]]"   - "[[core-diet-protocol]]"   - "[[anti-stress-diet]]"   - "[[hypothyroid-recovery]]"   - "[[aspirin]]"   -……
+- [[dementia-protocol|protocols/dementia-protocol]] — …ation]] — the metabolic recovery protocol the patient and caregiver both need - [[hypothyroid-recovery]] — the supplementation protocol -……
+- [[diabetes-protocol|protocols/diabetes-protocol]] — …|*Email Topic: Diabetes*]]", "[[core-diet-protocol]]", "[[anti-stress-diet]]", "[[hypothyroid-recovery]]", "[[pufa-depletion]]",……
+- [[endotoxin-reduction|protocols/endotoxin-reduction]] — …8°F and resting pulse below 75 bpm point to thyroid as the upstream lever — see [[hypothyroid-recovery]].  **Chronic loose stools**……
+- [[energy-restoration|protocols/energy-restoration]] — …because standard lab panels focus on TSH rather than free T3 and symptoms. See [[hypothyroid-recovery]].  Work the layers in parallel. Diet……
+- [[estrogen-detox|protocols/estrogen-detox]] — …ction (temperature, pulse, T3) is often enough to drop estrogen on its own. See [[hypothyroid-recovery]].  **Coffee and caffeine.** Peat's……
+- [[fertility|protocols/fertility]] — …n]]"   - "[[vitamin-e]]"   - "[[estrogen]]"   - "[[temperature-tracking]]"   - "[[hypothyroid-recovery]]" explored: false confidence: high……
+- [[gut-restoration|protocols/gut-restoration]] — …ting pulse below 75 makes Phase 1 and Phase 2 work harder than they should. See [[hypothyroid-recovery]] for the full protocol; the dosing……
+- [[hair-loss-protocol|protocols/hair-loss-protocol]] — …ride, minoxidil] sources: ["[[hair-loss]]", "[[thyroid]]", "[[progesterone]]", "[[hypothyroid-recovery]]", "[[anti-stress-diet]]",……
+- [[heart-disease-protocol|protocols/heart-disease-protocol]] — …F, resting pulse is under 70, cholesterol is over 220, or TSH is above 2.0, run [[hypothyroid-recovery]] for six weeks before adding……
+- [[immune-protocol|protocols/immune-protocol]] — …before getting out of bed, indicate adequate thyroid. If either runs below, see [[hypothyroid-recovery]] — chronic low thyroid is the most……
+- [[liver-restoration|protocols/liver-restoration]] — …the thyroid. The decision tree from this point lives at [[thyroid-dosing]] and [[hypothyroid-recovery]]. The relevant point here is that……
+- [[menopause-protocol|protocols/menopause-protocol]] — …es: ["[[menopause]]", "[[progesterone]]", "[[thyroid]]", "[[estrogen-detox]]", "[[hypothyroid-recovery]]", "[[anti-stress-diet]]",……
+- [[methylene-blue-protocol|protocols/methylene-blue-protocol]] — …weeks, *then* taper, observe the washout, *then* introduce methylene blue. The [[hypothyroid-recovery|hypothyroid recovery protocol]] is……
+- [[migraine-prevention|protocols/migraine-prevention]] — …thyroid axis should be addressed before judging the progesterone response. See [[hypothyroid-recovery]] for the staging.  **Estrogen-load……
+- [[osteoporosis-protocol|protocols/osteoporosis-protocol]] — …[vitamin-k]]", "[[calcium]]", "[[magnesium]]", "[[vitamin-d]]", "[[thyroid]]", "[[hypothyroid-recovery]]", "[[bag-breathing]]",……
+- [[pcos-protocol|protocols/pcos-protocol]] — …]]", "[[progesterone]]", "[[thyroid]]", "[[endotoxin]]", "[[estrogen-detox]]", "[[hypothyroid-recovery]]", "[[anti-stress-diet]]",……
+- [[post-finasteride-syndrome-protocol|protocols/post-finasteride-syndrome-protocol]] — …", "[[progesterone]]", "[[pregnenolone]]", "[[dhea]]", "[[anti-stress-diet]]", "[[hypothyroid-recovery]]", "[[pufa-depletion]]",……
+- [[pufa-depletion|protocols/pufa-depletion]] — …mmation than their euthyroid peers. Fixing the thyroid is its own protocol; see [[hypothyroid-recovery]]. Without adequate thyroid……
+- [[README|protocols/README]] — …strate intervention. What to eat when the stress cascade is already running. 3. [[hypothyroid-recovery]] — five-pillar lifestyle layer……
+- [[sleep-restoration|protocols/sleep-restoration]] — …into hypothyroid recovery, which is a longer project with its own protocol. See [[hypothyroid-recovery]].  The order matters. Thyroid is……
+- [[thyroid-dosing|protocols/thyroid-dosing]] — …y liver, eggs, raw carrot, no PUFA, no fasting, bedtime snack — full version in [[hypothyroid-recovery]]) is a candidate for the……
+- [[weight-loss-protocol|protocols/weight-loss-protocol]] — …esity]]", "[[peatmaxxing-cut]]", "[[anti-stress-diet]]", "[[pufa-depletion]]", "[[hypothyroid-recovery]]", "[[coconut-oil]]",……
+- [[README|README]] — …le frameworks — what to do | 24 | [[core-diet-protocol]], [[anti-stress-diet]], [[hypothyroid-recovery]], [[estrogen-detox]] | |……
+- [[personas|sequences/personas]] — …at switch. If fat is being burned, sugar is not, and the brain runs poorly. 12. [[hypothyroid-recovery]] — the staged protocol. Don't jump……
+- [[topic-arcs|sequences/topic-arcs]] — …ubset. Why iodine restriction was Peat's first move and selenium his second. 8. [[hypothyroid-recovery]] — the staged protocol. From……
+- [[protein|substances/amino-acids/protein]] — …akdown - [[pregnancy-nutrition]] - Where the protein floor rises by trimester - [[hypothyroid-recovery]] - Where the protein floor falls -……
+- [[fluoride|substances/minerals/fluoride]] — …dard refrigerator filters and Brita pitchers do not remove fluoride at all. The [[hypothyroid-recovery|hypothyroid recovery protocol]]……
+- [[selenium|substances/minerals/selenium]] — …rescribe and easy to verify. The harder upstream work, of the kind described in [[hypothyroid-recovery]], is what produces the actual……
+- [[README|substances/README]] — …by molecule, not by use — [[thyroid]] (the hormone) lives in `hormones/`, while [[hypothyroid-recovery]] (the action layer) lives in……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 
 - [[hypothyroidism]] - Core vault article with Peat's full diagnostic framework
-- [[tsh]] - Vault article on the PBI/TSH calibration history
-- [[temperature-tracking]] - Vault protocol on measurement
-- [[anti-stress-diet]] - Vault protocol on the food baseline
+- [[thyroid-dosing]] - Paired medication protocol
+- [[metabolic-rate]] - The variable being steered
 - [[broda-barnes]] - Vault article on Barnes's method
 - [[tsh-temperature-pulse-rate-and-other-indicators-in-hypothyroidism|"TSH, Temperature, Pulse Rate, and Other Indicators in Hypothyroidism" (2007)]] - Peat's definitive newsletter
-- [[thyroid-therapies-confusion-and-fraud|"Thyroid Therapies: Confusion and Fraud" (2007)]] - The diagnostic scandal
 - [[thyroid-misconceptions|"Thyroid: Misconceptions" (1993)]] - PUFA interference and Armour standardization
-- [[2011-02-22-eastwest-healing-eastwest-healing-the-thyroid|2011 EastWest Healing on the thyroid]] - Liver conversion and estrogen antagonism
-- [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse|2013 Ask the Herb Doctor on Hashimoto's]] - Diagnostic interpretation and T4-only failure
-- [[2008-10-31-other-hope-for-health-hope-for-health-thyroid|2008 Hope for Health on thyroid]] - The myxedema coma case and dosing guidance
-
-## Discovered Entities
-
-- [[armour-thyroid]]
-- [[cynomel]]
-- [[nature-throid]]
-- [[thyroid-glandular]]
-- [[t3]]
-- [[t4]]
-- [[parathyroid-hormone]]
-- [[selenium]]
-- [[tyrosine]]
-- [[hashimotos]]
-- [[myxedema]]
-- [[aldosterone]]
-- [[glycogen]]
-- [[deiodinase]]
+- [[2008-10-31-other-hope-for-health-hope-for-health-thyroid|2008 *Hope for Health* on thyroid]] - The myxedema coma case and dosing guidance
+- [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse|2013 *Ask the Herb Doctor* on Hashimoto's]] - Diagnostic interpretation
+- [[2019-03-19-one-radio-network-one-radio-network-health-of-the-human-body|2019 One Radio Network]] - Barnes's average dose and titration practice

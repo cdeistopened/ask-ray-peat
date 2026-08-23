@@ -23,7 +23,7 @@ The Peatmaxxing morning routine is the opposite of all of this. It is a rapid, d
 
 During sleep your liver burns through its glycogen stores to keep blood glucose stable. By four or five in the morning, the tank is low. The body responds the way it responds to any fuel shortage: adrenaline mobilizes fatty acids from adipose tissue, and cortisol breaks down muscle and other tissue protein into amino acids that the liver converts to glucose. This is gluconeogenesis, and it is the definition of a catabolic state.
 
-Two things make the morning cortisol state particularly damaging. First, the fatty acids being mobilized include the [[polyunsaturated fats]] stored in your tissues. Circulating [[free-fatty-acids]], especially PUFA, block glucose oxidation at the cellular level through the [[randle-cycle|Randle cycle]]. Even after you eat, the cells cannot fully switch back to burning sugar until those fatty acids clear. Second, cortisol does not fall on its own schedule. It falls when the body receives unambiguous evidence that the fast is over. That evidence is food. Specifically, carbohydrate. Protein alone does not do it, because protein without carbohydrate triggers its own insulin-mediated hypoglycemic dip and another cortisol pulse.
+Two things make the morning cortisol state particularly damaging. First, the fatty acids being mobilized include the [[polyunsaturated-fats]] stored in your tissues. Circulating [[free-fatty-acids]], especially PUFA, block glucose oxidation at the cellular level through the [[randle-cycle|Randle cycle]]. Even after you eat, the cells cannot fully switch back to burning sugar until those fatty acids clear. Second, cortisol does not fall on its own schedule. It falls when the body receives unambiguous evidence that the fast is over. That evidence is food. Specifically, carbohydrate. Protein alone does not do it, because protein without carbohydrate triggers its own insulin-mediated hypoglycemic dip and another cortisol pulse.
 
 The correct intervention is to eat quickly. The wrong intervention is to drink water, take a cold shower, exercise, meditate, journal, or check email. All of those either do nothing about cortisol or actively raise it further.
 
@@ -105,7 +105,7 @@ Most of the commonly recommended Peat supplements belong at breakfast, not befor
 - **Thyroid glandular.** A small dose with breakfast if you are using one, split through the day.
 - **Coconut oil.** The first tablespoon of the day goes into the coffee, onto the eggs, or stirred into oatmeal.
 
-See [[aspirin]], [[vitamin E]], [[thyroid]], and [[coconut oil]].
+See [[aspirin]], [[vitamin-e]], [[thyroid]], and [[coconut-oil]].
 
 ## The Sixty-Minute Rule
 
@@ -148,6 +148,25 @@ The morning routine is the hinge of the day. Fix the first sixty minutes and mos
 - [[intermittent-fasting]] — what this protocol explicitly rejects
 - [[thyroid]] — the system the morning routine is feeding
 - [[free-fatty-acids]] — what circulates before you eat
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …the problem. Full picture: [[sleep]] + [[sleep-restoration]] + [[melatonin]] + [[morning-routine]].  ### Should I be doing red light……
+- [[glossary|glossary]] — …tein + salt + sunlight + warmth within the first hour to set the metabolic day. [[morning-routine]] (2,561w)  **Mushrooms** — well-cooked……
+- [[eat-before-bed|practices/eat-before-bed]] — …en there is to start with - [[intermittent-fasting]] — the opposing framework - [[morning-routine]] — the matching practice on the other……
+- [[morning-sunlight|practices/morning-sunlight]] — …and a real breakfast precede the light exposure, not the other way around. From [[morning-routine|the morning routine protocol]]: "Light……
+- [[walking|practices/walking]] — …-tracking]] — the protocol for verifying the practice is doing what it should - [[morning-routine]] — the protocol the morning walk fits……
+- [[anxiety-depression-protocol|protocols/anxiety-depression-protocol]] — …gy-restoration]] — the upstream protocol when fatigue is the dominant symptom - [[morning-routine]] — the breakfast-and-light sequence -……
+- [[core-diet-protocol|protocols/core-diet-protocol]] — …[[pufa-depletion]]"   - "[[energy-restoration]]"   - "[[peatmaxxing-cut]]"   - "[[morning-routine]]"   - "[[milk]]"   - "[[oranges]]"   -……
+- [[dementia-protocol|protocols/dementia-protocol]] — …cking]] — the feedback signal for whether the thyroid intervention is working - [[morning-routine]] — the dawn-stress interruption sequence……
+- [[energy-restoration|protocols/energy-restoration]] — …off the cortisol and adrenaline that have been running the show all night. See [[morning-routine]] for the full sequence. 2. **Eat a real……
+- [[immune-protocol|protocols/immune-protocol]] — …covery protocol is at [[energy-restoration]] and the morning baseline rhythm at [[morning-routine]]. The phases below assume those……
+- [[README|protocols/README]] — …rter by design (operational lists, not arguments); [[temperature-tracking]] and [[morning-routine]] are the practice-adjacent protocols……
+- [[personas|sequences/personas]] — …toration]] — the sleep-side intervention, downstream of the metabolic-side. 15. [[morning-routine]] — what the first ninety minutes of the……
+- [[orange-juice|substances/beverages/orange-juice]] — …work-one-radio-network-thyroid-pufas-oj-and-sugar|same 2019 interview]] and the [[protocols/morning-routine|Peatmaxxing morning routine]]……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

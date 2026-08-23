@@ -26,7 +26,7 @@ Store-bought apples represent a particular failure of the modern food system fro
 
 Peat noted in email correspondence that "mangos, apples, and pears are allergenic to some people. Poorly ripened fruits of all sorts should be avoided." The allergenic potential is not incidental; it reflects the presence of defensive compounds that the plant produces precisely to discourage consumption before its seeds are mature. A truly tree-ripened apple, softened by natural enzymatic processes, contains far less pectin than the firm, glossy specimens stacked in supermarket bins. But such apples are nearly impossible to find commercially.
 
-This stands in sharp contrast to tropical fruits like [[orange juice|oranges]], papayas, and mangoes, which Peat generally recommended eating raw. Tropical fruits tend to be juicier, lower in structural fiber, higher in simple sugars, and more thoroughly ripened before consumption—all qualities that make them better human food and worse bacterial food.
+This stands in sharp contrast to tropical fruits like [[orange-juice|oranges]], papayas, and mangoes, which Peat generally recommended eating raw. Tropical fruits tend to be juicier, lower in structural fiber, higher in simple sugars, and more thoroughly ripened before consumption—all qualities that make them better human food and worse bacterial food.
 
 ## Cooking Transforms the Apple
 
@@ -54,8 +54,18 @@ For someone following Peat's dietary principles, the practical hierarchy for app
 - [[serotonin]] — The gut-derived stress mediator increased by bacterial activity
 - [[bacteria]] — The intestinal organisms fed by undigested fiber
 - [[vegetables]] — Another category where cooking improves digestibility
-- [[orange juice]] — Peat's preferred fruit form, naturally low in pectin
+- [[orange-juice]] — Peat's preferred fruit form, naturally low in pectin
 - [[carrot salad]] — Peat's primary tool for intestinal antisepsis
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …fruit; pectin contributes some gut-binding effect; not a top-tier sugar source. [[apple]] (1,041w)  **Arachidonic acid** — 20-carbon……
+- [[cherries|substances/foods/cherries]] — …14g per 100g), and their fiber content is low compared to temperate fruits like [[apple|apples]] and pears, whose [[pectin]] content Peat……
+- [[fruit|substances/foods/fruit]] — …go]], [[papaya]], [[grapes]], [[cherries]], [[honey]], [[berries]], [[banana]], [[apple]], [[dates]], [[grapefruit]], and [[guava]]. The……
+- [[mango|substances/foods/mango]] — …elon]], and [[grapes]]--primarily because of the allergy caveat. It ranks above [[apple|apples]] and [[banana|bananas]], which carry more……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

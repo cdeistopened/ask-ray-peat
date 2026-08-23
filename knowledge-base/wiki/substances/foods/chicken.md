@@ -10,7 +10,7 @@ status: complete
 
 # Chicken
 
-Chicken is the most consumed meat in America and among the least recommended in Ray Peat's dietary framework. The problem is not chicken as a concept but chicken as it actually exists: a monogastric animal raised on corn and soy, whose body fat faithfully mirrors the [[PUFA]]-laden feed it ate. Unlike [[ruminant]] animals such as cattle and sheep, whose multi-chambered stomachs convert polyunsaturated fats into [[saturated fat]] through biohydrogenation, chickens deposit dietary fats directly into their tissues with minimal conversion. The result is that modern chicken fat is among the most unsaturated animal fats available--a problem Peat traced to deliberate changes in the poultry industry that began in the 1950s.
+Chicken is the most consumed meat in America and among the least recommended in Ray Peat's dietary framework. The problem is not chicken as a concept but chicken as it actually exists: a monogastric animal raised on corn and soy, whose body fat faithfully mirrors the [[PUFA]]-laden feed it ate. Unlike [[ruminant]] animals such as cattle and sheep, whose multi-chambered stomachs convert polyunsaturated fats into [[saturated-fat]] through biohydrogenation, chickens deposit dietary fats directly into their tissues with minimal conversion. The result is that modern chicken fat is among the most unsaturated animal fats available--a problem Peat traced to deliberate changes in the poultry industry that began in the 1950s.
 
 ## The Industrial Transformation of Chicken Fat
 
@@ -60,8 +60,17 @@ But even this traditional wisdom must contend with the modern reality of what ch
 - [[bone-broth]] -- Arsenic concerns specific to chicken bones
 - [[gelatin]] -- Balances chicken's amino acid profile when consumed as broth
 - [[thyroid]] -- Suppressed by the PUFA in chicken fat
-- [[saturated fat]] -- What chicken fat lacks compared to ruminant fat
+- [[saturated-fat]] -- What chicken fat lacks compared to ruminant fat
 - [[butter]] -- A recommended fat source that chicken fat is not
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …hicken** — high-PUFA meat by modern feeding practices; not a preferred protein. [[chicken]] (1,197w)  **Chocolate** — magnesium-rich;……
+- [[protein|substances/amino-acids/protein]] — …matrix - [[beef]] / [[lamb]] - Acceptable muscle meats with the gelatin rule - [[chicken]] / [[pork]] - Monogastric meats with the modern……
+- [[pork|substances/foods/pork]] — …t is nearly as cautionary as the vegetable oils he spent decades opposing. Like [[chicken]], pork comes from a monogastric animal that……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

@@ -52,15 +52,26 @@ The resveratrol story is inseparable from the broader calorie restriction narrat
 
 Setting aside wine's specific problems, Peat recognized that alcohol's metabolic impact depends heavily on individual context. "People have very different reactions to it, probably depending on [[thyroid]] activity," he observed. "It can have an antioxidant effect, but it can also cause [[hypoglycemia]] with pro-oxidative effects." Someone with robust thyroid function metabolizes alcohol more efficiently and maintains blood sugar better than someone with hypothyroid tendencies.
 
-The interaction with dietary fat is critical. "Heavy drinking inhibits cellular respiration and sets up an inflammatory process, involving [[iron]], which will still be harmful, but less so than in the presence of [[PUFA]]." Alcohol combined with [[polyunsaturated fats]] creates a synergistic oxidative assault---the alcohol damages mitochondrial function while the PUFAs provide abundant substrate for [[lipid peroxidation]].
+The interaction with dietary fat is critical. "Heavy drinking inhibits cellular respiration and sets up an inflammatory process, involving [[iron]], which will still be harmful, but less so than in the presence of [[PUFA]]." Alcohol combined with [[polyunsaturated-fats]] creates a synergistic oxidative assault---the alcohol damages mitochondrial function while the PUFAs provide abundant substrate for [[lipid-peroxidation]].
 
 One of Peat's more striking observations involved a friend who was addicted to both morphine and alcohol. Starting [[progesterone]] at bedtime and stopping the wine, "he said it was the first time he didn't have a hangover in the morning." This suggests that progesterone's anti-stress, pro-metabolic effects can address some of the physiological dysfunction that drives alcohol dependence---and that wine's estrogenic properties may actively worsen the addictive cycle by opposing progesterone.
 
 ## If You Must Drink
 
-Peat's hierarchy was unambiguous: "Least estrogenic? Pure colorless highly distilled alcohol is the safest." Vodka, gin, or white rum deliver ethanol without the estrogenic compounds, histamine, and phytoalexins that survive in wine and [[beer]]. Mixed with [[orange juice]] or another fruit juice, clear spirits provide sugar alongside the alcohol, helping prevent the hypoglycemia that amplifies alcohol's pro-oxidative effects.
+Peat's hierarchy was unambiguous: "Least estrogenic? Pure colorless highly distilled alcohol is the safest." Vodka, gin, or white rum deliver ethanol without the estrogenic compounds, histamine, and phytoalexins that survive in wine and [[beer]]. Mixed with [[orange-juice]] or another fruit juice, clear spirits provide sugar alongside the alcohol, helping prevent the hypoglycemia that amplifies alcohol's pro-oxidative effects.
 
-If wine specifically is the only option, white is preferable to red---less histamine, fewer phenolic phytoestrogens, less skin-derived resveratrol. Small amounts with food, particularly food containing [[calcium]], [[saturated fat]], and [[gelatin]], provide some metabolic buffering. But the foundational message remains: the compounds celebrated as wine's health benefits---the polyphenols, the resveratrol, the "antioxidants"---are precisely the compounds that make it problematic.
+If wine specifically is the only option, white is preferable to red---less histamine, fewer phenolic phytoestrogens, less skin-derived resveratrol. Small amounts with food, particularly food containing [[calcium]], [[saturated-fat]], and [[gelatin]], provide some metabolic buffering. But the foundational message remains: the compounds celebrated as wine's health benefits---the polyphenols, the resveratrol, the "antioxidants"---are precisely the compounds that make it problematic.
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …protective in some claims, framework treats as net stress with rare exceptions. [[wine]] (1,374w)  ## X  **Xenoestrogens** — environmental……
+- [[beverages-ranked|protocols/beverages-ranked]] — …as phytoestrogen, pure distilled spirits as safest form, fructose protection - [[wine]] - Resveratrol as stilbene, histamine in red wine,……
+- [[alcohol|substances/beverages/alcohol]] — …The biological response was not.  ## Wine: A Lesser but Real Estrogenic Burden  [[Wine]] occupies a middle position in Peat's hierarchy. It……
+- [[grapes|substances/foods/grapes]] — …ses.  ## The Wine Question  While grapes themselves receive Peat's endorsement, [[wine]] presents complications that distinguish it sharply……
+- [[README|substances/README]] — …cine-deficiency problem. 3 entries. - **beverages/** — [[coffee]], [[alcohol]], [[wine]], [[mexican-coke]]. 4 entries.  ## Top 10……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 
@@ -79,4 +90,4 @@ If wine specifically is the only option, white is preferable to red---less hista
 - [[niacinamide]] - The metabolic opposite of resveratrol
 - [[histamine]] - Abundant in red wine
 - [[coffee]] - Peat's preferred caffeinated beverage
-- [[orange juice]] - Better mixer for distilled spirits
+- [[orange-juice]] - Better mixer for distilled spirits

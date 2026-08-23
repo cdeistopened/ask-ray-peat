@@ -47,7 +47,7 @@ The relationship between [[vitamin C]] and bioflavonoids is synergistic. Vitamin
 
 ## Grapefruit vs. Orange Juice in Practice
 
-Within Peat's dietary framework, [[orange juice]] was the daily staple--the citrus recommendation he returned to most frequently. Orange juice provides [[potassium]], [[magnesium]], simple sugars, and enough naringenin and hesperidin to offer meaningful aromatase inhibition. It is palatable enough to drink by the quart, which Peat regularly recommended.
+Within Peat's dietary framework, [[orange-juice]] was the daily staple--the citrus recommendation he returned to most frequently. Orange juice provides [[potassium]], [[magnesium]], simple sugars, and enough naringenin and hesperidin to offer meaningful aromatase inhibition. It is palatable enough to drink by the quart, which Peat regularly recommended.
 
 Grapefruit, by comparison, is more potent but less practical as a daily staple. Its higher naringenin content makes it a stronger aromatase inhibitor per serving, but the bitterness of many varieties--particularly white grapefruit--limits the quantity most people will consume willingly. Sweet varieties like Ruby Red, Rio Red, and Star Ruby are more palatable and still deliver the bioflavonoid payload. Grapefruit juice, including pasteurized commercial varieties, retains the relevant compounds and is acceptable within Peat's framework, though it typically requires more sweetening than orange juice to be enjoyable in large quantities.
 
@@ -63,7 +63,7 @@ For those on medications metabolized by CYP3A4, orange juice provides the same c
 
 ## See Also
 
-- [[orange juice]] -- Peat's primary daily citrus recommendation
+- [[orange-juice]] -- Peat's primary daily citrus recommendation
 - [[aromatase]] -- The estrogen-producing enzyme grapefruit inhibits
 - [[estrogen]] -- The hormone reduced by naringenin's aromatase inhibition
 - [[bioflavonoids]] -- The class of compounds responsible for grapefruit's effects
@@ -72,6 +72,14 @@ For those on medications metabolized by CYP3A4, orange juice provides the same c
 - [[progesterone]] -- Rises when estrogen burden is reduced
 - [[fruit]] -- Peat's broader case for fruit as a primary energy source
 - [[carrot salad]] -- Another dietary tool for lowering estrogen
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …** — bitter fruit; CYP3A4 inhibitor; modest sugar; concentrated phytochemicals. [[grapefruit]] (1,472w)  **Grapes** — fragile sugar source;……
+- [[fruit|substances/foods/fruit]] — …apes]], [[cherries]], [[honey]], [[berries]], [[banana]], [[apple]], [[dates]], [[grapefruit]], and [[guava]]. The unifying signal: ripe,……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

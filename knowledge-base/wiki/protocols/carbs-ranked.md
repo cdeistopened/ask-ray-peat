@@ -132,6 +132,17 @@ The failure mode Peat saw most often was protein without carbohydrate. A chicken
 - [[xenoestrogens]]
 - [[glycemic-index]]
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …as the prime cause. Full picture: [[whole-wheat]] + [[white-rice]] + [[oats]] + [[carbs-ranked]] + [[endotoxin]].  ## Supplements  ###……
+- [[glossary|glossary]] — …e-protocol]], [[pcos-protocol]], [[peatmaxxing-cut]], [[temperature-tracking]], [[carbs-ranked]], [[fats-ranked]], [[proteins-ranked]],……
+- [[README|protocols/README]] — …de their matching condition page. The four ranked-foods pages ([[fats-ranked]], [[carbs-ranked]], [[proteins-ranked]],……
+- [[personas|sequences/personas]] — …sal: cross-reference [[Sequence 3]] in this file. - For the dietary foundation: [[carbs-ranked]] + [[fats-ranked]] + [[proteins-ranked]] —……
+- [[orange-juice|substances/beverages/orange-juice]] — …Beverages ranked]] — orange juice as ranked against twenty-nine other drinks. - [[carbs-ranked|Carbohydrate sources ranked]] — where orange……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - [[fructose]] — the metabolic case for the fructose half of sucrose

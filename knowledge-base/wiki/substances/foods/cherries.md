@@ -42,6 +42,16 @@ Cherries are among the most seasonal of temperate fruits, with fresh availabilit
 
 Fresh cherries during their brief season represent one of the better temperate fruit options available. Their combination of endorsement by name from Peat, favorable sugar content, protective anthocyanins, and practical seedlessness makes them worth prioritizing when available--a seasonal complement to the year-round staples of orange juice and tropical fruits that formed the backbone of Peat's fruit recommendations.
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …rries** — flavonoid-rich; modest sugar; melatonin content is dietarily trivial. [[cherries]] (1,007w)  **Chicken** — high-PUFA meat by……
+- [[dates|substances/foods/dates]] — …ded fruits alongside [[orange-juice|orange juice]], [[watermelon]], guavas, and [[cherries]]. This silence is itself informative. As a……
+- [[fruit|substances/foods/fruit]] — …orange-juice]], [[oranges]], [[watermelon]], [[mango]], [[papaya]], [[grapes]], [[cherries]], [[honey]], [[berries]], [[banana]],……
+- [[papaya|substances/foods/papaya]] — …ave regularly," alongside orange juice, guavas, watermelons, cooked apples, and [[cherries]]--a list that functioned as his shorthand for……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - Ray Peat email correspondence (recommended sugar sources)

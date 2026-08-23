@@ -40,6 +40,15 @@ The two most common commercial varieties differ in ways that matter within this 
 
 For those incorporating dates, a few principles from Peat's framework apply. Consume them alongside [[milk]], coffee, or other calcium-rich foods that inhibit iron absorption. Treat them as a travel or emergency sugar source rather than a daily staple. Prefer fresh ripe fruit whenever it is available. And recognize that dates occupy a position in the dietary landscape analogous to white sugar dissolved in coffee--useful fuel, practically convenient, but nutritionally incomplete compared to the juicy tropical fruits Peat placed at the center of his recommendations.
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …es** — concentrated sugar; whole-food fructose source; useful in small amounts. [[dates]] (953w)  **Dementia** — brain-diabetes inversion:……
+- [[cherries|substances/foods/cherries]] — …and sugar while losing water and vitamin content--the same concern that places [[dates]] below fresh fruit in Peat's hierarchy.  Fresh……
+- [[fruit|substances/foods/fruit]] — …aya]], [[grapes]], [[cherries]], [[honey]], [[berries]], [[banana]], [[apple]], [[dates]], [[grapefruit]], and [[guava]]. The unifying……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - Ray Peat email correspondence (iron, fruit selection, sugar hierarchy)

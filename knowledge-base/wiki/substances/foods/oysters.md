@@ -18,7 +18,7 @@ That simple observation places oysters alongside [[milk]] and [[cheese]] in a sh
 
 When you eat an oyster, you consume the entire organism -- not a single muscle group stripped from a larger animal. This means the protein arrives with muscle, organ, and connective tissue amino acids in their natural proportions. The practical result is lower [[tryptophan]], lower [[methionine]], and higher [[glycine]] relative to a chicken breast or steak. In Peat's framework, this distinction matters because excess tryptophan feeds [[serotonin]] production in the gut, promoting intestinal [[inflammation]] and the cascade of hormonal disruptions that follow. Excess methionine accelerates [[aging]] and suppresses [[metabolic rate]].
 
-Oysters bypass this problem entirely. Like [[gelatin]] and [[bone broth]], they provide protein in a form that does not stress the organism -- but unlike supplements, they do it as a complete, self-contained food. For anyone who finds the logistics of daily gelatin supplementation burdensome, oysters offer the same amino acid balance in a form that requires no mixing, measuring, or meal planning.
+Oysters bypass this problem entirely. Like [[gelatin]] and [[bone-broth]], they provide protein in a form that does not stress the organism -- but unlike supplements, they do it as a complete, self-contained food. For anyone who finds the logistics of daily gelatin supplementation burdensome, oysters offer the same amino acid balance in a form that requires no mixing, measuring, or meal planning.
 
 ## Ocean-Sourced Mineral Density
 
@@ -56,6 +56,20 @@ Combined with weekly [[liver]], daily [[milk]] or cheese, and regular [[eggs]], 
 - [[gelatin]] -- Solves the same amino acid problem through supplementation
 - [[PUFA]] -- The problematic fats oysters are naturally low in
 - [[thyroid]] -- Supported by oysters' mineral complex
+
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[faq|faq]] — …fertility]] + [[pregnancy-nutrition]] + [[progesterone]] + [[pufa-depletion]] + [[oysters]].  ## Practices  ### How important is sleep?……
+- [[glossary|glossary]] — …*Oysters** — concentrated zinc, copper, B12; small portions for trace minerals. [[oysters]] (1,009w)  ## P  **Papaya** — tropical fruit……
+- [[core-diet-protocol|protocols/core-diet-protocol]] — …carrot preparation. - [[liver]] — frequency, dose, and the vitamin A ceiling. - [[oysters]] — the trace-mineral vehicle. - [[ice-cream]] —……
+- [[liver|substances/foods/liver]] — …nutrition basics]], Danny Roddy asked whether supplemental foods like liver and [[oysters]] were part of Peat's philosophy. Peat's response……
+- [[shrimp|substances/foods/shrimp]] — …]], [[methionine]], and [[cysteine]] that isolated muscle meat delivers.  Where [[oysters]] excel as a mineral powerhouse and [[gelatin]]……
+- [[spinach|substances/foods/spinach]] — …calcium, calcium-fortified [[orange-juice|orange juice]] - **Iron**: [[liver]], [[oysters]], [[beef]] - **Magnesium**: [[milk]],……
+- [[iodine|substances/minerals/iodine]] — …odohexadecanal]] - [[goiter-belt]] - [[kelp]] - [[selenium]] - [[deiodinase]] - [[oysters]] - [[david-brownstein]] - [[guy-abraham]]…
+- [[selenium|substances/minerals/selenium]] — …tary factor that determines how hard selenium-dependent defenses have to work - [[oysters]] — the densest food source on the Peat-shaped……
+
+<!-- BACKLINKS:END -->
 
 ## Sources
 

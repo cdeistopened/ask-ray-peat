@@ -38,6 +38,14 @@ Mango ranks below the top-tier fruits in Peat's system--[[orange-juice|oranges]]
 
 The key practical guidelines are straightforward: select only fully ripe specimens (soft, fragrant, yielding to gentle pressure), peel thoroughly to avoid urushiol-like compounds, and observe any personal sensitivity before making mango a regular dietary component. When these conditions are met, mango earns its place among the tropical fruits Peat endorsed as protective.
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …[[magnesium]] (4,564w)  **Mango** — tropical fruit; gut-friendly; modest sugar. [[mango]] (910w)  **Mania** — manic phase of bipolar; in……
+- [[fruit|substances/foods/fruit]] — …cific recommendations covered on [[orange-juice]], [[oranges]], [[watermelon]], [[mango]], [[papaya]], [[grapes]], [[cherries]], [[honey]],……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - Ray Peat email correspondence (fruit allergenicity and cultivation methods)

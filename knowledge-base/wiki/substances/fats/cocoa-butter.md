@@ -76,6 +76,17 @@ Instead, the finding was buried by the momentum of the diet-heart hypothesis and
 
 Peat cited this experiment throughout his career not as an obscure curiosity but as a paradigmatic example of how institutional science can invert reality. The fat that protects becomes the villain; the fat that kills becomes the recommendation. Understanding cocoa butter means understanding this inversion -- and recognizing that the evidence for saturated fat's protective properties has existed for decades, waiting for the culture to catch up to the biochemistry.
 
+<!-- BACKLINKS:START -->
+## Referenced by
+
+- [[glossary|glossary]] — …*Cocoa butter** — saturated, stable, low-PUFA fat; useful for cooking and skin. [[cocoa-butter]] (1,993w)  **Coconut oil** — highly……
+- [[fats-ranked|protocols/fats-ranked]] — …cally - [[butter|Butter]] - The daily staple of the protective-fat foundation - [[cocoa-butter|Cocoa Butter]] - Stearic acid and Selye's……
+- [[saturated-fat|substances/fats/saturated-fat]] — …-central] sources: ["[[pufa]]", "[[coconut-oil]]", "[[butter]]", "[[tallow]]", "[[cocoa-butter]]", "[[stearic-acid]]",……
+- [[tallow|substances/fats/tallow]] — …chickens, and places it alongside [[butter]], [[coconut-oil|coconut oil]], and [[cocoa-butter|cocoa butter]] in the small category of fats……
+- [[README|substances/README]] — …in; [[coconut-oil]], [[butter]], [[ghee]], [[tallow]], [[lard]], [[olive-oil]], [[cocoa-butter]] are the staples Peat returned to.……
+
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 - [[2008-07-21-politics-and-science-politics-science-fats|Fats (Politics & Science, 2008)]]
